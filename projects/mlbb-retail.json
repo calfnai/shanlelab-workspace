@@ -4,7 +4,7 @@
   "en": "01 / COLLABORATION",
   "description": "正面采用2026年11月12日用户更新确认终稿；其余背面、内卡及工艺延续11月10日整套确认稿。",
   "conversation": "a680e3e8",
-  "note": "用户明确本次上传才是最终版正面。正面原图原样保存并置顶；11月10日整套总览保留，其正面参考由11月12日图片替代，其他部分不变。 v12：按用户要求，投票改为A3板＋钻石小不干胶，替代A4人工记票提案；最高票候选下一款推出，当前未开放。原确认产品终稿不变。",
+  "note": "用户明确本次上传才是最终版正面。正面原图原样保存并置顶；11月10日整套总览保留，其正面参考由11月12日图片替代，其他部分不变。 v12：按用户要求，投票改为A3板＋钻石小不干胶，替代A4人工记票提案；最高票候选下一款推出，当前未开放。原确认产品终稿不变。 11.30：新增手写绑定兑奖中英沟通审阅稿；手写字段暂建议实际收钻的游戏 ID＋Server ID，待用户及 Mars Coolplay 确认。原产品确认状态不变。",
   "items": [
     {
       "file": "documents/mlbb-retail-progress/final-front-20261112/front.png",
@@ -12,6 +12,20 @@
       "label": "2026.11.12 · 用户确认正面终稿",
       "status": "用户确认正面终稿",
       "note": "用户更新确认正面，原图原样归档；替换11月10日总览中的正面，其他背面及工艺不变。"
+    },
+    {
+      "file": "documents/marscoolplay-redemption-guide/zh-01.png",
+      "thumb": "documents/marscoolplay-redemption-guide/zh-01.png",
+      "label": "11.30 · 手写绑定新流程 · 用户填写与提交",
+      "status": "已生成沟通审阅稿 · 待确认 · 未发送",
+      "note": "本批次 Claim ID 未喷印；用户提议手写 ID／名字绑定领奖。当前图解暂建议游戏 ID＋Server ID，客服按卡留图、查重并登记承兑，字段及执行方式待确认。采用原确认卡图等比裁切，手写为教程示意。"
+    },
+    {
+      "file": "documents/marscoolplay-redemption-guide/zh-02.png",
+      "thumb": "documents/marscoolplay-redemption-guide/zh-02.png",
+      "label": "11.30 · 手写绑定新流程 · 客服核验、查重与承兑",
+      "status": "已生成沟通审阅稿 · 待确认 · 未发送",
+      "note": "本批次 Claim ID 未喷印；用户提议手写 ID／名字绑定领奖。当前图解暂建议游戏 ID＋Server ID，客服按卡留图、查重并登记承兑，字段及执行方式待确认。采用原确认卡图等比裁切，手写为教程示意。"
     },
     {
       "file": "documents/mlbb-booth-v12-20261112/03-vote-board-A3-420x297mm.png",
@@ -268,6 +282,26 @@
   ],
   "links": [
     {
+      "label": "11.30 · 手写绑定兑奖图解 · 中英审阅稿",
+      "href": "documents/marscoolplay-redemption-guide/index.html",
+      "kind": "document"
+    },
+    {
+      "label": "下载中文兑奖图解 PDF · 待确认",
+      "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-手写绑定兑奖图解-中文.pdf",
+      "kind": "document"
+    },
+    {
+      "label": "English redemption guide PDF · review draft",
+      "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-Redemption-Guide-EN.pdf",
+      "kind": "document"
+    },
+    {
+      "label": "给 Mars Coolplay 的配套说明 · 未发送",
+      "href": "documents/marscoolplay-redemption-guide/给合作方的说明.md",
+      "kind": "document"
+    },
+    {
       "label": "v12 · A3钻石贴票／电竞应用场景",
       "href": "documents/mlbb-booth-v12-20261112/index.html",
       "kind": "document"
@@ -339,7 +373,7 @@
     }
   ],
   "conversationName": "MLBB表情包充值贴纸",
-  "currentFocus": "Layla首发与601钻机会海报不变；橙绿候选预热改用A3钻石贴票，贴纸首批拟500枚，未印制。",
+  "currentFocus": "本批次 Claim ID 未喷印：中英手写绑定兑奖图解已生成，待确认手写字段与 Mars Coolplay 客服执行；未发送。",
   "milestone": {
     "title": "正面终稿更新 · 用户确认",
     "date": "2026-11-12",
@@ -349,9 +383,13 @@
     "next": "正面以11月12日原图执行，其余部分参考11月10日确认稿。"
   },
   "progress": {
-    "updated": "2026-11-12",
-    "summary": "Layla首发与601钻机会海报不变；橙绿候选预热改用A3钻石贴票，贴纸首批拟500枚，未印制。",
+    "updated": "2026-11-30",
+    "summary": "本批次 Claim ID 未喷印：中英手写绑定兑奖图解已生成，待确认手写字段与 Mars Coolplay 客服执行；未发送。",
     "next": [
+      {
+        "title": "确认本批次手写绑定兑奖流程",
+        "detail": "确认手写字段、客服共用台账与按卡查重、充值前账号确认、到账后卡片失效方式；新图解未发送、未获合作方确认。"
+      },
       {
         "title": "核对钻石贴与投票物料",
         "detail": "16×13mm、拟500枚；A3底板与替换票区。确认材料、色样、刀线、试切和数量后生产，未下单。"
@@ -362,6 +400,10 @@
       }
     ],
     "decisions": [
+      {
+        "title": "11.30 · 本批次改用用户手写领奖信息的提议",
+        "detail": "用户说明工厂未喷印 Claim ID，提出兑奖时让用户在中奖卡该留白处写自己的 ID／名字后发客服核验。图解暂以实际收钻的游戏 ID＋Server ID 演示；该字段及客服执行细节仍待确认，不认定手写可替代唯一防伪码。"
+      },
       {
         "title": "A3钻石贴票与电竞应用方向",
         "detail": "用户指定A3投票板与钻石造型小不干胶，亲手贴票；部分手机改Switch 2、黄色女装包改游戏保护包，应用场景偏电竞。 图稿与摆位已生成；500枚为拟定数量，尚未印制或开放投票。",
@@ -425,6 +467,10 @@
     ],
     "history": [
       {
+        "title": "11.30 · 手写绑定兑奖中英图解与配套说明",
+        "detail": "完成中英文各2页 PDF 及逐页图片，采用11月10日用户确认中奖卡原图。区分用户提交与客服受理，已逐页核查排版；未向 Mars Coolplay 发送或获其确认。"
+      },
+      {
         "title": "11月12日 · 正面终稿更新归档",
         "detail": "收到用户更新确认的正面，原样归档并置顶；整套旧图保留，标明其正面已被更新。"
       },
@@ -482,8 +528,7 @@
   },
   "galleryLabel": "用户确认终稿与历史版本",
   "sync": {
-    "checkedAt": "2026-11-12",
-    "sourceConversation": "d1139134",
-    "status": "v12 A3钻石贴票与电竞应用图稿已生成；拟500枚未制造，活动未开放；原产品确认和外墙备选状态保留"
+    "checkedAt": "2026-11-30",
+    "status": "新增手写绑定兑奖中英图解与配套说明：已生成待确认稿，未发送；原产品终稿及既有确认状态保留。"
   }
 }
