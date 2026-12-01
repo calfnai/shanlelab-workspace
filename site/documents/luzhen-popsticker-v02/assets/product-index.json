@@ -1,0 +1,182 @@
+[
+  {
+    "itemNo": "SLL-POP-001",
+    "nameZh": "Yes，Ok！",
+    "seriesZh": "贴贴补补",
+    "outerSize": "14.7cmX10cm",
+    "name": "Yes, Okay!",
+    "image": "assets/products/01.jpg",
+    "slot": "H01"
+  },
+  {
+    "itemNo": "SLL-POP-002",
+    "nameZh": "我最棒",
+    "seriesZh": "贴贴补补",
+    "outerSize": "14.7cmX10cm",
+    "name": "Bestie Energy",
+    "image": "assets/products/02.jpg",
+    "slot": "H02"
+  },
+  {
+    "itemNo": "SLL-POP-007",
+    "nameZh": "涂鸦贴贴",
+    "seriesZh": "贴贴补补",
+    "outerSize": "14.7cmX10cm",
+    "name": "Doodle Drop",
+    "image": "assets/products/03.jpg",
+    "slot": "H03"
+  },
+  {
+    "itemNo": "SLL-POP-003",
+    "nameZh": "甜椒铺子",
+    "seriesZh": "鲜果超市",
+    "outerSize": "14.7cmX10cm",
+    "name": "Pepper Pop",
+    "image": "assets/products/04.jpg",
+    "slot": "H04"
+  },
+  {
+    "itemNo": "SLL-POP-004",
+    "nameZh": "鲜果超市",
+    "seriesZh": "鲜果超市",
+    "outerSize": "14.7cmX10cm",
+    "name": "Fresh Fruit Market",
+    "image": "assets/products/05.jpg",
+    "slot": "H05"
+  },
+  {
+    "itemNo": "SLL-POP-005",
+    "nameZh": "花漾萌友",
+    "seriesZh": "纸杯萌宠派对",
+    "outerSize": "14.7cmX10cm",
+    "name": "Blooming Besties",
+    "image": "assets/products/06.jpg",
+    "slot": "H06"
+  },
+  {
+    "itemNo": "SLL-POP-010",
+    "nameZh": "甜杯派对",
+    "seriesZh": "纸杯萌宠派对",
+    "outerSize": "14.7cmX10cm",
+    "name": "Sweet Cup Party",
+    "image": "assets/products/07.jpg",
+    "slot": "H07"
+  },
+  {
+    "itemNo": "SLL-POP-006",
+    "nameZh": "方向迷宫",
+    "seriesZh": "都市狂想曲",
+    "outerSize": "14.7cmX10cm",
+    "name": "Direction Maze",
+    "image": "assets/products/08.jpg",
+    "slot": "H08"
+  },
+  {
+    "itemNo": "SLL-POP-012",
+    "nameZh": "机密文件",
+    "seriesZh": "都市狂想曲",
+    "outerSize": "14.7cmX10cm",
+    "name": "Classified Files",
+    "image": "assets/products/09.jpg",
+    "slot": "S01"
+  },
+  {
+    "itemNo": "SLL-POP-027",
+    "nameZh": "都市信号",
+    "seriesZh": "都市狂想曲",
+    "outerSize": "14.7cmX10cm",
+    "name": "City Signal",
+    "image": "assets/products/10.jpg",
+    "slot": "S02"
+  },
+  {
+    "itemNo": "SLL-POP-008",
+    "nameZh": "网球假日",
+    "seriesZh": "多巴胺玩家",
+    "outerSize": "14.7cmX10cm",
+    "name": "Tennis Holiday",
+    "image": "assets/products/11.jpg",
+    "slot": "S03"
+  },
+  {
+    "itemNo": "SLL-POP-013",
+    "nameZh": "最棒的自己",
+    "seriesZh": "多巴胺玩家",
+    "outerSize": "14.7cmX10cm",
+    "name": "Main Character Energy",
+    "image": "assets/products/12.jpg",
+    "slot": "S04"
+  },
+  {
+    "itemNo": "SLL-POP-014",
+    "nameZh": "交响之夜",
+    "seriesZh": "多巴胺玩家",
+    "outerSize": "14.7cmX10cm",
+    "name": "Symphony Night",
+    "image": "assets/products/13.jpg",
+    "slot": "S05"
+  },
+  {
+    "itemNo": "SLL-POP-015",
+    "nameZh": "嬉皮宣言",
+    "seriesZh": "多巴胺玩家",
+    "outerSize": "14.7cmX10cm",
+    "name": "Hippie Manifesto",
+    "image": "assets/products/14.jpg",
+    "slot": "S06"
+  },
+  {
+    "itemNo": "SLL-POP-016",
+    "nameZh": "眼耳嘴",
+    "seriesZh": "多巴胺玩家",
+    "outerSize": "14.7cmX10cm",
+    "name": "Eyes Ears Mouth",
+    "image": "assets/products/15.jpg",
+    "slot": "S07"
+  },
+  {
+    "itemNo": "SLL-POP-009",
+    "nameZh": "萌宠聚会",
+    "seriesZh": "萌宠图鉴",
+    "outerSize": "14.7cmX10cm",
+    "name": "Pet Party",
+    "image": "assets/products/16.jpg",
+    "slot": "S08"
+  },
+  {
+    "itemNo": "SLL-POP-036",
+    "nameZh": "艺术萌宠",
+    "seriesZh": "萌宠图鉴",
+    "outerSize": "14.7cmX10cm",
+    "name": "Artsy Pet Club",
+    "image": "assets/products/17.jpg",
+    "slot": "S09"
+  },
+  {
+    "itemNo": "SLL-POP-038",
+    "nameZh": "星际奇遇",
+    "seriesZh": "萌宠图鉴",
+    "outerSize": "14.7cmX10cm",
+    "name": "Cosmic Pet Quest",
+    "image": "assets/products/18.jpg",
+    "slot": "S10"
+  },
+  {
+    "itemNo": "SLL-POP-042",
+    "nameZh": "猫咪巡旅",
+    "seriesZh": "萌宠图鉴",
+    "outerSize": "14.7cmX10cm",
+    "name": "Cat Travel Club",
+    "image": "assets/products/19.jpg",
+    "slot": "S11"
+  },
+  {
+    "itemNo": "SLL-POP-047",
+    "nameZh": "几何萌宠",
+    "seriesZh": "萌宠图鉴",
+    "outerSize": "14.7cmX10cm",
+    "name": "Geo Pet Crew",
+    "image": "assets/products/20.jpg",
+    "slot": "S12"
+  }
+]

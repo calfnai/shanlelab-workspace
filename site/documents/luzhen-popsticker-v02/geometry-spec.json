@@ -1,0 +1,10 @@
+{
+ "version":"v02-20261202",
+ "units":"mm",
+ "authority":"用户2026-12-02提供的成都麓镇柜体图",
+ "explicit":{"cabinetCount":2,"width":1500,"depth":900,"height":1600,"tubeOuterDiameter":25,"tubeFinish":"镜面不锈钢圆管"},
+ "scaledFromElevation":{"plinthHeight":80,"baseCabinetTop":520,"shelfRidge":1150,"middleShelfRidge":900,"upperBodyHalfDepth":250,"topShelfProjection":350,"middleShelfProjection":400,"shelfPitchDegrees":20,"leftStorageZoneWidth":450,"drawerZoneWidth":600,"rightStorageZoneWidth":450},
+ "assumptions":{"woodThickness":18,"shelfThickness":15,"railBendRadius":45,"railOuterWidth":1400,"starWidth":115,"doorAndDrawerHardware":"参照效果图示意，未定五金","bothSideStorage":"按前后立面同图解释","twoCabinetViewingGap":600},
+ "assortment":{"featuredUnique":8,"supportingUniqueMax":12,"totalUniqueMax":20,"scope":"两柜合计20个示例SKU；A柜8主推，B柜12辅助；不是每柜20款","selectionStatus":"示例真实SKU，未定主推名单"},
+ "reviewContract":["原柜模式保留红粉黄柜门与原木框架","上部仅两组斜层板和底部平面，无独立阶梯件","斜层板向外降低，侧板连续承托","圆管有圆角和中央立柱，外径25mm","底柜约520mm，不沿用上一版800mm","原柜和陈列层可独立查看","2个实体柜体，默认单柜近看，两柜查看不是现场布置","尺寸明确标注与按图取值分开"]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "luzhen-popsticker",
+  "title": "成都麓镇 · POP STICKER 双面中岛",
+  "en": "13 / CHENGDU LUZHEN",
+  "lifecycle": "active",
+  "description": "以供应商图还原两套1500×900×1600mm双面高柜，Three.js可旋转查看、切换双柜、显示尺寸及导出GLB。",
+  "conversation": "ad533977",
+  "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
+  "note": "v02按2026-12-02供应商图建立，原柜复原默认显示。外包尺寸、2个数量与Φ25圆管为图纸明确标注；底柜约520mm、层架约1150mm等为按立面比例取值。上一版概念、模型和brief已被用户否决，不作为当前推荐。当前模型和陈列层均待用户核对，未作生产或选品确认。",
+  "currentFocus": "核对原柜结构与比例；A柜8主推、B柜最多12辅助的可关闭示例排位。总SKU不超过20，未定主推名单。",
+  "items": [
+    {
+      "file": "documents/luzhen-popsticker-v02/images/original.jpg",
+      "thumb": "documents/luzhen-popsticker-v02/images/thumb.webp",
+      "label": "双面高柜 · v02 原柜复原",
+      "status": "按正式图复原 · 待用户核对",
+      "note": "1500×900×1600mm，Φ25镜面不锈钢圆管；分项高度按图取值，非加工图。"
+    },
+    {
+      "file": "documents/luzhen-popsticker-v02/images/pair.jpg",
+      "thumb": "documents/luzhen-popsticker-v02/images/pair.jpg",
+      "label": "两柜查看 · 8主推＋12辅助示例",
+      "status": "陈列排位提案 · 未选定",
+      "note": "两柜合计20个真实目录示例SKU，非最终货盘；600mm间距仅供查看，不代表现场摆位。"
+    }
+  ],
+  "links": [
+    {
+      "label": "打开 Three.js · 原柜 / 双柜 / 陈列层",
+      "href": "documents/luzhen-popsticker-v02/index.html"
+    },
+    {
+      "label": "下载 Three.js 源码包",
+      "href": "documents/luzhen-popsticker-v02/threejs-source.zip"
+    },
+    {
+      "label": "平面设计师 Brief · v02 PDF",
+      "href": "documents/luzhen-popsticker-v02/graphic-designer-brief.pdf"
+    },
+    {
+      "label": "平面设计师 Brief · 可编辑HTML",
+      "href": "documents/luzhen-popsticker-v02/graphic-designer-brief.html"
+    },
+    {
+      "label": "核对供应商原图",
+      "href": "documents/luzhen-popsticker-v02/reference/vendor-drawing.png"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-02",
+      "source": "用户提供正式供应商图并要求GitHub Three.js",
+      "summary": "明确两套1500×900×1600mm双面高柜、Φ25镜面不锈钢圆管；以新图覆盖旧版尺寸解释，分项尺寸保留待复核状态。"
+    }
+  ]
+}
