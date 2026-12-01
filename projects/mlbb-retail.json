@@ -4,7 +4,7 @@
   "en": "01 / COLLABORATION",
   "description": "正面采用2026年11月12日用户更新确认终稿；其余背面、内卡及工艺延续11月10日整套确认稿。",
   "conversation": "a680e3e8",
-  "note": "用户明确本次上传才是最终版正面。正面原图原样保存并置顶；11月10日整套总览保留，其正面参考由11月12日图片替代，其他部分不变。 v12：按用户要求，投票改为A3板＋钻石小不干胶，替代A4人工记票提案；最高票候选下一款推出，当前未开放。原确认产品终稿不变。 12.01：兑奖客服说明改为中文一张、英文一张，增加中奖／未中奖原卡对照及未中奖话术；用户明确由兑奖用户本人手写自己的MLBB User ID。Google Sheets双语空表已创建，未向Mars共享或发送。",
+  "note": "用户明确本次上传才是最终版正面。正面原图原样保存并置顶；11月10日整套总览保留，其正面参考由11月12日图片替代，其他部分不变。 v12：按用户要求，投票改为A3板＋钻石小不干胶，替代A4人工记票提案；最高票候选下一款推出，当前未开放。原确认产品终稿不变。 12.02：按用户要求将19列审核流程表简化为8列成功兑奖台账，预填486个流水号；增加款式SKU，仅用户确认到账后登记。凭证选填、按需提供；无法充值、卡片失效、要求折现等另入异常诉求，普通未中奖咨询不登记。",
   "items": [
     {
       "file": "documents/mlbb-retail-progress/final-front-20261112/front.png",
@@ -14,18 +14,25 @@
       "note": "用户更新确认正面，原图原样归档；替换11月10日总览中的正面，其他背面及工艺不变。"
     },
     {
+      "file": "documents/marscoolplay-redemption-guide/success-log-template.png",
+      "thumb": "documents/marscoolplay-redemption-guide/success-log-template.png",
+      "label": "12.02 · 成功兑奖台账 · 8列／486个预留编号",
+      "status": "空白台账结构 · 已更新Google Sheets",
+      "note": "仅展示预填流水号和空白字段，非真实用户或实际成功记录。Case ID为MCP-0001至MCP-0486；款式SKU、受理时间、经办人、两项游戏ID、兑奖单号及选填凭证。只在用户确认到账后登记，异常诉求另表沟通。"
+    },
+    {
       "file": "documents/marscoolplay-redemption-guide/zh-01.png",
       "thumb": "documents/marscoolplay-redemption-guide/zh-01.png",
-      "label": "12.01 · 兑奖客服图解 · 中文单页",
-      "status": "已生成沟通稿 · 待合作方确认 · 未发送",
-      "note": "中文一张、英文一张；采用原中奖及普通卡背对照。明确由兑奖用户本人在中奖卡Claim ID栏手写自己的MLBB User ID，Server ID由客服在聊天另收；补齐未中奖解释、Google Sheets登记分工与状态流程。"
+      "label": "12.02 · 简化兑奖对接 · 中文单页",
+      "status": "双方工作说明 · 未代发",
+      "note": "保留原卡中奖／未中奖对照和用户本人手写MLBB User ID；只登记已到账结果，凭证选填并按需提供。无法充值、卡片失效、要求折现等归入异常诉求，不占成功流水号。"
     },
     {
       "file": "documents/marscoolplay-redemption-guide/en-01.png",
       "thumb": "documents/marscoolplay-redemption-guide/en-01.png",
-      "label": "12.01 · 兑奖客服图解 · 英文单页",
-      "status": "已生成沟通稿 · 待合作方确认 · 未发送",
-      "note": "中文一张、英文一张；采用原中奖及普通卡背对照。明确由兑奖用户本人在中奖卡Claim ID栏手写自己的MLBB User ID，Server ID由客服在聊天另收；补齐未中奖解释、Google Sheets登记分工与状态流程。"
+      "label": "12.02 · 简化兑奖对接 · 英文单页",
+      "status": "双方工作说明 · 未代发",
+      "note": "保留原卡中奖／未中奖对照和用户本人手写MLBB User ID；只登记已到账结果，凭证选填并按需提供。无法充值、卡片失效、要求折现等归入异常诉求，不占成功流水号。"
     },
     {
       "file": "documents/mlbb-booth-v12-20261112/03-vote-board-A3-420x297mm.png",
@@ -282,7 +289,7 @@
   ],
   "links": [
     {
-      "label": "12.01 · 中英文各一张 · 兑奖客服操作图解",
+      "label": "12.02 · 简化版中英单页 · 到账后登记",
       "href": "documents/marscoolplay-redemption-guide/index.html",
       "kind": "document"
     },
@@ -297,12 +304,12 @@
       "kind": "document"
     },
     {
-      "label": "Google Sheets 双语表头 TSV · 空白模板",
+      "label": "复制成功台账8列表头 TSV",
       "href": "documents/marscoolplay-redemption-guide/Google-Sheets-表头.tsv",
       "kind": "document"
     },
     {
-      "label": "配套中英文客服说明 · 未发送",
+      "label": "双方兑奖反馈说明 · 成功／异常分表",
       "href": "documents/marscoolplay-redemption-guide/给合作方的说明.md",
       "kind": "document"
     },
@@ -378,7 +385,7 @@
     }
   ],
   "conversationName": "MLBB表情包充值贴纸",
-  "currentFocus": "本批次 Claim ID 未喷印：中英单页客服图解与Google Sheets双语空表已完成；用户手写MLBB User ID，先辨认卡背结果，再按卡核验和登记。待合作方确认执行，未发送。",
+  "currentFocus": "8列成功兑奖台账已更新，MCP-0001至MCP-0486共486个预留流水号；只登记确认到账的成功记录，异常诉求另表。中英单页说明同步简化，未代发。",
   "milestone": {
     "title": "正面终稿更新 · 用户确认",
     "date": "2026-11-12",
@@ -388,12 +395,12 @@
     "next": "正面以11月12日原图执行，其余部分参考11月10日确认稿。"
   },
   "progress": {
-    "updated": "2026-12-01",
-    "summary": "本批次 Claim ID 未喷印：中英单页客服图解与Google Sheets双语空表已完成；用户手写MLBB User ID，先辨认卡背结果，再按卡核验和登记。待合作方确认执行，未发送。",
+    "updated": "2026-12-02",
+    "summary": "8列成功兑奖台账已更新，MCP-0001至MCP-0486共486个预留流水号；只登记确认到账的成功记录，异常诉求另表。中英单页说明同步简化，未代发。",
     "next": [
       {
-        "title": "与Mars落实共享表和客服执行",
-        "detail": "确认双方经办人及表格／卡照编辑访问、每日对齐截止时间和到账后卡片失效方式。中文一张、英文一张已生成，Google Sheets空表已建，未分享给Mars或代发。"
+        "title": "交接Mars客服使用成功台账",
+        "detail": "主表按预填Case ID顺序登记已到账结果；SKU按用户提供074至077参考设置。凭证选填，由Mars保管，SHANLE有疑问再按Case ID索取。异常另表供必要时沟通；未共享给Mars或代发。"
       },
       {
         "title": "核对钻石贴与投票物料",
@@ -406,8 +413,8 @@
     ],
     "decisions": [
       {
-        "title": "12.01 · 用户明确手写字段与客服图解补全",
-        "detail": "兑奖用户本人仅在中奖卡Claim ID栏手写自己的MLBB User ID，用手写字体示范；Server ID由客服另收。先对照WINNER／601 DIAMONDS与THANK YOU／No diamond prize in this pack判别卡背，未中奖解释并记NO_PRIZE，不要求手写或充值。双方共用Google Sheets，一卡一行，Mars维护兑奖和凭证，SHANLE维护对齐结果。"
+        "title": "12.02 · 台账改为成功结果反馈，移除审核流程字段",
+        "detail": "用户明确5832张按1/12中奖，共预填486个Case ID。主表8列，仅在客服发奖且用户确认到账后填写；不再设卡片结果、核验查重、奖品数、兑奖状态、失效凭证、对齐状态等列。凭证单一入口且选填。未发奖、未到账、卡片失效、折现等异常单独记录，普通未中奖不登记。"
       },
       {
         "title": "A3钻石贴票与电竞应用方向",
@@ -472,8 +479,8 @@
     ],
     "history": [
       {
-        "title": "12.01 · 中英单页图解与Google Sheets空表",
-        "detail": "替换11.30各两页微调稿；完成中文一张、英文一张PNG及PDF，补齐两种卡背、用户本人手写、未中奖话术。创建19列双语Google Sheets空表、四组原生下拉字段和填写规则，统一UTC+8；已读回原生表头与结构并导出检查两工作表，未共享给Mars。"
+        "title": "12.02 · 成功兑奖与异常诉求分表完成",
+        "detail": "原Google Sheet原地简化，无真实兑奖数据被覆盖。成功表8列、486个连续静态编号；异常表7列，用中性“异常诉求”命名。原生表头、连续编号、空白业务字段和文本ID格式已读回，导出检查两表。原19列空表留一份本地可恢复备份；中英图解已同步移除旧状态和剪卡凭证登记门槛。"
       },
       {
         "title": "11月12日 · 正面终稿更新归档",
@@ -533,7 +540,7 @@
   },
   "galleryLabel": "用户确认终稿与历史版本",
   "sync": {
-    "checkedAt": "2026-12-01",
-    "status": "中英文单页客服图解及空白表头已更新；Google Sheets空表已创建，实际表链接不公开到成果页；未发送或获合作方确认。"
+    "checkedAt": "2026-12-02",
+    "status": "成功台账已简化并预填486编号；中英文图解、配套说明及空白结构图已更新。真实兑奖数据与实际表链接不发布；未向Mars代发。"
   }
 }
