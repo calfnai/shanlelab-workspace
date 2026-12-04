@@ -3,47 +3,58 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "以供应商图还原两套1500×900×1600mm双面高柜，Three.js可旋转查看、切换双柜、显示尺寸及导出GLB。",
+  "description": "单个1500×900×1600mm双面中岛，围绕介绍牌＋应用实物＋对应贴纸盒，Three.js并列比较原样斜摆、找平托盘、水平层板。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "v02按2026-12-02供应商图建立，原柜复原默认显示。外包尺寸、2个数量与Φ25圆管为图纸明确标注；底柜约520mm、层架约1150mm等为按立面比例取值。上一版概念、模型和brief已被用户否决，不作为当前推荐。当前模型和陈列层均待用户核对，未作生产或选品确认。",
-  "currentFocus": "核对原柜结构与比例；A柜8主推、B柜最多12辅助的可关闭示例排位。总SKU不超过20，未定主推名单。",
+  "note": "SHANLE仅使用1个柜体，已更正旧稿的两柜分货解释。A/B/C均为未选定候选；旧v02排位和brief已过时。8组完整组合是空间测试，4组真实参考重复示范，主推名单未定。20°为可调整测试初值，需供应商核实；非加工图。",
+  "currentFocus": "比较斜板直接摆放的前倾观感、找平托盘的厚度与遮挡，以及水平层板的改造效果。单柜双面、每面两层、每层两组，共8组；总款数不超过20。",
   "items": [
     {
-      "file": "documents/luzhen-popsticker-v02/images/original.jpg",
-      "thumb": "documents/luzhen-popsticker-v02/images/thumb.webp",
-      "label": "双面高柜 · v02 原柜复原",
-      "status": "按正式图复原 · 待用户核对",
-      "note": "1500×900×1600mm，Φ25镜面不锈钢圆管；分项高度按图取值，非加工图。"
+      "file": "documents/luzhen-popsticker-v03/images/candidate-a.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/candidate-a-thumb.webp",
+      "label": "候选 A · 原样放斜面",
+      "status": "摆放方式比较 · 未选定",
+      "note": "桌面底座随层板前倾；观察介绍牌和应用实物的角度。"
     },
     {
-      "file": "documents/luzhen-popsticker-v02/images/pair.jpg",
-      "thumb": "documents/luzhen-popsticker-v02/images/pair.jpg",
-      "label": "两柜查看 · 8主推＋12辅助示例",
-      "status": "陈列排位提案 · 未选定",
-      "note": "两柜合计20个真实目录示例SKU，非最终货盘；600mm间距仅供查看，不代表现场摆位。"
+      "file": "documents/luzhen-popsticker-v03/images/candidate-b.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/candidate-b-thumb.webp",
+      "label": "候选 B · 加找平托盘",
+      "status": "摆放方式比较 · 未选定",
+      "note": "新增可拆找平托盘；观察前缘厚度、层间空间与遮挡。"
+    },
+    {
+      "file": "documents/luzhen-popsticker-v03/images/candidate-c.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/candidate-c-thumb.webp",
+      "label": "候选 C · 改水平层板",
+      "status": "摆放方式比较 · 未选定",
+      "note": "水平阶梯陈列关系；层板与端部承托调整需供应商确认。"
     }
   ],
   "links": [
     {
-      "label": "打开 Three.js · 原柜 / 双柜 / 陈列层",
-      "href": "documents/luzhen-popsticker-v02/index.html"
+      "label": "打开 Three.js · 三种摆放方式并列比较",
+      "href": "documents/luzhen-popsticker-v03/"
     },
     {
-      "label": "下载 Three.js 源码包",
-      "href": "documents/luzhen-popsticker-v02/threejs-source.zip"
+      "label": "查看整体比较图",
+      "href": "documents/luzhen-popsticker-v03/images/compare.webp"
     },
     {
-      "label": "平面设计师 Brief · v02 PDF",
-      "href": "documents/luzhen-popsticker-v02/graphic-designer-brief.pdf"
+      "label": "查看侧面比较图",
+      "href": "documents/luzhen-popsticker-v03/images/side-comparison.webp"
     },
     {
-      "label": "平面设计师 Brief · 可编辑HTML",
-      "href": "documents/luzhen-popsticker-v02/graphic-designer-brief.html"
+      "label": "下载当前 Three.js 源码",
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip"
     },
     {
       "label": "核对供应商原图",
-      "href": "documents/luzhen-popsticker-v02/reference/vendor-drawing.png"
+      "href": "documents/luzhen-popsticker-v03/reference/vendor-drawing.png"
+    },
+    {
+      "label": "历史 v02 · 数量和分货解释已过时",
+      "href": "documents/luzhen-popsticker-v02/"
     }
   ],
   "decisions": [
@@ -51,6 +62,11 @@
       "date": "2026-12-02",
       "source": "用户提供正式供应商图并要求GitHub Three.js",
       "summary": "明确两套1500×900×1600mm双面高柜、Φ25镜面不锈钢圆管；以新图覆盖旧版尺寸解释，分项尺寸保留待复核状态。"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "用户明确更正单柜及完整组合陈列，并要求Three.js比较",
+      "summary": "SHANLE只使用1个柜体。按介绍牌＋周边应用实物＋对应贴纸盒规划8组。A原样斜摆、B找平托盘、C水平层板并列讨论，尚未选定。旧v02两柜分货和brief不再作为当前方案。"
     }
   ]
 }

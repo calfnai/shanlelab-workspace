@@ -1,0 +1,60 @@
+{
+  "version": "20261204-v03",
+  "physicalCabinets": 1,
+  "cabinetEnvelopeMm": [
+    1500,
+    900,
+    1600
+  ],
+  "featuredModules": 8,
+  "moduleDefinition": [
+    "介绍牌",
+    "周边应用实物",
+    "对应贴纸盒"
+  ],
+  "sourceSets": 4,
+  "assortment": "四组真实参考重复用于8组占地测试，不代表8款已确认主推",
+  "maxUniqueDesigns": 20,
+  "slopeDegrees": {
+    "initial": 20,
+    "min": 0,
+    "max": 25,
+    "authority": "待供应商复核，非生产尺寸"
+  },
+  "moduleTestMm": {
+    "width": 660,
+    "depth": 285,
+    "upperCardHeight": 180,
+    "lowerCardHeight": 150,
+    "phoneBagHeight": 200,
+    "passportHeight": 145,
+    "packWidth": 147
+  },
+  "candidates": [
+    {
+      "id": "A",
+      "name": "原样放斜面",
+      "board": "sloped",
+      "objectsFollowSlope": true
+    },
+    {
+      "id": "B",
+      "name": "加找平托盘",
+      "board": "sloped",
+      "objectsFollowSlope": false,
+      "newProp": "可拆找平托盘，非现有道具"
+    },
+    {
+      "id": "C",
+      "name": "改水平层板",
+      "board": "horizontal",
+      "objectsFollowSlope": false,
+      "structuralChange": true
+    }
+  ],
+  "limitations": [
+    "产品外形采用实拍表面与近似厚度，不是精确扫描",
+    "分项高度、商品尺寸和层间净空须量实物复核",
+    "不做最终选品与备货数量确认"
+  ]
+}
