@@ -1,5 +1,5 @@
 {
-  "version": "20261204-v03",
+  "version": "20261204-v03-A-layered",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
@@ -12,8 +12,8 @@
     "周边应用实物",
     "对应贴纸盒"
   ],
-  "sourceSets": 4,
-  "assortment": "四组真实参考重复用于8组占地测试，不代表8款已确认主推",
+  "sourceSets": 2,
+  "assortment": "2组真实包包案例重复示范8个主推位置，最终主推名单未定",
   "maxUniqueDesigns": 20,
   "slopeDegrees": {
     "initial": 20,
@@ -22,39 +22,34 @@
     "authority": "待供应商复核，非生产尺寸"
   },
   "moduleTestMm": {
-    "width": 660,
-    "depth": 285,
-    "upperCardHeight": 180,
-    "lowerCardHeight": 150,
-    "phoneBagHeight": 200,
-    "passportHeight": 145,
+    "columnWidth": 350,
+    "posterHeight": 180,
+    "bagHeight": 200,
     "packWidth": 147
   },
   "candidates": [
     {
       "id": "A",
-      "name": "原样放斜面",
-      "board": "sloped",
-      "objectsFollowSlope": true
-    },
-    {
-      "id": "B",
-      "name": "加找平托盘",
-      "board": "sloped",
-      "objectsFollowSlope": false,
-      "newProp": "可拆找平托盘，非现有道具"
-    },
-    {
-      "id": "C",
-      "name": "改水平层板",
-      "board": "horizontal",
-      "objectsFollowSlope": false,
-      "structuralChange": true
+      "status": "用户指定只在A上继续修改",
+      "board": "existing sloped shelves unchanged"
     }
   ],
   "limitations": [
     "产品外形采用实拍表面与近似厚度，不是精确扫描",
     "分项高度、商品尺寸和层间净空须量实物复核",
     "不做最终选品与备货数量确认"
-  ]
+  ],
+  "fixedFixture": "柜体斜层板保持不变；水平层板不在可选范围内",
+  "layout": {
+    "top": "海报＋应用包包，无库存",
+    "middle": "同款一件贴纸样品，沿斜面平放，不带库存区",
+    "bottom": "最下层平面放对应库存盒，按编号上下对齐",
+    "perFace": 4,
+    "faces": 2,
+    "inventoryCountStatus": "盒内数量仅示意，不代表备货量"
+  },
+  "withdrawnOptions": {
+    "B": "用户不再考虑",
+    "C": "用户明确不存在该方案"
+  }
 }

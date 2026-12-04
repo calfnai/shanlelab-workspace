@@ -3,58 +3,54 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "单个1500×900×1600mm双面中岛，围绕介绍牌＋应用实物＋对应贴纸盒，Three.js并列比较原样斜摆、找平托盘、水平层板。",
+  "description": "单个1500×900×1600mm双面中岛，只在A原柜斜面上继续：上层海报和包包，中层单件贴纸样品，最下层对应库存盒。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "SHANLE仅使用1个柜体，已更正旧稿的两柜分货解释。A/B/C均为未选定候选；旧v02排位和brief已过时。8组完整组合是空间测试，4组真实参考重复示范，主推名单未定。20°为可调整测试初值，需供应商核实；非加工图。",
-  "currentFocus": "比较斜板直接摆放的前倾观感、找平托盘的厚度与遮挡，以及水平层板的改造效果。单柜双面、每面两层、每层两组，共8组；总款数不超过20。",
+  "note": "用户指定仅在A上继续修改，B退出，水平层板不在可选范围内。当前为三层摆放示意，主推款式、尺寸和上层支撑细节待核对。2组真实包包案例重复用于8个主推位置，盒内件数不代表备货数量；20°为可调测试值。旧v02排位与brief已过时。",
+  "currentFocus": "保留原柜斜层板。每面4款位置、双面共8款占位，上层海报＋应用包包，中层只放同款一件贴纸样品、不设库存区，最下层放对应库存盒。三层用同编号上下对应。总款数上限20，最终货盘未定。",
   "items": [
     {
-      "file": "documents/luzhen-popsticker-v03/images/candidate-a.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/candidate-a-thumb.webp",
-      "label": "候选 A · 原样放斜面",
-      "status": "摆放方式比较 · 未选定",
-      "note": "桌面底座随层板前倾；观察介绍牌和应用实物的角度。"
+      "file": "documents/luzhen-popsticker-v03/images/a-layered-overview.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-overview-thumb.webp",
+      "label": "A · 上层应用／中层样品／下层库存",
+      "status": "按A调整 · 分层细节待核对",
+      "note": "只在原柜斜面调整，每面4个位置，双面共8个主推占位。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/candidate-b.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/candidate-b-thumb.webp",
-      "label": "候选 B · 加找平托盘",
-      "status": "摆放方式比较 · 未选定",
-      "note": "新增可拆找平托盘；观察前缘厚度、层间空间与遮挡。"
+      "file": "documents/luzhen-popsticker-v03/images/a-layered-front.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-front-thumb.webp",
+      "label": "A · 同款上下对齐",
+      "status": "按A调整 · 分层细节待核对",
+      "note": "上层海报和包包，中层一件面朝上的贴纸样品，最下层对应库存盒。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/candidate-c.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/candidate-c-thumb.webp",
-      "label": "候选 C · 改水平层板",
-      "status": "摆放方式比较 · 未选定",
-      "note": "水平阶梯陈列关系；层板与端部承托调整需供应商确认。"
+      "file": "documents/luzhen-popsticker-v03/images/a-layered-detail.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-detail-thumb.webp",
+      "label": "A · 单款三层对应",
+      "status": "按A调整 · 分层细节待核对",
+      "note": "同编号连接应用展示、单件样品与库存；示意数量不等于备货量。"
     }
   ],
   "links": [
     {
-      "label": "打开 Three.js · 三种摆放方式并列比较",
-      "href": "documents/luzhen-popsticker-v03/"
+      "label": "打开 Three.js · A方案三层陈列",
+      "href": "documents/luzhen-popsticker-v03/?v=a-layers-20261204"
     },
     {
-      "label": "查看整体比较图",
-      "href": "documents/luzhen-popsticker-v03/images/compare.webp"
+      "label": "查看正面三层陈列图",
+      "href": "documents/luzhen-popsticker-v03/images/a-layered-front.webp"
     },
     {
-      "label": "查看侧面比较图",
-      "href": "documents/luzhen-popsticker-v03/images/side-comparison.webp"
+      "label": "查看单款上下对应",
+      "href": "documents/luzhen-popsticker-v03/?view=module&v=a-layers-20261204"
     },
     {
       "label": "下载当前 Three.js 源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip"
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=a-layers-20261204"
     },
     {
       "label": "核对供应商原图",
       "href": "documents/luzhen-popsticker-v03/reference/vendor-drawing.png"
-    },
-    {
-      "label": "历史 v02 · 数量和分货解释已过时",
-      "href": "documents/luzhen-popsticker-v02/"
     }
   ],
   "decisions": [
@@ -67,6 +63,11 @@
       "date": "2026-12-04",
       "source": "用户明确更正单柜及完整组合陈列，并要求Three.js比较",
       "summary": "SHANLE只使用1个柜体。按介绍牌＋周边应用实物＋对应贴纸盒规划8组。A原样斜摆、B找平托盘、C水平层板并列讨论，尚未选定。旧v02两柜分货和brief不再作为当前方案。"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "用户更正可选范围并给出新的三层分工",
+      "summary": "水平层板方案不存在，B也不再看。只在A原柜斜面上修改：上层考虑海报和包包，中层单件薄层贴纸展示不带库存区，库存移至最下面一层。当前模型按同款三层上下对齐做示意，最终商品、尺寸和支撑仍待核对。"
     }
   ]
 }
