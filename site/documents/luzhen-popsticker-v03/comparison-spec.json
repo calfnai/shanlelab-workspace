@@ -1,5 +1,5 @@
 {
-  "version": "20261204-v03-A-layered",
+  "version": "20261204-v03-A-adjustable",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
@@ -37,11 +37,12 @@
   "limitations": [
     "产品外形采用实拍表面与近似厚度，不是精确扫描",
     "分项高度、商品尺寸和层间净空须量实物复核",
-    "不做最终选品与备货数量确认"
+    "不做最终选品与备货数量确认",
+    "支架尺寸为估算，角度滑块是摆放测试，不是商品机械角度范围或承重证明"
   ],
   "fixedFixture": "柜体斜层板保持不变；水平层板不在可选范围内",
   "layout": {
-    "top": "海报＋应用包包，无库存",
+    "top": "海报＋应用包包，各用双关节可调支架，无库存",
     "middle": "同款一件贴纸样品，沿斜面平放，不带库存区",
     "bottom": "最下层平面放对应库存盒，按编号上下对齐",
     "perFace": 4,
@@ -51,5 +52,24 @@
   "withdrawnOptions": {
     "B": "用户不再考虑",
     "C": "用户明确不存在该方案"
+  },
+  "adjustableStand": {
+    "authority": "用户提供双关节透明支架视频与截图，外形参考，尺寸未提供",
+    "baseMm": [
+      110,
+      135
+    ],
+    "plateMm": [
+      105,
+      130
+    ],
+    "armLengthMm": 90,
+    "dimensionStatus": "仅模型估算，不是商品规格",
+    "illustratedCount": 16,
+    "purchaseQuantityStatus": "仅示意：海报和包包各一支，不代表已定采购数",
+    "initialPosterRearLeanDegrees": 5,
+    "initialBagRearLeanDegrees": 8,
+    "angleDefinition": "相对于世界竖直方向向后仰；与层板坡度独立",
+    "joints": "下部支臂轴＋上部托面轴；白色手拧旋钮与底部脚垫参考图示"
   }
 }

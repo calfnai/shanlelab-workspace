@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from './vendor/RoundedBoxGeometry.js';
+import {createAdjustableStand} from './adjustable-stand.js?v=adjustable-20261204';
 
 // All artwork below comes from the supplied photos or original catalog images.
 // Source coordinates refer to the 1920px-wide evidence images; hidden thickness is approximate.
@@ -69,16 +70,17 @@ function stickerBox(parent,s,art){
  return g;
 }
 export function moduleLabel(text){const c=document.createElement('canvas');c.width=256;c.height=64;const cx=c.getContext('2d');cx.fillStyle='#fbfaf5';cx.fillRect(0,0,256,64);cx.font='600 43px Arial';cx.fillStyle='#3e562b';cx.textAlign='center';cx.textBaseline='middle';cx.fillText(text,128,32);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthTest:false}));s.name='module_number';s.scale.set(.11,.0275,1);return s;}
-export function createDisplayModules(option,pitch,art){
- const root=new THREE.Group();root.name='A_eight_vertical_sets';const modules=[],guides=new THREE.Group(),labels=new THREE.Group();guides.name='world_vertical_guides';labels.name='matching_set_numbers';root.add(guides,labels);
+export function createDisplayModules(option,pitch,art,{posterLean=5*Math.PI/180,bagLean=8*Math.PI/180}={}){
+ const root=new THREE.Group();root.name='A_eight_vertical_sets';const modules=[],stands=[],guides=new THREE.Group(),labels=new THREE.Group();guides.name='world_vertical_guides';labels.name='matching_set_numbers';root.add(guides,labels);
  const bagSets=SETS.filter(s=>s.phone);let count=0;
  for(const side of [1,-1])for(let col=0;col<4;col++){
   const s=bagSets[col%bagSets.length],frame=new THREE.Group(),id=++count;
   frame.name=`set_${id}_${s.photo}`;frame.userData={module:id,setName:s.name,side,variant:'A',parts:['上层海报和包包','中层单件贴纸样品','下层对应库存盒']};frame.position.x=-.525+col*.350;if(side<0)frame.rotation.y=Math.PI;root.add(frame);
   // Upper original sloped shelf: information + applied bag only, no stock.
   const upper=new THREE.Group();upper.name='upper_poster_and_bag';upper.userData.layer='上层 · 海报与包包';upper.position.set(0,1.15-.036*Math.tan(pitch)+.009,.036);upper.rotation.x=pitch;frame.add(upper);
-  const c=card(upper,s,art,.180);c.position.x=-.082;
-  const bag=appliedObject(upper,s,art,.200);bag.position.x=.075;
+  const c=card(upper,s,art,.180),bag=appliedObject(upper,s,art,.200);
+  const posterStand=createAdjustableStand(c,{kind:'poster',pitch,lean:posterLean});posterStand.root.position.set(-.082,.002,.100);upper.add(posterStand.root);stands.push(posterStand);
+  const bagStand=createAdjustableStand(bag,{kind:'bag',pitch,lean:bagLean});bagStand.root.position.set(.075,.002,.100);upper.add(bagStand.root);stands.push(bagStand);
   // Middle original sloped shelf: one thin, face-up original pack, no stock holder.
   const middle=new THREE.Group();middle.name='middle_single_flat_sticker_sample';middle.userData.layer='中层 · 单件贴纸样品';middle.position.set(0,.90,0);middle.rotation.x=pitch;frame.add(middle);
   box(middle,'thin_clear_sample_underlay',.157,.003,.116,0,.010,.218,acrylic);
@@ -95,5 +97,5 @@ export function createDisplayModules(option,pitch,art){
   }
   modules.push(frame);
  }
- guides.visible=false;labels.visible=true;return {root,modules,guides,labels};
+ guides.visible=false;labels.visible=true;return {root,modules,stands,guides,labels};
 }

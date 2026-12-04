@@ -3,50 +3,54 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "单个1500×900×1600mm双面中岛，只在A原柜斜面上继续：上层海报和包包，中层单件贴纸样品，最下层对应库存盒。",
+  "description": "A原柜三层陈列：上层海报和包包改用双关节透明支架，可独立调角；中层单件样品，最下层对应库存。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "用户指定仅在A上继续修改，B退出，水平层板不在可选范围内。当前为三层摆放示意，主推款式、尺寸和上层支撑细节待核对。2组真实包包案例重复用于8个主推位置，盒内件数不代表备货数量；20°为可调测试值。旧v02排位与brief已过时。",
-  "currentFocus": "保留原柜斜层板。每面4款位置、双面共8款占位，上层海报＋应用包包，中层只放同款一件贴纸样品、不设库存区，最下层放对应库存盒。三层用同编号上下对应。总款数上限20，最终货盘未定。",
+  "note": "A为用户指定继续方向；B退出，水平层板不在范围内。新支架模型参考视频和截图，底座110×135mm、托面105×130mm均为估算，需按实购款核对。每组海报/包包各一支、共16支仅为模型示意，不代表已定采购数。2组真实案例重复示范8个位置；主推名单、尺寸与稳定性未作确认。",
+  "currentFocus": "只在A上更新。参考用户新提供的可调支架视频与截图，上层海报和包包分别调后仰角，可查看双关节结构。原柜斜板、每面4个主推位置、中层样品和下层库存保持；支架占地尺寸为估算。",
   "items": [
     {
-      "file": "documents/luzhen-popsticker-v03/images/a-layered-overview.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-overview-thumb.webp",
-      "label": "A · 上层应用／中层样品／下层库存",
-      "status": "按A调整 · 分层细节待核对",
-      "note": "只在原柜斜面调整，每面4个位置，双面共8个主推占位。"
+      "file": "documents/luzhen-popsticker-v03/images/adjustable-overview.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-overview-thumb.webp",
+      "label": "A · 上层新增可调支架",
+      "status": "A更新 · 支架尺寸估算",
+      "note": "海报与包包独立调角；中层单件样品、下层库存保持。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/a-layered-front.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-front-thumb.webp",
-      "label": "A · 同款上下对齐",
-      "status": "按A调整 · 分层细节待核对",
-      "note": "上层海报和包包，中层一件面朝上的贴纸样品，最下层对应库存盒。"
-    },
-    {
-      "file": "documents/luzhen-popsticker-v03/images/a-layered-detail.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/a-layered-detail-thumb.webp",
+      "file": "documents/luzhen-popsticker-v03/images/adjustable-detail.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-detail-thumb.webp",
       "label": "A · 单款三层对应",
-      "status": "按A调整 · 分层细节待核对",
-      "note": "同编号连接应用展示、单件样品与库存；示意数量不等于备货量。"
+      "status": "A更新 · 支架尺寸估算",
+      "note": "默认海报后仰5°、包包后仰8°，角度为可调测试值，非最终摆位确认。"
+    },
+    {
+      "file": "documents/luzhen-popsticker-v03/images/adjustable-stand.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-stand-thumb.webp",
+      "label": "A · 双关节支架近看",
+      "status": "A更新 · 支架尺寸估算",
+      "note": "暂隐海报和包包，查看透明底座、两处转轴、白色手拧旋钮、托勾与脚垫；尺寸为估算。"
     }
   ],
   "links": [
     {
-      "label": "打开 Three.js · A方案三层陈列",
-      "href": "documents/luzhen-popsticker-v03/?v=a-layers-20261204"
+      "label": "打开 Three.js · A可调支架版",
+      "href": "documents/luzhen-popsticker-v03/?v=adjustable-20261204"
     },
     {
-      "label": "查看正面三层陈列图",
-      "href": "documents/luzhen-popsticker-v03/images/a-layered-front.webp"
+      "label": "支架近看 · 双关节结构",
+      "href": "documents/luzhen-popsticker-v03/?view=stand&v=adjustable-20261204"
     },
     {
-      "label": "查看单款上下对应",
-      "href": "documents/luzhen-popsticker-v03/?view=module&v=a-layers-20261204"
+      "label": "单款上下对应",
+      "href": "documents/luzhen-popsticker-v03/?view=module&v=adjustable-20261204"
     },
     {
       "label": "下载当前 Three.js 源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=a-layers-20261204"
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=adjustable-20261204"
+    },
+    {
+      "label": "支架视频参考帧",
+      "href": "documents/luzhen-popsticker-v03/reference/adjustable-stand.jpg"
     },
     {
       "label": "核对供应商原图",
@@ -68,6 +72,11 @@
       "date": "2026-12-04",
       "source": "用户更正可选范围并给出新的三层分工",
       "summary": "水平层板方案不存在，B也不再看。只在A原柜斜面上修改：上层考虑海报和包包，中层单件薄层贴纸展示不带库存区，库存移至最下面一层。当前模型按同款三层上下对齐做示意，最终商品、尺寸和支撑仍待核对。"
+    },
+    {
+      "date": "2026-12-04",
+      "source": "用户提供可调支架视频与截图，并要求更新Three.js",
+      "summary": "在A既定三层分工内，上层海报和包包分别采用双关节透明支架，角度独立于柜体坡度。新增独立调角与支架近看，尺寸按估算明确标注，未作为商品规格或采购数确认。"
     }
   ]
 }
