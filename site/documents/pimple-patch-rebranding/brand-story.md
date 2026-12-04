@@ -1,6 +1,6 @@
 # 品牌来路与可拆用文案
 
-更新：2026-12-04 09:48 +08:00。用图案设计、日常搭配与DIY说明品牌联系；人物起源必须有真人依据。
+更新：2026-12-04 09:53 +08:00。用图案设计、日常搭配与DIY说明品牌联系；人物起源必须有真人依据。
 
 ## 给消费者的一句话
 
@@ -12,20 +12,20 @@
 
 | 标签 | 一句事实 | 可用图与直接依据 | 使用边界 |
 | --- | --- | --- | --- |
-| 品牌事实 | 品牌资料展示过在白球鞋上使用花朵眼睛图案贴饰。 | [B01原图](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg)；[品牌书原p16 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3) | 可说有穿搭应用作品；不推断销售、拍摄年份或设计者。 |
-| 品牌事实 | 同一品牌书页面展示了带麻将图案贴饰的包。 | [B02原图](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-mahjong-bag.jpeg)；[品牌书原p16 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3) | 这是物件贴饰案例，不是把物件贴饰贴在脸上的建议。 |
-| 品牌事实 | 品牌书明确收录 ATOMO FAFA 艺术家联名系列。 | [B03页面](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/brand-page-050.jpg)；[原p50 / 摘录p4](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=4) | 只能证明该贴饰合作履历；不证明痘痘贴使用其授权。 |
-| 品牌事实 | 品牌书明确收录独立插画师“一只脏猴”的联名系列。 | [B04页面](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/brand-page-055.jpg)；[原p55 / 摘录p5](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=5) | 不从历史合作推导当前合同期限、区域或痘痘贴授权。 |
-| 品牌事实 | 品牌书列有品牌主理、产品设计和美术设计职能，品牌自述提及艺术家与插画师合作。 | [团队原p6 / 摘录p2](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=2)；[品牌自述原p5 / 摘录p1](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=1) | 这是资料所载角色，不等于已确认痘痘贴发起人。 |
+| 品牌事实 | 品牌资料展示过在白球鞋上使用花朵眼睛图案贴饰。 | [B01原图](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg)；[品牌书原p16 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3)） | 可说有穿搭应用作品；不推断销售、拍摄年份或设计者。 |
+| 品牌事实 | 同一品牌书页面展示了带麻将图案贴饰的包。 | [B02原图](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-mahjong-bag.jpeg)；[品牌书原p16 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=3)） | 这是物件贴饰案例，不是把物件贴饰贴在脸上的建议。 |
+| 品牌事实 | 品牌书明确收录 ATOMO FAFA 艺术家联名系列。 | [B03页面](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/brand-page-050.jpg)；[原p50 / 摘录p4](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=4)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=4)） | 只能证明该贴饰合作履历；不证明痘痘贴使用其授权。 |
+| 品牌事实 | 品牌书明确收录独立插画师“一只脏猴”的联名系列。 | [B04页面](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/brand-page-055.jpg)；[原p55 / 摘录p5](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=5)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=5)） | 不从历史合作推导当前合同期限、区域或痘痘贴授权。 |
+| 品牌事实 | 品牌书列有品牌主理、产品设计和美术设计职能，品牌自述提及艺术家与插画师合作。 | [团队原p6 / 摘录p2](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=2)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=2)）；[品牌自述原p5 / 摘录p1](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=1)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf#page=1)） | 这是资料所载角色，不等于已确认痘痘贴发起人。 |
 | 品牌事实 | 本次官网痘痘贴页面有图案上脸、三角镜盒与全套产品图片。 | [官网商品页](https://shanle-lab.com/products/pre-order-pimple-patch-kit-by-shanle-lab)；[S01上脸](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-1.jpg)；[S02全套](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-2.png) | 以官网页面为范围；不能替其他市场的颜色、片数或SKU背书。 |
 
-![白球鞋花朵贴饰](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg)
+![白球鞋花朵贴饰](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg)
 
-![麻将图案包](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/early-mahjong-bag.jpeg)
+![麻将图案包](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/media/early-mahjong-bag.jpeg)
 
 ## 可供达人改写的短句
 
-- **【创作文案】**“脸上这枚痘痘贴，能不能也挑个喜欢的？”来源：[消费者修订稿p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/consumer-ecommerce-excerpts.pdf#page=3)。它是情境提问，不是受访者证言。
+- **【创作文案】**“脸上这枚痘痘贴，能不能也挑个喜欢的？”来源：[消费者修订稿p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/consumer-ecommerce-excerpts.pdf#page=3)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/consumer-ecommerce-excerpts.pdf#page=3)）。它是情境提问，不是受访者证言。
 - **【创作文案】**拍摄顺序可用“挑今天想贴的图案 → 打开镜盒 → 按包装说明贴好 → 带着出门”。镜盒与图案有现成素材；真人连续操作要补拍。
 - **【创作文案】**礼盒玩法可用“自己贴盒面 → 挂到包上 → 打开镜盒照着贴”。已有DIY完成示例和挂包历史品牌图，完整动作过程尚缺。
 

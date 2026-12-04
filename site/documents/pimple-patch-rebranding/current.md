@@ -1,6 +1,6 @@
 # 痘痘贴 rebranding 电商素材库 · 唯一首读入口
 
-更新时间：**2026-12-04 09:48 +08:00**。用途：电商团队制作商品页、达人brief和顾客FAQ的可拆用资料库；ChatGPT Web从本文件开始。原产品页和完整消费者手册留本地保留；公开版只摘录电商所需原页。本库完成的是素材整理与证据分层，不代表新品牌文案、产品规格或包装已获最终批准。
+更新时间：**2026-12-04 09:53 +08:00**。用途：电商团队制作商品页、达人brief和顾客FAQ的可拆用资料库；ChatGPT Web从本文件开始。原产品页和完整消费者手册留本地保留；公开版只摘录电商所需原页。本库完成的是素材整理与证据分层，不代表新品牌文案、产品规格或包装已获最终批准。
 
 ## 一页项目摘要
 
@@ -27,7 +27,23 @@
 11. 亚洲配件历史原页摘录：https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf
 12. 本库验收记录：https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/acceptance.md
 
-## 已确认到什么程度
+## Pages无法读取时的Raw通路
++
++本轮普通浏览器与文件下载能打开Pages，但网页读取工具未成功解析部分Pages地址。请改读下列完整Raw链接；图片和PDF在同一目录有Raw副本，素材JSON也提供`raw_url`。Raw文件下载成功不等于文字型工具能识图，仍须实际打开原图或PDF页。
++
++- 品牌来路：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/brand-story.md
++- 产品对照：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/products.md
++- 素材索引：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/assets.md
++- 制作缺口：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/gaps.md
++- 来源与原页：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources.md
++- 素材JSON：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/assets.json
++- 消费者原页：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/consumer-ecommerce-excerpts.pdf
++- 品牌原页：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/brand-evidence-excerpts.pdf
++- 历史配件原页：https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf
++
++也可通过已授权的GitHub连接器读取仓库`calfnai/shanlelab-workspace`下`site/documents/pimple-patch-rebranding/`内的相同文件。工具打不开或不能识图时请列明具体文件，不把可下载当作已读图。
++
++## 已确认到什么程度
 
 - **品牌作品已找到：**白球鞋花朵与麻将图案包均见原品牌书p16；ATOMO FAFA与一只脏猴联名有原页，不能据此推导痘痘贴授权。
 - **原素材已找到：**贴片、揭膜、手臂、镜盒、珠链与DIY示例来自消费者原稿；图案／配件的具体SKU仍须核对。

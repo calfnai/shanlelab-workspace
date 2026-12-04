@@ -1,6 +1,6 @@
 # 产品与选购依据
 
-更新：2026-12-04 09:48 +08:00。下面分开记录当前官网页面与2026-10-26目录。**只有官网页面本次证实可公开选购；其他八条现售状态、具体SKU和实时价格待团队确认。** 库内 C-* 为检索编号，不是厂家SKU。没有查到可确认的 SLL-PP 编码映射或完整现包装背标。
+更新：2026-12-04 09:53 +08:00。下面分开记录当前官网页面与2026-10-26目录。**只有官网页面本次证实可公开选购；其他八条现售状态、具体SKU和实时价格待团队确认。** 库内 C-* 为检索编号，不是厂家SKU。没有查到可确认的 SLL-PP 编码映射或完整现包装背标。
 
 ## 当前官网页面
 
@@ -15,7 +15,7 @@
 | 状态 | 产品API `available=true` | 这是页面／API所示状态；未进行真实购买、目的地供货或履约验证。 |
 | 材质与说明 | 当前正文未给完整成分、佩戴时间或适用人群 | 不从历史报价资料替当前SKU补写。 |
 
-![官网72片全套平铺](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-2.png)
+![官网72片全套平铺](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/media/shopify-2.png)
 
 ## 中国／亚洲目录：历史资料，现售待核
 
@@ -54,7 +54,7 @@ Q-US-EU 为同批 US Edition 英文资料，源币种USD。美国版资料被目
 | DIY | 未证实附送 | 历史配置页标3张transfer sticker；有DIY完成示例 | 图上可见三角DIY贴纸；张数、工艺、随盒标配待核 |
 | 价格 | 旧建议价CNY35.9，现价缺失 | 旧建议价CNY79.9，现价缺失 | 本次访问USD24.99；不是旧USD19.9目录价 |
 
-历史配件依据：[原亚洲介绍p5 / 摘录p1](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=1)（配置），[原p6 / 摘录p2](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=2)（拆链），[原p7 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=3)（DIY），[原p8 / 摘录p4](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=4)（挂包）。这些不是当前逐SKU的装箱证明。
+历史配件依据：[原亚洲介绍p5 / 摘录p1](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=1)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=1)）（配置），[原p6 / 摘录p2](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=2)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=2)）（拆链），[原p7 / 摘录p3](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=3)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=3)）（DIY），[原p8 / 摘录p4](https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=4)（[Raw备用](https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/sources/asia-kit-excerpts.pdf#page=4)）（挂包）。这些不是当前逐SKU的装箱证明。
 
 ## 材质、适用性与用法
 
