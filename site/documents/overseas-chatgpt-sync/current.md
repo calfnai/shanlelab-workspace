@@ -89,6 +89,12 @@ https://calfnai.github.io/shanlelab-workspace/documents/booth-designer-handoff-v
 
 取消/否决边界：不恢复ArtSticker半墙、旧重型柜墙和被否决的单面纯文字外背板；MLBB当前3×3与凡几/Nowre历史资料分开。PIMPLE已取消的展位内容不重新加入；这不等于所有历史痘痘贴目录站点已删除。
 
+### 痘痘贴 rebranding 电商素材库（新增 · 2026-12-04）
+
+独立首读入口：https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/current.md
+
+品牌来路、图案上脸、挂件DIY与选购资料已按来源整理。现售官网72片礼盒与历史亚洲36片包装分开；设计师真实起源、现售SKU映射与部分现价待核实。此新增资料库不恢复已取消PIMPLE展位；原产品页与手册保留。
+
 ## 两端如何保持同步
 
 - 这份current.md始终原位更新，历史由Git保留，不不断新增“最终最终版”。共享项目JSON中的选定/撤销/发送状态与最新原始确认一起判断。

@@ -1,0 +1,83 @@
+{
+  "id": "pimple-patch-rebranding",
+  "title": "痘痘贴 · 电商素材库",
+  "en": "20 / PIMPLE PATCH LIBRARY",
+  "lifecycle": "ongoing",
+  "description": "品牌来路、图案上脸、镜盒DIY与选购素材；提供可拆用原图、来源和制作缺口。",
+  "conversation": "2ec10d3f",
+  "conversationName": "SHANLE及SHANLE LAB产品列表与使用说明（关联目录对话）",
+  "note": "本轮完成资料整理，未将故事草稿或历史目录升级为现售确认。官网72片USD24.99与旧亚洲36片资料分开；当前SKU、背标与部分现价待核。关联入口为已有海外目录对话，本轮接续请以独立current.md为准。",
+  "currentFocus": "电商商品页、达人brief与顾客FAQ取材；补齐当前SKU映射、说明与连续动作。",
+  "galleryLabel": "原图与品牌原页 · 状态见素材索引",
+  "items": [
+    {
+      "file": "documents/pimple-patch-rebranding/media/shopify-2.png",
+      "thumb": "documents/pimple-patch-rebranding/media/shopify-2.png",
+      "label": "官网72片礼盒 · 全套平铺",
+      "status": "官网商品图；本次读取核对",
+      "note": "保留原图比例、原LOGO；来源与具体使用范围见素材库。"
+    },
+    {
+      "file": "documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg",
+      "thumb": "documents/pimple-patch-rebranding/media/early-flower-shoes.jpeg",
+      "label": "品牌来路 · 白球鞋花朵",
+      "status": "原品牌书应用照片",
+      "note": "保留原图比例、原LOGO；来源与具体使用范围见素材库。"
+    },
+    {
+      "file": "documents/pimple-patch-rebranding/media/arm-detail.jpeg",
+      "thumb": "documents/pimple-patch-rebranding/media/arm-detail.jpeg",
+      "label": "贴片外观 · 手臂实拍",
+      "status": "消费者稿标注实拍；SKU待核",
+      "note": "保留原图比例、原LOGO；来源与具体使用范围见素材库。"
+    },
+    {
+      "file": "documents/pimple-patch-rebranding/media/diy-mirror-example.jpeg",
+      "thumb": "documents/pimple-patch-rebranding/media/diy-mirror-example.jpeg",
+      "label": "盒面DIY · 完成示例",
+      "status": "示例图；当前配件待核",
+      "note": "保留原图比例、原LOGO；来源与具体使用范围见素材库。"
+    }
+  ],
+  "links": [
+    {
+      "label": "电商素材库 · 图文浏览",
+      "href": "documents/pimple-patch-rebranding/index.html",
+      "kind": "document"
+    },
+    {
+      "label": "GPT Web · 唯一首读入口",
+      "href": "documents/pimple-patch-rebranding/current.md",
+      "kind": "document"
+    },
+    {
+      "label": "产品与选购对照",
+      "href": "documents/pimple-patch-rebranding/products.md",
+      "kind": "document"
+    },
+    {
+      "label": "原图与镜头索引",
+      "href": "documents/pimple-patch-rebranding/assets.md",
+      "kind": "document"
+    },
+    {
+      "label": "制作缺口",
+      "href": "documents/pimple-patch-rebranding/gaps.md",
+      "kind": "document"
+    },
+    {
+      "label": "来源与版本",
+      "href": "documents/pimple-patch-rebranding/sources.md",
+      "kind": "document"
+    },
+    {
+      "label": "复制给GPT Web的指令",
+      "href": "documents/pimple-patch-rebranding/gpt-web-instructions.txt",
+      "kind": "document"
+    }
+  ],
+  "sync": {
+    "checkedAt": "2026-12-04",
+    "status": "公开资料库已整理；发布与文件验证见库内acceptance.md。"
+  }
+}

@@ -1,0 +1,10 @@
+请读取这套「痘痘贴rebranding电商素材库」，作为本对话上下文：
+https://github.com/calfnai/shanlelab-workspace/blob/main/site/documents/pimple-patch-rebranding/current.md
+若GitHub页面无法读取，使用原始Markdown：
+https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/site/documents/pimple-patch-rebranding/current.md
+或Pages：
+https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/current.md
+
+请先沿current.md打开brand-story.md、products.md、assets.md、gaps.md和sources.md，再实际打开白球鞋、麻将包、官网上脸、贴片实拍、袋装／礼盒对比、DIY示例及相关PDF页。输出一份电商可拆用的「品牌一句话＋商品页模块＋达人brief＋顾客FAQ」草稿，每条事实附原图或来源链接，把品牌事实、创作文案、待访谈分开。
+消费者品牌句先用：闪乐 LAB 做惯了给穿搭加点个性的潮流贴饰，就想把痘痘贴也做成出门前能搭着妆挑的一款。
+设计师真实起源、首创、现售SKU映射、部分现价与背标说明仍待核实。保留同事原产品页；不要把旧建议价当现价、36片与72片合并、AI当实拍、旧IP合作当痘痘贴授权，或把未确认提案列为现售。缺资料就列缺口，不补写。打不开文件或看不到图片时逐项说明；不要只读current摘要就声称已读原件。不修改长期记忆或项目说明。

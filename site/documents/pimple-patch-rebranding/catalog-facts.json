@@ -1,0 +1,230 @@
+{
+  "updated": "2026-12-04 09:48 +08:00",
+  "current_shopify_product": {
+    "record_id": "SHOP-8782596866226",
+    "market": "官网当前USD访客市场；目的地供货待核",
+    "name": "Pimple Patch Kit by SHANLE LAB",
+    "product_id": 8782596866226,
+    "variant_id": 47240507162802,
+    "confirmed_sale_sku": null,
+    "price": {
+      "amount": 24.99,
+      "currency": "USD",
+      "type": "本次公开页面与API所示售价，未含结账运税"
+    },
+    "patch_count": 72,
+    "stated_accessories": [
+      "三角镜盒／可重复使用收纳盒",
+      "matching bracelet（官网原文称谓）"
+    ],
+    "visual_accessories": [
+      "可见挂链",
+      "可见三角DIY贴纸；张数、工艺及是否每盒附送未由当前正文确认"
+    ],
+    "material": null,
+    "instructions": null,
+    "url": "https://shanle-lab.com/products/pre-order-pimple-patch-kit-by-shanle-lab",
+    "observed_at": "2026-12-04 09:48 +08:00",
+    "status": "官网公开在售页面；API available=true；未核实下单履约／单一颜色SKU",
+    "source": "S",
+    "images": [
+      "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-1.jpg",
+      "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-2.png",
+      "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/shopify-3.png"
+    ]
+  },
+  "historical_catalog_records": [
+    {
+      "record_id": "C-ASIA-01",
+      "market": "PimplePatch-Asia",
+      "source_item_no": "Glow Kit(Yellow Box)",
+      "name": "Pimple Patch Kit – Yellow Box (Glow Kit)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 79.9,
+        "currency": "CNY",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 4
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "历史包装图标36；现售待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-asia-01.jpeg",
+      "source": "Q-ASIA",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (Asia Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 4
+    },
+    {
+      "record_id": "C-ASIA-02",
+      "market": "PimplePatch-Asia",
+      "source_item_no": "Shine Kit(Purple Box)",
+      "name": "Pimple Patch Kit – Purple Box (Shine Kit)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 79.9,
+        "currency": "CNY",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 5
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "历史包装图标36；现售待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-asia-02.jpeg",
+      "source": "Q-ASIA",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (Asia Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 5
+    },
+    {
+      "record_id": "C-ASIA-03",
+      "market": "PimplePatch-Asia",
+      "source_item_no": "Red 18 designs X2（（with Box）",
+      "name": "Pimple Patch Basic 1.0 – Cool Peach (18 designs ×2)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 bag",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 35.9,
+        "currency": "CNY",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 6
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "18×2=36（由名称推算，非实物点数）",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-asia-03.jpeg",
+      "source": "Q-ASIA",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (Asia Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 6
+    },
+    {
+      "record_id": "C-ASIA-04",
+      "market": "PimplePatch-Asia",
+      "source_item_no": "Yellow 18 designs X2（（with Box）",
+      "name": "Pimple Patch Basic 1.0 – Trendy Orange (18 designs ×2)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 bag",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 35.9,
+        "currency": "CNY",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 7
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "18×2=36（由名称推算，非实物点数）",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-asia-04.jpeg",
+      "source": "Q-ASIA",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (Asia Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 7
+    },
+    {
+      "record_id": "C-US-EU-01",
+      "market": "PimplePatch-US-EU",
+      "source_item_no": "Shine kit(Purple Box)",
+      "name": "Pimple Patch Kit – Purple Box (Shine Kit)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 19.9,
+        "currency": "USD",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 4
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "图上数字不够清晰；逐款片数待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-us-eu-01.jpeg",
+      "source": "Q-US-EU",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (US Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 4
+    },
+    {
+      "record_id": "C-US-EU-02",
+      "market": "PimplePatch-US-EU",
+      "source_item_no": "Glow Kit(Yellow Box)",
+      "name": "Pimple Patch Kit – Yellow Box (Glow Kit)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 19.9,
+        "currency": "USD",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 5
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "目录包装图可见72；现售待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-us-eu-02.jpeg",
+      "source": "Q-US-EU",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (US Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 5
+    },
+    {
+      "record_id": "C-US-EU-03",
+      "market": "PimplePatch-US-EU",
+      "source_item_no": "RED BOX(DESIGN 01)",
+      "name": "Pimple Patch Basic – Red Box (Design 01)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 Box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 5.9,
+        "currency": "USD",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 6
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "目录三角盒正面标36；现售待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-us-eu-03.jpeg",
+      "source": "Q-US-EU",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (US Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 6
+    },
+    {
+      "record_id": "C-US-EU-04",
+      "market": "PimplePatch-US-EU",
+      "source_item_no": "YELLOW BOX(DESIGN 02)",
+      "name": "Pimple Patch Basic – Yellow Box (Design 02)",
+      "barcode": null,
+      "confirmed_sale_sku": null,
+      "pack": "1 Box",
+      "status": "历史目录记录；不是已核实在售SKU",
+      "retail_reference": {
+        "amount": 5.9,
+        "currency": "USD",
+        "type": "2026-10-26资料建议零售价；不是当前成交价",
+        "source_row": 7
+      },
+      "material_reference": "Cellulose Gum, Hydrogenated (Styrene/Butadiene)Copolymer, Mineral Oil, Glyceryl Hydrogenated Rosinate,Propylene Glycol, Melaleuca alternifolia (Tea Tree) Leaf Oil, Salicylic Acid,Cyclodextrin, Other Trace Ingredients: Madecassoside",
+      "material_status": "资料载明；对应市场现包装背标未核实",
+      "patch_count": "目录三角盒正面标36；现售待核",
+      "image": "https://calfnai.github.io/shanlelab-workspace/documents/pimple-patch-rebranding/media/catalog-us-eu-04.jpeg",
+      "source": "Q-US-EU",
+      "source_filename": "SHANLE LAB-Pimple Patch-Quotation (US Edition)-1026DS-EN.xlsx",
+      "source_sheet": "Price List",
+      "source_row": 7
+    }
+  ]
+}
