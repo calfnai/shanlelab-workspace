@@ -2,7 +2,8 @@ import * as THREE from 'three';
 import {OrbitControls} from './vendor/OrbitControls.js';
 import {RoomEnvironment} from './vendor/RoomEnvironment.js';
 import {createCabinet,createMaterials,SPEC} from './cabinet.js';
-import {loadArt,createDisplayModules,box} from './merch.js?v=adjustable-20261204';
+import {loadArt,createDisplayModules} from './merch.js?v=adjustable-20261204';
+import {loadBrandMaterials,createBrandMaterials} from './brand-materials.js?v=materials-20261205';
 
 const $=s=>document.querySelector(s),stage=$('#comparison'),host=$('#canvasHost');
 document.body.dataset.mode='all';
@@ -10,7 +11,7 @@ const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:tru
 const pmrem=new THREE.PMREMGenerator(renderer),room=new RoomEnvironment(),env=pmrem.fromScene(room,.05).texture;room.dispose();pmrem.dispose();
 const camera=new THREE.OrthographicCamera(-1,1,1,-1,.01,30);camera.position.set(2.8,2.1,5);
 const controls=new OrbitControls(camera,stage);controls.target.set(0,.82,0);controls.enableDamping=false;controls.enablePan=true;controls.minZoom=.55;controls.maxZoom=5;controls.maxPolarAngle=Math.PI*.49;controls.minPolarAngle=.05;controls.rotateSpeed=.7;controls.zoomSpeed=.7;
-let art=null,mode='all',view='iso',pitch=20*Math.PI/180,posterLean=5*Math.PI/180,bagLean=8*Math.PI/180,renderQueued=false,building=false;
+let art=null,brandArt=null,mode='all',view='iso',pitch=20*Math.PI/180,posterLean=5*Math.PI/180,bagLean=8*Math.PI/180,renderQueued=false,building=false;
 const studies=[];
 for(const id of ['A']){
  const scene=new THREE.Scene();scene.background=new THREE.Color('#eae9e2');scene.environment=env;scene.environmentIntensity=.4;
@@ -20,18 +21,14 @@ for(const id of ['A']){
  const floor=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.MeshStandardMaterial({color:'#eae9e2',roughness:1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.001;floor.receiveShadow=true;scene.add(floor);
  studies.push({id,scene,materials:createMaterials(),cabinet:null,display:null});
 }
-function brandHeader(cabinet){
- const mat=new THREE.MeshBasicMaterial({color:'#ee702b',toneMapped:false});box(cabinet,'proposed_small_brand_header',.67,.115,.006,0,1.491,.018,mat);
- const t=art.brand;const m=new THREE.Mesh(new THREE.PlaneGeometry(.59,.59*t.image.height/t.image.width),new THREE.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}));m.name='original_POP_STICKER_logotype';m.position.set(0,1.482,.0215);cabinet.add(m);
-}
-function applyViewVisibility(){for(const s of studies){s.cabinet?.traverse(o=>{if(o.name==='continuous_side_cheek')o.visible=view!=='side';});if(s.display){s.display.modules.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.guides.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.labels.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.stands.forEach(t=>t.payload.visible=view!=='stand');s.display.guides.visible=view!=='stand'&&$('#guides').checked;s.display.labels.visible=$('#labels').checked;}}}
+function applyViewVisibility(){for(const s of studies){s.cabinet?.traverse(o=>{if(o.name==='continuous_side_cheek')o.visible=view!=='side';});if(s.display){s.display.modules.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.guides.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.labels.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.root.visible=$('#showProducts').checked;s.branding.root.visible=$('#showBranding').checked;s.display.stands.forEach(t=>t.payload.visible=view!=='stand');s.display.guides.visible=view!=='stand'&&$('#guides').checked;s.display.labels.visible=$('#labels').checked;}}}
 function disposeTree(o,keepMaterials=false){o.traverse(m=>{m.geometry?.dispose();if(!keepMaterials&&m.material){for(const mat of Array.isArray(m.material)?m.material:[m.material])if(!mat.userData.shared)mat.dispose();}});}
 function build(){
  if(!art)return;building=true;
  for(const s of studies){
   if(s.cabinet){s.scene.remove(s.cabinet);disposeTree(s.cabinet,true);}
   if(s.display){s.scene.remove(s.display.root);disposeTree(s.display.root,true);}
-  s.cabinet=createCabinet(s.materials,{pitch});s.cabinet.userData.spec.quantity=1;brandHeader(s.cabinet);s.scene.add(s.cabinet);
+  s.cabinet=createCabinet(s.materials,{pitch});s.cabinet.userData.spec.quantity=1;s.branding=createBrandMaterials(brandArt,pitch);s.cabinet.add(s.branding.root);s.scene.add(s.cabinet);
   s.display=createDisplayModules(s.id,pitch,art,{posterLean,bagLean});s.scene.add(s.display.root);
  }
  applyViewVisibility();updateAngleInfo();$('#slopeValue').value=`${Math.round(pitch*180/Math.PI)}°`;building=false;requestRender();
@@ -63,7 +60,7 @@ function setView(name){
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
 function updateAngleInfo(){$('#angleA').textContent=`海报后仰 ${Math.round(posterLean*180/Math.PI)}° · 包包后仰 ${Math.round(bagLean*180/Math.PI)}°`;$('#posterTiltValue').value=`${Math.round(posterLean*180/Math.PI)}°`;$('#bagTiltValue').value=`${Math.round(bagLean*180/Math.PI)}°`;}
 for(const kind of ['poster','bag'])$('#'+kind+'Tilt').addEventListener('input',e=>{const lean=Number(e.target.value)*Math.PI/180;if(kind==='poster')posterLean=lean;else bagLean=lean;for(const s of studies)s.display.stands.filter(t=>t.kind===kind).forEach(t=>t.setLean(lean));updateAngleInfo();requestRender();});
-$('#reset').onclick=()=>setView(view);$('#slope').addEventListener('input',e=>{pitch=Number(e.target.value)*Math.PI/180;build();});$('#guides').onchange=()=>{applyViewVisibility();requestRender();};$('#labels').onchange=()=>{applyViewVisibility();requestRender();};
+$('#reset').onclick=()=>setView(view);$('#slope').addEventListener('input',e=>{pitch=Number(e.target.value)*Math.PI/180;build();});$('#guides').onchange=()=>{applyViewVisibility();requestRender();};$('#labels').onchange=()=>{applyViewVisibility();requestRender();};for(const id of ['showBranding','showProducts'])$('#'+id).onchange=()=>{applyViewVisibility();requestRender();};
 // Controls respond only to the model windows; panel headings and notes keep normal button behavior.
 stage.addEventListener('pointerdown',e=>{if(!e.target.closest('.viewport'))e.stopPropagation();},true);
 controls.addEventListener('change',requestRender);
@@ -79,8 +76,8 @@ stage.addEventListener('pointerup',e=>{
 function saveBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
 $('#saveImage').onclick=()=>{render();const c=document.createElement('canvas');c.width=renderer.domElement.width;c.height=renderer.domElement.height;const cx=c.getContext('2d');cx.drawImage(renderer.domElement,0,0);const bounds=host.getBoundingClientRect(),scale=c.width/bounds.width;for(const s of studies){const panel=$(`[data-option="${s.id}"]`);if(!panel.offsetParent)continue;const r=panel.getBoundingClientRect(),x=(r.left-bounds.left)*scale,y=(r.top-bounds.top)*scale;cx.fillStyle='#f7f6f1';cx.fillRect(x,y,r.width*scale,86*scale);cx.fillStyle='#45503b';cx.font=`500 ${18*scale}px sans-serif`;cx.fillText(s.id+' / '+panel.querySelector('h2').textContent,x+20*scale,y+37*scale);cx.font=`${11*scale}px sans-serif`;cx.fillText('A · 上层应用 / 中层样品 / 下层库存 · 坡度测试 '+Math.round(pitch*180/Math.PI)+'°',x+20*scale,y+62*scale);const note=panel.querySelector('.panel-note').getBoundingClientRect();cx.fillStyle='#f7f6f1';cx.fillRect(x,(note.top-bounds.top)*scale,r.width*scale,note.height*scale);cx.fillStyle='#6f7b60';cx.fillText('原柜斜面保留 · 库存集中在最下层',x+20*scale,(note.top-bounds.top+30)*scale);}c.toBlob(blob=>saveBlob(blob,`SHANLE-A-layered-${mode}-${view}.png`));};
 $('#sourceButton').onclick=()=>$('#sourceDialog').showModal();$('#closeSource').onclick=()=>$('#sourceDialog').close();$('#sourceDialog').onclick=e=>{if(e.target===$('#sourceDialog'))$('#sourceDialog').close();};
-new ResizeObserver(requestRender).observe(stage);window.addEventListener('resize',requestRender);setView('iso');
-window.review={renderer,camera,controls,studies,SPEC,setView,render,getState:()=>({mode,view,slopeDegrees:Math.round(pitch*180/Math.PI),posterRearLeanDegrees:Math.round(posterLean*180/Math.PI),bagRearLeanDegrees:Math.round(bagLean*180/Math.PI),physicalCabinets:1,modulesPerCabinet:studies.map(s=>s.display?.modules.length||0)}),setSlope:d=>{$('#slope').value=d;pitch=d*Math.PI/180;build();}};
+new ResizeObserver(requestRender).observe(stage);window.addEventListener('resize',requestRender);window.addEventListener('scroll',requestRender,{passive:true});setView('iso');
+window.review={renderer,camera,controls,studies,SPEC,setView,render,getState:()=>({mode,view,slopeDegrees:Math.round(pitch*180/Math.PI),posterRearLeanDegrees:Math.round(posterLean*180/Math.PI),bagRearLeanDegrees:Math.round(bagLean*180/Math.PI),physicalCabinets:1,materialsDraftVisible:$('#showBranding').checked,productsVisible:$('#showProducts').checked,modulesPerCabinet:studies.map(s=>s.display?.modules.length||0)}),setSlope:d=>{$('#slope').value=d;pitch=d*Math.PI/180;build();}};
 try{
- art=await loadArt();art.brand=await new THREE.TextureLoader().loadAsync('assets/brand/POP-STICKER-white.png');art.brand.colorSpace=THREE.SRGBColorSpace;build();const params=new URLSearchParams(location.search);if(['iso','front','back','side','module','stand'].includes(params.get('view')))setView(params.get('view'));$('#loading').hidden=true;window.modelReady=true;requestRender();
+ [art,brandArt]=await Promise.all([loadArt(),loadBrandMaterials()]);build();const params=new URLSearchParams(location.search);if(['iso','front','back','side','module','stand'].includes(params.get('view')))setView(params.get('view'));$('#loading').hidden=true;window.modelReady=true;requestRender();
 }catch(e){console.error(e);$('#loading').textContent='素材未能载入，请刷新或打开源码包的本地服务。';window.modelError=String(e);}

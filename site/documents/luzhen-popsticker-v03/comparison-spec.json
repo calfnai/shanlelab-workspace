@@ -1,5 +1,5 @@
 {
-  "version": "20261204-v03-A-adjustable",
+  "version": "20261205-v03-A-materials-draft",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
@@ -71,5 +71,36 @@
     "initialBagRearLeanDegrees": 8,
     "angleDefinition": "相对于世界竖直方向向后仰；与层板坡度独立",
     "joints": "下部支臂轴＋上部托面轴；白色手拧旋钮与底部脚垫参考图示"
+  },
+  "materialsDraft": {
+    "status": "用户提供的物料初稿试装，非印刷确认",
+    "source": "reference/materials-dimensions-20261205.jpg",
+    "hangingMm": [
+      436,
+      313
+    ],
+    "headerHeightMm": 83,
+    "headerWidthEstimateMm": 665,
+    "slogansMm": {
+      "passion": [
+        505,
+        64
+      ],
+      "social": [
+        247,
+        52
+      ],
+      "fashion": [
+        458,
+        65
+      ]
+    },
+    "shelfStripMm": [
+      1500,
+      69
+    ],
+    "installationStatus": "位置及未标横条宽度为估算；正面试装，背面画面未提供",
+    "pending": "侧面POP YOUR MIND及下侧品牌贴待独立原稿与尺寸",
+    "observation": "上层商品会遮挡低位83mm横条及吊牌下沿，需带实物复核"
   }
 }

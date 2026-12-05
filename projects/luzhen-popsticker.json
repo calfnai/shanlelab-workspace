@@ -3,54 +3,58 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "A原柜三层陈列：上层海报和包包改用双关节透明支架，可独立调角；中层单件样品，最下层对应库存。",
+  "description": "A原柜三层陈列加入用户新物料初稿；可切换空柜与带货，核对吊牌、横条与商品之间的遮挡。保留双关节透明支架和独立调角。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "A为用户指定继续方向；B退出，水平层板不在范围内。新支架模型参考视频和截图，底座110×135mm、托面105×130mm均为估算，需按实购款核对。每组海报/包包各一支、共16支仅为模型示意，不代表已定采购数。2组真实案例重复示范8个位置；主推名单、尺寸与稳定性未作确认。",
-  "currentFocus": "只在A上更新。参考用户新提供的可调支架视频与截图，上层海报和包包分别调后仰角，可查看双关节结构。原柜斜板、每面4个主推位置、中层样品和下层库存保持；支架占地尺寸为估算。",
+  "note": "物料为用户初稿，未作印刷确认。只预览正面，背面未提供；83mm横条宽665mm和安装位置为估算；侧面两款贴纸待独立原稿与尺寸。A原柜、8个位置、中层样品和最下层库存保持。支架尺寸为估算，16支仅模型示意；2组真实案例重复示范8个位置，最终主推名单未定。",
+  "currentFocus": "用尺寸图原画面试装：吊牌436×313mm、横条高83mm、层板长条1500×69mm。上层海报和包包会遮挡低位横条及吊牌下沿，待带实物核对。",
   "items": [
     {
-      "file": "documents/luzhen-popsticker-v03/images/adjustable-overview.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-overview-thumb.webp",
-      "label": "A · 上层新增可调支架",
-      "status": "A更新 · 支架尺寸估算",
-      "note": "海报与包包独立调角；中层单件样品、下层库存保持。"
+      "file": "documents/luzhen-popsticker-v03/images/materials-comparison.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/materials-comparison-thumb.webp",
+      "label": "新物料 · 空柜与带货对照",
+      "status": "物料初稿试装 · 待核对",
+      "note": "同一柜体与画面，对照上货后横条及吊牌下沿的遮挡。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/adjustable-detail.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-detail-thumb.webp",
-      "label": "A · 单款三层对应",
-      "status": "A更新 · 支架尺寸估算",
-      "note": "默认海报后仰5°、包包后仰8°，角度为可调测试值，非最终摆位确认。"
+      "file": "documents/luzhen-popsticker-v03/images/materials-stocked-iso.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/materials-stocked-iso-thumb.webp",
+      "label": "A · 新物料带货预览",
+      "status": "物料初稿试装 · 待核对",
+      "note": "海报与包包仍用可调支架；中层单件样品、最下层对应库存。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/adjustable-stand.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/adjustable-stand-thumb.webp",
-      "label": "A · 双关节支架近看",
-      "status": "A更新 · 支架尺寸估算",
-      "note": "暂隐海报和包包，查看透明底座、两处转轴、白色手拧旋钮、托勾与脚垫；尺寸为估算。"
+      "file": "documents/luzhen-popsticker-v03/images/materials-empty-front.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/materials-empty-front-thumb.webp",
+      "label": "新物料 · 空柜正面",
+      "status": "物料初稿试装 · 待核对",
+      "note": "尺寸图中的原画面裁切试装，右吊牌留白保留；侧面贴纸待独立原稿与尺寸。"
     }
   ],
   "links": [
     {
-      "label": "打开 Three.js · A可调支架版",
-      "href": "documents/luzhen-popsticker-v03/?v=adjustable-20261204"
+      "label": "打开 Three.js · A新物料试装",
+      "href": "documents/luzhen-popsticker-v03/?v=materials-20261205"
     },
     {
-      "label": "支架近看 · 双关节结构",
-      "href": "documents/luzhen-popsticker-v03/?view=stand&v=adjustable-20261204"
+      "label": "空柜与带货对照图",
+      "href": "documents/luzhen-popsticker-v03/images/materials-comparison.webp"
     },
     {
-      "label": "单款上下对应",
-      "href": "documents/luzhen-popsticker-v03/?view=module&v=adjustable-20261204"
+      "label": "用户物料尺寸图",
+      "href": "documents/luzhen-popsticker-v03/reference/materials-dimensions-20261205.jpg"
+    },
+    {
+      "label": "用户物料上柜合成图",
+      "href": "documents/luzhen-popsticker-v03/reference/materials-mockup-20261205.png"
     },
     {
       "label": "下载当前 Three.js 源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=adjustable-20261204"
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=materials-20261205"
     },
     {
-      "label": "支架视频参考帧",
-      "href": "documents/luzhen-popsticker-v03/reference/adjustable-stand.jpg"
+      "label": "支架近看 · 双关节结构",
+      "href": "documents/luzhen-popsticker-v03/?view=stand&v=materials-20261205"
     },
     {
       "label": "核对供应商原图",
@@ -77,6 +81,11 @@
       "date": "2026-12-04",
       "source": "用户提供可调支架视频与截图，并要求更新Three.js",
       "summary": "在A既定三层分工内，上层海报和包包分别采用双关节透明支架，角度独立于柜体坡度。新增独立调角与支架近看，尺寸按估算明确标注，未作为商品规格或采购数确认。"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "用户提供物料初稿合成图与尺寸图",
+      "summary": "将尺寸图原画面接入A版，新增物料及商品可见开关，保留右上吊牌留白。当前商品遮挡部分低位横条和吊牌下沿，待实物复核；未作为印刷或最终摆位确认。侧面两款贴纸待独立原稿与尺寸，背面画面未提供。"
     }
   ]
 }
