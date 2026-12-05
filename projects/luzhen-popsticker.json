@@ -3,12 +3,33 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "A原柜三层陈列加入用户新物料初稿；可切换空柜与带货，核对吊牌、横条与商品之间的遮挡。保留双关节透明支架和独立调角。",
+  "description": "A原柜中层扩陈：从每面4面改为两排×8面，两面共32个单层陈列面；12款候选重复展示，库存仍放最下层。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "物料为用户初稿，未作印刷确认。只预览正面，背面未提供；83mm横条宽665mm和安装位置为估算；侧面两款贴纸待独立原稿与尺寸。A原柜、8个位置、中层样品和最下层库存保持。支架尺寸为估算，16支仅模型示意；2组真实案例重复示范8个位置，最终主推名单未定。",
-  "currentFocus": "新增货盘建议v01：8款主推＋4款补充贴纸＋6个周边色款，共18个可售款，不上ART STICKER。按用户nov24参考表格式整理，选款、库存及新搭配待核对；保留A原柜新物料试装。",
+  "note": "中层单件稀疏摆法已退出。当前密度为试摆：每面2排×8面，两面32面，12款POP候选＋6周边色款仍共18。v02展示试贴用量40盒贴纸＋8件周边样品，可售264件建议未变，合计312件仅试配非采购确认；旧v01展示用量不再用。价格/结算留空，手机包两色款编码待核对。上层仍用两真实实拍示意8位置，不当作新货盘应用实拍。",
+  "currentFocus": "用户指出第二层货太少，本轮按柜子中层调整密度。上层仍为8个主推位置，中层12款候选铺32面，不叠库存；总12贴纸款＋6周边色款仍为18。中层147mm包装宽、177mm横向间距为测试值，实物尺寸及密度待核对。",
   "items": [
+    {
+      "file": "documents/luzhen-popsticker-v03/images/middle-density-comparison.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/middle-density-comparison-thumb.webp",
+      "label": "中层扩陈 · 4面改16面/每面",
+      "status": "修改稿 · 待核对",
+      "note": "32个单层陈列面不等于32款；12款候选重复展示，库存留在最下层。"
+    },
+    {
+      "file": "documents/luzhen-popsticker-v03/images/middle-dense-overall.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/middle-dense-overall-thumb.webp",
+      "label": "A · 中层两排完整选款",
+      "status": "修改稿 · 待核对",
+      "note": "上层8个主推位置及既有可调支架保持；上层仍以两实拍组合示意。"
+    },
+    {
+      "file": "documents/luzhen-popsticker-v03/images/middle-dense-close.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/middle-dense-close-thumb.webp",
+      "label": "中层近看 · 每面两排×8面",
+      "status": "修改稿 · 待核对",
+      "note": "全部使用真实目录原画面。新货盘及安装尺寸未作为确认。"
+    },
     {
       "file": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png",
       "thumb": "documents/luzhen-popsticker-v03/assortment/featured-pairings-thumb.webp",
@@ -20,40 +41,48 @@
       "file": "documents/luzhen-popsticker-v03/images/materials-comparison.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/materials-comparison-thumb.webp",
       "label": "新物料 · 空柜与带货对照",
-      "status": "物料初稿试装 · 待核对",
+      "status": "历史物料试装 · 旧中层已退出",
       "note": "同一柜体与画面，对照上货后横条及吊牌下沿的遮挡。"
     },
     {
       "file": "documents/luzhen-popsticker-v03/images/materials-stocked-iso.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/materials-stocked-iso-thumb.webp",
       "label": "A · 新物料带货预览",
-      "status": "物料初稿试装 · 待核对",
+      "status": "历史物料试装 · 旧中层已退出",
       "note": "海报与包包仍用可调支架；中层单件样品、最下层对应库存。"
     },
     {
       "file": "documents/luzhen-popsticker-v03/images/materials-empty-front.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/materials-empty-front-thumb.webp",
       "label": "新物料 · 空柜正面",
-      "status": "物料初稿试装 · 待核对",
+      "status": "历史物料试装 · 旧中层已退出",
       "note": "尺寸图中的原画面裁切试装，右吊牌留白保留；侧面贴纸待独立原稿与尺寸。"
     }
   ],
   "links": [
     {
-      "label": "下载货盘建议v01 · 按参考表格式",
-      "href": "documents/luzhen-popsticker-v03/assortment/luzhen-assortment-draft-v01.xlsx"
+      "label": "打开Three.js · 中层扩陈",
+      "href": "documents/luzhen-popsticker-v03/?v=middle-dense-20261205"
+    },
+    {
+      "label": "直接看中层 · 两排32面",
+      "href": "documents/luzhen-popsticker-v03/?view=middle&v=middle-dense-20261205"
+    },
+    {
+      "label": "下载货盘建议v02 · 展示用量联动更新",
+      "href": "documents/luzhen-popsticker-v03/assortment/luzhen-assortment-draft-v02.xlsx"
+    },
+    {
+      "label": "看中层调整前后",
+      "href": "documents/luzhen-popsticker-v03/images/middle-density-comparison.webp"
+    },
+    {
+      "label": "下载当前Three.js源码",
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=middle-dense-20261205"
     },
     {
       "label": "看8款主推搭配图",
       "href": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png"
-    },
-    {
-      "label": "打开 Three.js · A新物料试装",
-      "href": "documents/luzhen-popsticker-v03/?v=materials-20261205"
-    },
-    {
-      "label": "空柜与带货对照图",
-      "href": "documents/luzhen-popsticker-v03/images/materials-comparison.webp"
     },
     {
       "label": "用户物料尺寸图",
@@ -62,14 +91,6 @@
     {
       "label": "用户物料上柜合成图",
       "href": "documents/luzhen-popsticker-v03/reference/materials-mockup-20261205.png"
-    },
-    {
-      "label": "下载当前 Three.js 源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=materials-20261205"
-    },
-    {
-      "label": "支架近看 · 双关节结构",
-      "href": "documents/luzhen-popsticker-v03/?view=stand&v=materials-20261205"
     },
     {
       "label": "核对供应商原图",
@@ -106,6 +127,11 @@
       "date": "2026-12-05",
       "source": "用户要求推荐麓镇货盘，提供nov24备货表作为格式，并明确不上ART STICKER",
       "summary": "按参考格式新建啵啵贴和周边两页建议稿。8主推＋4补充贴纸＋6周边色款共18款；先以视觉区分及现有应用初选，不把niko首批量当作销量排名。首批可售264件、展示试贴24件只是起始试配；价格、结算留空。避开参考图带niko标识的磁带款，尚未作为最终选款或3D货盘。"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "用户指出第二排货太少",
+      "summary": "按柜子中层理解并修改：原每面4面单排退出，扩为每面两排×8面，共32个单层陈列面。12款候选重复铺开，不增加库存区或柜体，不带ART。货盘v02展示用量按3D实际陈列面逐款重算，待实物及用户核对；不是最终选款或采购数量。"
     }
   ]
 }

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import {RoundedBoxGeometry} from './vendor/RoundedBoxGeometry.js';
 import {createAdjustableStand} from './adjustable-stand.js?v=adjustable-20261204';
+import {createMiddleSelection} from './middle-selection.js?v=middle-dense-20261205';
 
 // All artwork below comes from the supplied photos or original catalog images.
 // Source coordinates refer to the 1920px-wide evidence images; hidden thickness is approximate.
@@ -75,27 +76,23 @@ export function createDisplayModules(option,pitch,art,{posterLean=5*Math.PI/180,
  const bagSets=SETS.filter(s=>s.phone);let count=0;
  for(const side of [1,-1])for(let col=0;col<4;col++){
   const s=bagSets[col%bagSets.length],frame=new THREE.Group(),id=++count;
-  frame.name=`set_${id}_${s.photo}`;frame.userData={module:id,setName:s.name,side,variant:'A',parts:['上层海报和包包','中层单件贴纸样品','下层对应库存盒']};frame.position.x=-.525+col*.350;if(side<0)frame.rotation.y=Math.PI;root.add(frame);
+  frame.name=`set_${id}_${s.photo}`;frame.userData={module:id,setName:s.name,side,variant:'A',parts:['上层海报和包包','中层连续贴纸选款面','下层对应库存盒']};frame.position.x=-.525+col*.350;if(side<0)frame.rotation.y=Math.PI;root.add(frame);
   // Upper original sloped shelf: information + applied bag only, no stock.
   const upper=new THREE.Group();upper.name='upper_poster_and_bag';upper.userData.layer='上层 · 海报与包包';upper.position.set(0,1.15-.036*Math.tan(pitch)+.009,.036);upper.rotation.x=pitch;frame.add(upper);
   const c=card(upper,s,art,.180),bag=appliedObject(upper,s,art,.200);
   const posterStand=createAdjustableStand(c,{kind:'poster',pitch,lean:posterLean});posterStand.root.position.set(-.082,.002,.100);upper.add(posterStand.root);stands.push(posterStand);
   const bagStand=createAdjustableStand(bag,{kind:'bag',pitch,lean:bagLean});bagStand.root.position.set(.075,.002,.100);upper.add(bagStand.root);stands.push(bagStand);
-  // Middle original sloped shelf: one thin, face-up original pack, no stock holder.
-  const middle=new THREE.Group();middle.name='middle_single_flat_sticker_sample';middle.userData.layer='中层 · 单件贴纸样品';middle.position.set(0,.90,0);middle.rotation.x=pitch;frame.add(middle);
-  box(middle,'thin_clear_sample_underlay',.157,.003,.116,0,.010,.218,acrylic);
-  const t=art.packs[s.pack],packH=.147*t.image.height/t.image.width;
-  const sample=new THREE.Mesh(new THREE.PlaneGeometry(.147,packH),new THREE.MeshBasicMaterial({map:t,transparent:true,alphaTest:.10,side:THREE.DoubleSide,toneMapped:false}));sample.name='one_face_up_original_sticker_pack';sample.rotation.x=-Math.PI/2;sample.position.set(0,.012,.218);middle.add(sample);
   // Lowest flat cabinet top: corresponding inventory only, safely within the 900mm envelope.
   const lower=new THREE.Group();lower.name='bottom_corresponding_stock';lower.userData.layer='下层 · 对应库存盒';lower.position.y=.520;frame.add(lower);
   const stock=stickerBox(lower,s,art);stock.position.set(0,.008,.333);
-  frame.userData.testSizeMm={columnWidth:350,cardHeight:180,bagHeight:200,samplePacks:1,stockPacksShown:9};frame.updateMatrixWorld(true);
+  frame.userData.testSizeMm={columnWidth:350,cardHeight:180,bagHeight:200,stockPacksShown:9};frame.updateMatrixWorld(true);
   const start=c.localToWorld(new THREE.Vector3(0,.005,.003)),end=start.clone().add(new THREE.Vector3(0,.215,0));
   const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints([start,end]),new THREE.LineDashedMaterial({color:'#587340',dashSize:.009,gapSize:.006,transparent:true,opacity:.8,depthTest:false}));line.name='gravity_vertical_reference';line.userData.module=id;line.computeLineDistances();guides.add(line);
-  for(const [y,z] of [[1.15-.335*Math.tan(pitch)-.010,.355],[.90-.365*Math.tan(pitch)-.010,.405],[.527,.446]]){
+  for(const [y,z] of [[1.15-.335*Math.tan(pitch)-.010,.355],[.527,.446]]){
    const label=moduleLabel(String(id).padStart(2,'0'));label.position.copy(frame.localToWorld(new THREE.Vector3(0,y,z)));label.userData.module=id;label.userData.side=side;labels.add(label);
   }
   modules.push(frame);
  }
- guides.visible=false;labels.visible=true;return {root,modules,stands,guides,labels};
+ const middle=createMiddleSelection(art.middle,pitch);root.add(middle.root);
+ guides.visible=false;labels.visible=true;return {root,modules,stands,guides,labels,middle};
 }

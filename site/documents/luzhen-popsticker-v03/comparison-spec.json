@@ -1,5 +1,5 @@
 {
-  "version": "20261205-v03-A-materials-draft",
+  "version": "20261205-v03-A-middle-dense",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
@@ -42,8 +42,8 @@
   ],
   "fixedFixture": "柜体斜层板保持不变；水平层板不在可选范围内",
   "layout": {
-    "top": "海报＋应用包包，各用双关节可调支架，无库存",
-    "middle": "同款一件贴纸样品，沿斜面平放，不带库存区",
+    "top": "8个应用展示位置，仍用两组现有实拍重复示意；最终搭配未定",
+    "middle": "连续薄层选款：每面2排×8面，两面32面；12款候选重复陈列，不叠库存",
     "bottom": "最下层平面放对应库存盒，按编号上下对齐",
     "perFace": 4,
     "faces": 2,
@@ -102,5 +102,18 @@
     "installationStatus": "位置及未标横条宽度为估算；正面试装，背面画面未提供",
     "pending": "侧面POP YOUR MIND及下侧品牌贴待独立原稿与尺寸",
     "observation": "上层商品会遮挡低位83mm横条及吊牌下沿，需带实物复核"
+  },
+  "middleSelection": {
+    "rowsPerFace": 2,
+    "columnsPerFace": 8,
+    "facingsPerFace": 16,
+    "totalFacings": 32,
+    "distinctDesigns": 12,
+    "packWidthMm": 147,
+    "columnPitchMm": 177,
+    "sameDesignsRepeated": true,
+    "stockOnMiddle": false,
+    "source": "assortment/middle-selection.json",
+    "status": "密度修改稿，未确认最终货盘"
   }
 }

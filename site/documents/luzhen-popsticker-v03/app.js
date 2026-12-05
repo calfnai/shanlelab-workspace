@@ -2,8 +2,9 @@ import * as THREE from 'three';
 import {OrbitControls} from './vendor/OrbitControls.js';
 import {RoomEnvironment} from './vendor/RoomEnvironment.js';
 import {createCabinet,createMaterials,SPEC} from './cabinet.js';
-import {loadArt,createDisplayModules} from './merch.js?v=adjustable-20261204';
+import {loadArt,createDisplayModules} from './merch.js?v=middle-dense-20261205';
 import {loadBrandMaterials,createBrandMaterials} from './brand-materials.js?v=materials-20261205';
+import {loadMiddleSelectionArt} from './middle-selection.js?v=middle-dense-20261205';
 
 const $=s=>document.querySelector(s),stage=$('#comparison'),host=$('#canvasHost');
 document.body.dataset.mode='all';
@@ -21,7 +22,7 @@ for(const id of ['A']){
  const floor=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.MeshStandardMaterial({color:'#eae9e2',roughness:1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.001;floor.receiveShadow=true;scene.add(floor);
  studies.push({id,scene,materials:createMaterials(),cabinet:null,display:null});
 }
-function applyViewVisibility(){for(const s of studies){s.cabinet?.traverse(o=>{if(o.name==='continuous_side_cheek')o.visible=view!=='side';});if(s.display){s.display.modules.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.guides.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.labels.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.root.visible=$('#showProducts').checked;s.branding.root.visible=$('#showBranding').checked;s.display.stands.forEach(t=>t.payload.visible=view!=='stand');s.display.guides.visible=view!=='stand'&&$('#guides').checked;s.display.labels.visible=$('#labels').checked;}}}
+function applyViewVisibility(){for(const s of studies){s.cabinet?.traverse(o=>{if(o.name==='continuous_side_cheek')o.visible=view!=='side';});if(s.display){s.display.modules.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.middle.items.forEach(m=>m.visible=view!=='stand'&&(view!=='module'||m.userData.isFocusSample));s.display.guides.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.labels.children.forEach(m=>m.visible=!['module','stand'].includes(view)||m.userData.module===1);s.display.root.visible=$('#showProducts').checked;s.branding.root.visible=$('#showBranding').checked;s.display.stands.forEach(t=>t.payload.visible=view!=='stand');s.display.guides.visible=view!=='stand'&&$('#guides').checked;s.display.labels.visible=$('#labels').checked;}}}
 function disposeTree(o,keepMaterials=false){o.traverse(m=>{m.geometry?.dispose();if(!keepMaterials&&m.material){for(const mat of Array.isArray(m.material)?m.material:[m.material])if(!mat.userData.shared)mat.dispose();}});}
 function build(){
  if(!art)return;building=true;
@@ -43,7 +44,7 @@ function render(){
   const el=$(`[data-viewport="${s.id}"]`);if(!el.offsetParent)continue;
   const r=el.getBoundingClientRect(),x=r.left-bounds.left,y=bounds.bottom-r.bottom;
   s.display?.labels.children.forEach(m=>m.visible=(!['module','stand'].includes(view)||m.userData.module===1)&&m.userData.side===(camera.position.z>=0?1:-1));
-  const aspect=r.width/r.height,vertical=view==='stand'?Math.max(.40,.42/aspect):(view==='module'?Math.max(.98,.48/aspect):Math.max(1.9,1.85/aspect));
+  const aspect=r.width/r.height,vertical=view==='stand'?Math.max(.40,.42/aspect):view==='middle'?Math.max(.70,1.65/aspect):(view==='module'?Math.max(.98,.48/aspect):Math.max(1.9,1.85/aspect));
   camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();
   renderer.setViewport(x,y,r.width,r.height);renderer.setScissor(x,y,r.width,r.height);renderer.render(s.scene,camera);
  }
@@ -52,10 +53,10 @@ function render(){
 function requestRender(){if(!renderQueued){renderQueued=true;requestAnimationFrame(render);}}
 function setView(name){
  view=name;camera.zoom=1;
- const configs={iso:{target:[0,.82,0],pos:[2.5,1.95,5]},front:{target:[0,.82,0],pos:[0,.82,5]},back:{target:[0,.82,0],pos:[0,.82,-5]},side:{target:[0,.82,0],pos:[5,.82,.001]},module:{target:[-.525,.98,.20],pos:[.14,1.27,2.35]},stand:{target:[-.525,1.23,.13],pos:[.16,1.52,1.30]}};
+ const configs={iso:{target:[0,.82,0],pos:[2.5,1.95,5]},front:{target:[0,.82,0],pos:[0,.82,5]},back:{target:[0,.82,0],pos:[0,.82,-5]},side:{target:[0,.82,0],pos:[5,.82,.001]},middle:{target:[0,.83,.22],pos:[0,1.75,2.1]},module:{target:[-.525,.98,.20],pos:[.14,1.27,2.35]},stand:{target:[-.525,1.23,.13],pos:[.16,1.52,1.30]}};
  const c=configs[name];controls.target.set(...c.target);camera.position.set(...c.pos);controls.update();applyViewVisibility();
  document.querySelectorAll('[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===name));
- $('#viewHint').textContent=name==='stand'?'暂隐海报和包包，查看双关节与托勾（尺寸示意）':name==='side'?'端板暂时隐藏，检查三层的角度与净空':(name==='module'?'只看第01款：上层应用 / 中层样品 / 下层库存':'同款上下对应 · 原柜斜层板保持不变');$('#pickInfo').hidden=true;requestRender();
+ $('#viewHint').textContent=name==='stand'?'暂隐海报和包包，查看双关节与托勾（尺寸示意）':name==='middle'?'中层每面2排×8面，12款重复展示；没有库存堆叠':name==='side'?'端板暂时隐藏，检查三层的角度与净空':(name==='module'?'只看第01组及一件中层样品':'上层8组主推 · 中层完整选款 · 下层库存');$('#pickInfo').hidden=true;requestRender();
 }
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
 function updateAngleInfo(){$('#angleA').textContent=`海报后仰 ${Math.round(posterLean*180/Math.PI)}° · 包包后仰 ${Math.round(bagLean*180/Math.PI)}°`;$('#posterTiltValue').value=`${Math.round(posterLean*180/Math.PI)}°`;$('#bagTiltValue').value=`${Math.round(bagLean*180/Math.PI)}°`;}
@@ -67,17 +68,17 @@ controls.addEventListener('change',requestRender);
 let press=null;stage.addEventListener('pointerdown',e=>{const el=e.target.closest('.viewport');if(el)press={x:e.clientX,y:e.clientY,el};});
 stage.addEventListener('pointerup',e=>{
  if(!press)return;const down=press;press=null;if(Math.hypot(e.clientX-down.x,e.clientY-down.y)>5)return;const el=down.el;
- const s=studies.find(s=>s.id===el.dataset.viewport),r=el.getBoundingClientRect(),aspect=r.width/r.height,vertical=view==='stand'?Math.max(.40,.42/aspect):(view==='module'?Math.max(.98,.48/aspect):Math.max(1.9,1.85/aspect));
+ const s=studies.find(s=>s.id===el.dataset.viewport),r=el.getBoundingClientRect(),aspect=r.width/r.height,vertical=view==='stand'?Math.max(.40,.42/aspect):view==='middle'?Math.max(.70,1.65/aspect):(view==='module'?Math.max(.98,.48/aspect):Math.max(1.9,1.85/aspect));
  camera.left=-vertical*aspect/2;camera.right=vertical*aspect/2;camera.top=vertical/2;camera.bottom=-vertical/2;camera.updateProjectionMatrix();
- const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2),camera);const hit=ray.intersectObjects(s.display.modules.filter(m=>m.visible),true)[0];
- if(!hit){$('#pickInfo').hidden=true;return;}let node=hit.object;while(node&&!node.userData.module)node=node.parent;if(!node)return;
- const d=node.userData,panel=$('#pickInfo');panel.replaceChildren();const title=document.createElement('strong');title.textContent=`${s.id} / 第 ${d.module} 组 · ${d.setName}`;const text=document.createElement('span');text.textContent=`上层看海报和包包，中层看一件贴纸样品，最下层拿对应库存。三个位置编号相同；示意数量不代表备货量。`;panel.append(title,text);panel.hidden=false;
+ const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2),camera);const hit=ray.intersectObjects([...s.display.modules.filter(m=>m.visible),...s.display.middle.items.filter(m=>m.visible)],true)[0];
+ if(!hit){$('#pickInfo').hidden=true;return;}let node=hit.object;while(node&&!node.userData.module&&!node.userData.sku)node=node.parent;if(!node)return;
+ const d=node.userData,panel=$('#pickInfo');panel.replaceChildren();const title=document.createElement('strong');title.textContent=d.sku?`中层选款 / ${d.setName} · ${d.sku}`:`${s.id} / 第 ${d.module} 组 · ${d.setName}`;const text=document.createElement('span');text.textContent=d.sku?'单层贴纸样品，多陈列面重复展示；12款是货盘建议候选，库存留在最下层。':'上层看介绍牌和应用实物，中层选贴纸，最下层拿库存。上层仍用两组实拍案例示意8个位置，最终搭配未定。';panel.append(title,text);panel.hidden=false;
 });
 function saveBlob(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
 $('#saveImage').onclick=()=>{render();const c=document.createElement('canvas');c.width=renderer.domElement.width;c.height=renderer.domElement.height;const cx=c.getContext('2d');cx.drawImage(renderer.domElement,0,0);const bounds=host.getBoundingClientRect(),scale=c.width/bounds.width;for(const s of studies){const panel=$(`[data-option="${s.id}"]`);if(!panel.offsetParent)continue;const r=panel.getBoundingClientRect(),x=(r.left-bounds.left)*scale,y=(r.top-bounds.top)*scale;cx.fillStyle='#f7f6f1';cx.fillRect(x,y,r.width*scale,86*scale);cx.fillStyle='#45503b';cx.font=`500 ${18*scale}px sans-serif`;cx.fillText(s.id+' / '+panel.querySelector('h2').textContent,x+20*scale,y+37*scale);cx.font=`${11*scale}px sans-serif`;cx.fillText('A · 上层应用 / 中层样品 / 下层库存 · 坡度测试 '+Math.round(pitch*180/Math.PI)+'°',x+20*scale,y+62*scale);const note=panel.querySelector('.panel-note').getBoundingClientRect();cx.fillStyle='#f7f6f1';cx.fillRect(x,(note.top-bounds.top)*scale,r.width*scale,note.height*scale);cx.fillStyle='#6f7b60';cx.fillText('原柜斜面保留 · 库存集中在最下层',x+20*scale,(note.top-bounds.top+30)*scale);}c.toBlob(blob=>saveBlob(blob,`SHANLE-A-layered-${mode}-${view}.png`));};
 $('#sourceButton').onclick=()=>$('#sourceDialog').showModal();$('#closeSource').onclick=()=>$('#sourceDialog').close();$('#sourceDialog').onclick=e=>{if(e.target===$('#sourceDialog'))$('#sourceDialog').close();};
 new ResizeObserver(requestRender).observe(stage);window.addEventListener('resize',requestRender);window.addEventListener('scroll',requestRender,{passive:true});setView('iso');
-window.review={renderer,camera,controls,studies,SPEC,setView,render,getState:()=>({mode,view,slopeDegrees:Math.round(pitch*180/Math.PI),posterRearLeanDegrees:Math.round(posterLean*180/Math.PI),bagRearLeanDegrees:Math.round(bagLean*180/Math.PI),physicalCabinets:1,materialsDraftVisible:$('#showBranding').checked,productsVisible:$('#showProducts').checked,modulesPerCabinet:studies.map(s=>s.display?.modules.length||0)}),setSlope:d=>{$('#slope').value=d;pitch=d*Math.PI/180;build();}};
+window.review={renderer,camera,controls,studies,SPEC,setView,render,getState:()=>({mode,view,slopeDegrees:Math.round(pitch*180/Math.PI),posterRearLeanDegrees:Math.round(posterLean*180/Math.PI),bagRearLeanDegrees:Math.round(bagLean*180/Math.PI),physicalCabinets:1,materialsDraftVisible:$('#showBranding').checked,productsVisible:$('#showProducts').checked,modulesPerCabinet:studies.map(s=>s.display?.modules.length||0),middleSelection:studies[0].display?.middle.root.userData}),setSlope:d=>{$('#slope').value=d;pitch=d*Math.PI/180;build();}};
 try{
- [art,brandArt]=await Promise.all([loadArt(),loadBrandMaterials()]);build();const params=new URLSearchParams(location.search);if(['iso','front','back','side','module','stand'].includes(params.get('view')))setView(params.get('view'));$('#loading').hidden=true;window.modelReady=true;requestRender();
+ const loaded=await Promise.all([loadArt(),loadBrandMaterials(),loadMiddleSelectionArt()]);[art,brandArt]=loaded;art.middle=loaded[2];build();const params=new URLSearchParams(location.search);if(['iso','front','back','side','module','stand','middle'].includes(params.get('view')))setView(params.get('view'));$('#loading').hidden=true;window.modelReady=true;requestRender();
 }catch(e){console.error(e);$('#loading').textContent='素材未能载入，请刷新或打开源码包的本地服务。';window.modelError=String(e);}

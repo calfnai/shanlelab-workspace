@@ -1,0 +1,79 @@
+{
+  "status": "推荐候选，未定货盘；只测试中层陈列密度",
+  "columns": 8,
+  "rowsPerFace": 2,
+  "items": [
+    {
+      "sku": "SLL-POP-009",
+      "name": "萌宠聚会",
+      "image": "assets/middle-selection/SLL-POP-009.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-005",
+      "name": "花漾萌友",
+      "image": "assets/middle-selection/SLL-POP-005.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-069",
+      "name": "喵~",
+      "image": "assets/middle-selection/SLL-POP-069.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-008",
+      "name": "网球假日",
+      "image": "assets/middle-selection/SLL-POP-008.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-054",
+      "name": "i love me",
+      "image": "assets/middle-selection/SLL-POP-054.jpg",
+      "face": -1
+    },
+    {
+      "sku": "SLL-POP-019",
+      "name": "奔赴旅途",
+      "image": "assets/middle-selection/SLL-POP-019.jpg",
+      "face": -1
+    },
+    {
+      "sku": "SLL-POP-007",
+      "name": "涂鸦贴贴",
+      "image": "assets/middle-selection/SLL-POP-007.jpg",
+      "face": -1
+    },
+    {
+      "sku": "SLL-POP-053",
+      "name": "发财红中",
+      "image": "assets/middle-selection/SLL-POP-053.jpg",
+      "face": -1
+    },
+    {
+      "sku": "SLL-POP-036",
+      "name": "艺术萌宠",
+      "image": "assets/middle-selection/SLL-POP-036.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-042",
+      "name": "猫咪巡旅",
+      "image": "assets/middle-selection/SLL-POP-042.jpg",
+      "face": 1
+    },
+    {
+      "sku": "SLL-POP-050",
+      "name": "喵喵书房",
+      "image": "assets/middle-selection/SLL-POP-050.jpg",
+      "face": -1
+    },
+    {
+      "sku": "SLL-POP-060",
+      "name": "躺平日常",
+      "image": "assets/middle-selection/SLL-POP-060.jpg",
+      "face": -1
+    }
+  ]
+}
