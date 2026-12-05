@@ -1,19 +1,18 @@
 {
-  "version": "20261205-v03-A-middle-dense",
+  "version": "20261205-v03-A-single-row-stops",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
     900,
     1600
   ],
-  "featuredModules": 8,
   "moduleDefinition": [
-    "介绍牌",
-    "周边应用实物",
-    "对应贴纸盒"
+    "上层POP选款",
+    "中层周边应用",
+    "最下层库存"
   ],
-  "sourceSets": 2,
-  "assortment": "2组真实包包案例重复示范8个主推位置，最终主推名单未定",
+  "sourceSets": "两组手机包应用实拍＋参考货盘中的周边原图＋真实POP目录图",
+  "assortment": "当前图示9款POP＋6周边色款，19个陈列位/面；双面重复，最终货盘未定",
   "maxUniqueDesigns": 20,
   "slopeDegrees": {
     "initial": 20,
@@ -22,10 +21,17 @@
     "authority": "待供应商复核，非生产尺寸"
   },
   "moduleTestMm": {
-    "columnWidth": 350,
-    "posterHeight": 180,
-    "bagHeight": 200,
-    "packWidth": 147
+    "popPosition": [
+      147,
+      105
+    ],
+    "peripheralPosition": [
+      110,
+      150
+    ],
+    "upperCenterPitch": 162,
+    "lowerCenterPitch": 128,
+    "peripheralCenterGapEstimate": 200
   },
   "candidates": [
     {
@@ -42,12 +48,11 @@
   ],
   "fixedFixture": "柜体斜层板保持不变；水平层板不在可选范围内",
   "layout": {
-    "top": "8个应用展示位置，仍用两组现有实拍重复示意；最终搭配未定",
-    "middle": "连续薄层选款：每面2排×8面，两面32面；12款候选重复陈列，不叠库存",
-    "bottom": "最下层平面放对应库存盒，按编号上下对齐",
-    "perFace": 4,
+    "top": "每面单排9个POP位置，147×105mm位置框",
+    "middle": "每面单排10个周边位置，左右各5，中间留空；110×150mm为试摆框，实物尺寸待量",
+    "bottom": "平面及柜内库存，件数仅示意",
     "faces": 2,
-    "inventoryCountStatus": "盒内数量仅示意，不代表备货量"
+    "slotCountIsSkuCount": false
   },
   "withdrawnOptions": {
     "B": "用户不再考虑",
@@ -65,12 +70,12 @@
     ],
     "armLengthMm": 90,
     "dimensionStatus": "仅模型估算，不是商品规格",
-    "illustratedCount": 16,
-    "purchaseQuantityStatus": "仅示意：海报和包包各一支，不代表已定采购数",
-    "initialPosterRearLeanDegrees": 5,
-    "initialBagRearLeanDegrees": 8,
+    "illustratedCount": 38,
+    "purchaseQuantityStatus": "只是38个位置的道具示意，不是采购数量",
     "angleDefinition": "相对于世界竖直方向向后仰；与层板坡度独立",
-    "joints": "下部支臂轴＋上部托面轴；白色手拧旋钮与底部脚垫参考图示"
+    "joints": "下部支臂轴＋上部托面轴；白色手拧旋钮与底部脚垫参考图示",
+    "initialStickerRearLeanDegrees": 5,
+    "initialPeripheralRearLeanDegrees": 8
   },
   "materialsDraft": {
     "status": "用户提供的物料初稿试装，非印刷确认",
@@ -103,17 +108,29 @@
     "pending": "侧面POP YOUR MIND及下侧品牌贴待独立原稿与尺寸",
     "observation": "上层商品会遮挡低位83mm横条及吊牌下沿，需带实物复核"
   },
-  "middleSelection": {
-    "rowsPerFace": 2,
-    "columnsPerFace": 8,
-    "facingsPerFace": 16,
-    "totalFacings": 32,
-    "distinctDesigns": 12,
-    "packWidthMm": 147,
-    "columnPitchMm": 177,
-    "sameDesignsRepeated": true,
-    "stockOnMiddle": false,
-    "source": "assortment/middle-selection.json",
-    "status": "密度修改稿，未确认最终货盘"
+  "singleRowSupport": {
+    "baseFrontStop": "原柜前挡边，未改柜体",
+    "basePads": "在斜层板表面",
+    "payloadSupport": "底部托钩＋背托板",
+    "frictionCoefficientAssumed": false,
+    "geometryTestPitchDegrees": [
+      0,
+      20,
+      25
+    ],
+    "stabilityOrJointLoadTested": false,
+    "centerGapEstimateMm": 200,
+    "positionStatus": "按用户图数位置，货盘及承托需实物核对",
+    "lipHeightEstimateMm": 32,
+    "lipHeightStatus": "模型估算；原柜挡边实际净高及能否挡住实购底座须量实物"
+  },
+  "withdrawnLayouts": {
+    "twoRows": "用户指出会沿斜面滑落，无有效固定，不再使用",
+    "formerTopPostersAndBags": "用户新黄蓝图改为上层POP、中层周边"
+  },
+  "inventoryCountStatus": "v01-v02基于旧布局的展示及出库用量已撤销，不作为采购或出库依据",
+  "featuredDesignGoal": {
+    "count": 8,
+    "status": "主推名单尚未确认"
   }
 }

@@ -5,5 +5,7 @@
   "shapeStatus": "商品深度和背面为示意，不是扫描",
   "candidateStatus": "只在A原柜斜面继续；B退出，C不存在；本轮为中层扩陈修改稿",
   "adjustableStand": "用户提供双关节透明支架视频与截图；参考帧见reference/adjustable-stand.jpg。白色手拧旋钮参考截图，尺寸和厚度均估算。",
-  "middleSelection": "12款候选真实商品目录原图，32个单层陈列面；不生成或重绘贴纸画面，尚未最终选款"
+  "currentLayout": "2026-12-05 用户黄蓝单排分层图，黄色为POP、蓝色为周边；上层9位、中层10位，最终SKU未定",
+  "supportBoundary": "按估算支架几何检查底座前缘抵到原柜前挡边、脚垫接触斜板、商品底边接触托钩；未测摩擦系数、重心、关节承重和抗倾覆",
+  "withdrawn": "两排悬放稿及其展示用量已撤销"
 }

@@ -3,98 +3,58 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "A原柜中层扩陈：从每面4面改为两排×8面，两面共32个单层陈列面；12款候选重复展示，库存仍放最下层。",
+  "description": "按用户黄蓝分层图：上层单排POP STICKER、中层单排周边、最下层备货。支架底座抵住原有前挡边，托钩承托商品；两排稿已撤销。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "中层单件稀疏摆法已退出。当前密度为试摆：每面2排×8面，两面32面，12款POP候选＋6周边色款仍共18。v02展示试贴用量40盒贴纸＋8件周边样品，可售264件建议未变，合计312件仅试配非采购确认；旧v01展示用量不再用。价格/结算留空，手机包两色款编码待核对。上层仍用两真实实拍示意8位置，不当作新货盘应用实拍。",
-  "currentFocus": "用户指出第二层货太少，本轮按柜子中层调整密度。上层仍为8个主推位置，中层12款候选铺32面，不叠库存；总12贴纸款＋6周边色款仍为18。中层147mm包装宽、177mm横向间距为测试值，实物尺寸及密度待核对。",
+  "note": "两排悬放稿及其展示/出库用量已撤销，旧v01/v02表不作当前出库依据。支架38个只是位置示意，不是采购数；底座尺寸仍为视频估算，不用假设摩擦系数令物体停在斜面中间。当前图示15种商品/色款、每面19个位置，最终货盘和8主推名单未定，不含ART STICKER。",
+  "currentFocus": "每面9个POP位＋10个周边位，周边左右各5个、中间留空；147×105mm/110×150mm为用户图示位置框。双面先重复同组候选。所有支架底座接前挡边、脚垫接斜板、商品底接托钩，只做几何接触检查；真实尺寸、关节承重、重心和抗倾覆待实物试摆。",
   "items": [
     {
-      "file": "documents/luzhen-popsticker-v03/images/middle-density-comparison.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/middle-density-comparison-thumb.webp",
-      "label": "中层扩陈 · 4面改16面/每面",
-      "status": "修改稿 · 待核对",
-      "note": "32个单层陈列面不等于32款；12款候选重复展示，库存留在最下层。"
+      "file": "documents/luzhen-popsticker-v03/images/single-row-layout-support.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/single-row-layout-support-thumb.webp",
+      "label": "按黄蓝图 · 单排与底座止挡",
+      "status": "修改稿 · 稳定性未实测",
+      "note": "上层9个POP位，中层10个周边位；右侧近看底座与原柜前挡边接触。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/middle-dense-overall.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/middle-dense-overall-thumb.webp",
-      "label": "A · 中层两排完整选款",
-      "status": "修改稿 · 待核对",
-      "note": "上层8个主推位置及既有可调支架保持；上层仍以两实拍组合示意。"
+      "file": "documents/luzhen-popsticker-v03/images/single-row-iso.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/single-row-iso-thumb.webp",
+      "label": "A · 上POP下周边，库存最下层",
+      "status": "按用户单排分层图修改",
+      "note": "真实商品图在位置框内等比试摆，周边实际尺寸未核对。"
     },
     {
-      "file": "documents/luzhen-popsticker-v03/images/middle-dense-close.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/middle-dense-close-thumb.webp",
-      "label": "中层近看 · 每面两排×8面",
-      "status": "修改稿 · 待核对",
-      "note": "全部使用真实目录原画面。新货盘及安装尺寸未作为确认。"
-    },
-    {
-      "file": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png",
-      "thumb": "documents/luzhen-popsticker-v03/assortment/featured-pairings-thumb.webp",
-      "label": "货盘建议 · 8款主推搭配",
-      "status": "建议稿 · 尚未选定",
-      "note": "2组手机包、3组护照夹、3组卡套应用；另补充4款贴纸，不含ART STICKER。手机包色款编码及新搭配尺寸待核对。"
-    },
-    {
-      "file": "documents/luzhen-popsticker-v03/images/materials-comparison.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/materials-comparison-thumb.webp",
-      "label": "新物料 · 空柜与带货对照",
-      "status": "历史物料试装 · 旧中层已退出",
-      "note": "同一柜体与画面，对照上货后横条及吊牌下沿的遮挡。"
-    },
-    {
-      "file": "documents/luzhen-popsticker-v03/images/materials-stocked-iso.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/materials-stocked-iso-thumb.webp",
-      "label": "A · 新物料带货预览",
-      "status": "历史物料试装 · 旧中层已退出",
-      "note": "海报与包包仍用可调支架；中层单件样品、最下层对应库存。"
-    },
-    {
-      "file": "documents/luzhen-popsticker-v03/images/materials-empty-front.webp",
-      "thumb": "documents/luzhen-popsticker-v03/images/materials-empty-front-thumb.webp",
-      "label": "新物料 · 空柜正面",
-      "status": "历史物料试装 · 旧中层已退出",
-      "note": "尺寸图中的原画面裁切试装，右吊牌留白保留；侧面贴纸待独立原稿与尺寸。"
+      "file": "documents/luzhen-popsticker-v03/images/single-row-stand.webp",
+      "thumb": "documents/luzhen-popsticker-v03/images/single-row-stand-thumb.webp",
+      "label": "止挡接触近看",
+      "status": "仅几何接触 · 非稳定性认证",
+      "note": "暂隐商品和印刷画面；绿点为底座接触原有前挡边的位置。"
     }
   ],
   "links": [
     {
-      "label": "打开Three.js · 中层扩陈",
-      "href": "documents/luzhen-popsticker-v03/?v=middle-dense-20261205"
+      "label": "打开Three.js · 黄蓝单排布局",
+      "href": "documents/luzhen-popsticker-v03/?v=single-row-stop-20261205"
     },
     {
-      "label": "直接看中层 · 两排32面",
-      "href": "documents/luzhen-popsticker-v03/?view=middle&v=middle-dense-20261205"
+      "label": "止挡接触近看 · 底座抵前挡边",
+      "href": "documents/luzhen-popsticker-v03/?view=stand&v=single-row-stop-20261205"
     },
     {
-      "label": "下载货盘建议v02 · 展示用量联动更新",
-      "href": "documents/luzhen-popsticker-v03/assortment/luzhen-assortment-draft-v02.xlsx"
+      "label": "周边单排近看",
+      "href": "documents/luzhen-popsticker-v03/?view=middle&v=single-row-stop-20261205"
     },
     {
-      "label": "看中层调整前后",
-      "href": "documents/luzhen-popsticker-v03/images/middle-density-comparison.webp"
+      "label": "用户黄蓝位置图",
+      "href": "documents/luzhen-popsticker-v03/reference/user-yellow-blue-layout-20261205.jpg"
     },
     {
       "label": "下载当前Three.js源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=middle-dense-20261205"
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=single-row-stop-20261205"
     },
     {
-      "label": "看8款主推搭配图",
-      "href": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png"
-    },
-    {
-      "label": "用户物料尺寸图",
-      "href": "documents/luzhen-popsticker-v03/reference/materials-dimensions-20261205.jpg"
-    },
-    {
-      "label": "用户物料上柜合成图",
-      "href": "documents/luzhen-popsticker-v03/reference/materials-mockup-20261205.png"
-    },
-    {
-      "label": "核对供应商原图",
-      "href": "documents/luzhen-popsticker-v03/reference/vendor-drawing.png"
+      "label": "旧展示用量撤销说明",
+      "href": "documents/luzhen-popsticker-v03/assortment/WITHDRAWN-QUANTITIES.md"
     }
   ],
   "decisions": [
@@ -132,6 +92,11 @@
       "date": "2026-12-05",
       "source": "用户指出第二排货太少",
       "summary": "按柜子中层理解并修改：原每面4面单排退出，扩为每面两排×8面，共32个单层陈列面。12款候选重复铺开，不增加库存区或柜体，不带ART。货盘v02展示用量按3D实际陈列面逐款重算，待实物及用户核对；不是最终选款或采购数量。"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "用户给黄蓝单排位置图，并指出斜板两排会滚落、此前忽略摩擦和止挡",
+      "summary": "两排稿撤销。当前按每面上层9个POP位、中层10个周边位（左右各5、中央留空）、最下层库存建模。将支架底座前缘落实到原柜前挡边，脚垫落到层板表面，商品底边落到托钩。只验证估算几何的接触，不冒称实物承重或抗倾覆通过。旧v01/v02展示及出库用量撤销，候选及实际尺寸仍待核对。"
     }
   ]
 }
