@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import {OrbitControls} from './vendor/OrbitControls.js';
 import {RoomEnvironment} from './vendor/RoomEnvironment.js';
 import {createCabinet,createMaterials,SPEC} from './cabinet.js';
-import {loadMappedArt,createMappedDisplay} from './mapped-display.js?v=single-row-stop-20261205';
+import {loadMappedArt,createMappedDisplay} from './mapped-display.js?v=sales-checked-20261205';
 import {loadBrandMaterials,createBrandMaterials} from './brand-materials.js?v=materials-20261205';
 
 const $=s=>document.querySelector(s),stage=$('#comparison'),host=$('#canvasHost');

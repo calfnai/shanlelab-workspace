@@ -13,7 +13,7 @@ async function packTexture(loader,image){
  cx.putImageData(d,0,0);const map=new THREE.CanvasTexture(c);map.colorSpace=THREE.SRGBColorSpace;map.anisotropy=8;raw.dispose();return map;
 }
 export async function loadMappedArt(){
- const response=await fetch('assortment/mapped-layout.json?v=single-row-stop-20261205');if(!response.ok)throw Error('单排分层资料载入失败');const spec=await response.json(),loader=new THREE.TextureLoader(),packs={},carriers={};
+ const response=await fetch('assortment/mapped-layout.json?v=sales-checked-20261205');if(!response.ok)throw Error('单排分层资料载入失败');const spec=await response.json(),loader=new THREE.TextureLoader(),packs={},carriers={};
  await Promise.all([...spec.items.map(async q=>{packs[q.sku]=await packTexture(loader,q.image);}),...spec.carriers.map(async q=>{const t=await loader.loadAsync(q.image);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;carriers[q.key]=t;})]);return {spec,packs,carriers};
 }
 function imagePayload(map,maxW,maxH,{depth=.0015,color='#eeeae4'}={}){

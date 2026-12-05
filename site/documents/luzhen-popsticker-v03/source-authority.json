@@ -7,5 +7,6 @@
   "adjustableStand": "用户提供双关节透明支架视频与截图；参考帧见reference/adjustable-stand.jpg。白色手拧旋钮参考截图，尺寸和厚度均估算。",
   "currentLayout": "2026-12-05 用户黄蓝单排分层图，黄色为POP、蓝色为周边；上层9位、中层10位，最终SKU未定",
   "supportBoundary": "按估算支架几何检查底座前缘抵到原柜前挡边、脚垫接触斜板、商品底边接触托钩；未测摩擦系数、重心、关节承重和抗倾覆",
-  "withdrawn": "两排悬放稿及其展示用量已撤销"
+  "withdrawn": "两排悬放稿及其展示用量已撤销",
+  "assortmentReview": "已按用户已有销售记录复核常规POP候选；旧视觉主推撤回、I LOVE ME撤出；节庆/联名范围待回复；历史销售与新货盘仅本地保存"
 }

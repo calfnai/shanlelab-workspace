@@ -1,5 +1,5 @@
 {
-  "version": "20261205-v03-A-single-row-stops",
+  "version": "20261205-v03-A-sales-checked",
   "physicalCabinets": 1,
   "cabinetEnvelopeMm": [
     1500,
@@ -12,7 +12,7 @@
     "最下层库存"
   ],
   "sourceSets": "两组手机包应用实拍＋参考货盘中的周边原图＋真实POP目录图",
-  "assortment": "当前图示9款POP＋6周边色款，19个陈列位/面；双面重复，最终货盘未定",
+  "assortment": "已售常规9个POP候选：8主推候选＋1补充；6个周边色款，其中手机包来自现售实拍；节庆/联名另列待回复，最终货盘未定",
   "maxUniqueDesigns": 20,
   "slopeDegrees": {
     "initial": 20,
@@ -132,5 +132,11 @@
   "featuredDesignGoal": {
     "count": 8,
     "status": "主推名单尚未确认"
+  },
+  "salesReview": {
+    "unsupportedRecommendationWithdrawn": "I LOVE ME / SLL-POP-054 已从候选撤出；旧视觉主推推荐撤回",
+    "regularCandidateEvidence": "按用户已有销售资料及条码核对",
+    "procurementQuantities": "待库存及本次范围核对，不用历史销量直接填备货量",
+    "salesDataPublic": false
   }
 }

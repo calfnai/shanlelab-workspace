@@ -1,55 +1,25 @@
 {
-  "status": "用户黄/蓝分层图的单排摆位修改稿，选款未定",
+  "status": "常规候选按用户已有销售资料复核；季节/联名是否带入待回复，最终货盘未定",
   "items": [
-    {
-      "sku": "SLL-POP-009",
-      "name": "萌宠聚会",
-      "image": "assets/middle-selection/SLL-POP-009.jpg"
-    },
-    {
-      "sku": "SLL-POP-005",
-      "name": "花漾萌友",
-      "image": "assets/middle-selection/SLL-POP-005.jpg"
-    },
-    {
-      "sku": "SLL-POP-069",
-      "name": "喵~",
-      "image": "assets/middle-selection/SLL-POP-069.jpg"
-    },
-    {
-      "sku": "SLL-POP-008",
-      "name": "网球假日",
-      "image": "assets/middle-selection/SLL-POP-008.jpg"
-    },
-    {
-      "sku": "SLL-POP-054",
-      "name": "i love me",
-      "image": "assets/middle-selection/SLL-POP-054.jpg"
-    },
     {
       "sku": "SLL-POP-019",
       "name": "奔赴旅途",
       "image": "assets/middle-selection/SLL-POP-019.jpg"
     },
     {
-      "sku": "SLL-POP-007",
-      "name": "涂鸦贴贴",
-      "image": "assets/middle-selection/SLL-POP-007.jpg"
+      "sku": "SLL-POP-009",
+      "name": "萌宠聚会",
+      "image": "assets/middle-selection/SLL-POP-009.jpg"
     },
     {
-      "sku": "SLL-POP-053",
-      "name": "发财红中",
-      "image": "assets/middle-selection/SLL-POP-053.jpg"
+      "sku": "SLL-POP-066",
+      "name": "欢乐时刻",
+      "image": "assets/middle-selection/SLL-POP-066.jpg"
     },
     {
-      "sku": "SLL-POP-036",
-      "name": "艺术萌宠",
-      "image": "assets/middle-selection/SLL-POP-036.jpg"
-    },
-    {
-      "sku": "SLL-POP-042",
-      "name": "猫咪巡旅",
-      "image": "assets/middle-selection/SLL-POP-042.jpg"
+      "sku": "SLL-POP-018",
+      "name": "彩框萌宠",
+      "image": "assets/middle-selection/SLL-POP-018.jpg"
     },
     {
       "sku": "SLL-POP-050",
@@ -57,9 +27,24 @@
       "image": "assets/middle-selection/SLL-POP-050.jpg"
     },
     {
-      "sku": "SLL-POP-060",
-      "name": "躺平日常",
-      "image": "assets/middle-selection/SLL-POP-060.jpg"
+      "sku": "SLL-POP-068",
+      "name": "一起来玩！",
+      "image": "assets/middle-selection/SLL-POP-068.jpg"
+    },
+    {
+      "sku": "SLL-POP-038",
+      "name": "星际奇遇",
+      "image": "assets/middle-selection/SLL-POP-038.jpg"
+    },
+    {
+      "sku": "SLL-POP-067",
+      "name": "趣味派对",
+      "image": "assets/middle-selection/SLL-POP-067.jpg"
+    },
+    {
+      "sku": "SLL-POP-005",
+      "name": "花漾萌友",
+      "image": "assets/middle-selection/SLL-POP-005.jpg"
     }
   ],
   "carriers": [
@@ -69,7 +54,8 @@
       "sku": null,
       "barcode": null,
       "image": "assets/carriers/purple.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "用户提供的现售实拍；此销售资料未覆盖其成交"
     },
     {
       "key": "yellow",
@@ -77,7 +63,8 @@
       "sku": null,
       "barcode": null,
       "image": "assets/carriers/yellow.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "用户提供的现售实拍；此销售资料未覆盖其成交"
     },
     {
       "key": "passport",
@@ -85,7 +72,8 @@
       "sku": "SLL-PW-004",
       "barcode": "2974265300190",
       "image": "assets/carriers/passport.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "条码与已售资料核对"
     },
     {
       "key": "denim",
@@ -93,7 +81,8 @@
       "sku": "SLL-PW-005",
       "barcode": "2974265300077",
       "image": "assets/carriers/denim.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "条码与已售资料核对"
     },
     {
       "key": "card-purple",
@@ -101,7 +90,8 @@
       "sku": "SLL-MC-002",
       "barcode": "2974265300138",
       "image": "assets/carriers/card-purple.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "条码与已售资料核对"
     },
     {
       "key": "card-brown",
@@ -109,19 +99,20 @@
       "sku": "SLL-MC-003",
       "barcode": "2974265300145",
       "image": "assets/carriers/card-brown.jpg",
-      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供"
+      "sizeStatus": "110x150mm位置框试摆；实物尺寸未提供",
+      "evidenceStatus": "条码与已售资料核对"
     }
   ],
   "upperOrder": [
-    "SLL-POP-009",
-    "SLL-POP-005",
-    "SLL-POP-069",
-    "SLL-POP-008",
-    "SLL-POP-054",
     "SLL-POP-019",
-    "SLL-POP-007",
-    "SLL-POP-053",
-    "SLL-POP-036"
+    "SLL-POP-009",
+    "SLL-POP-066",
+    "SLL-POP-018",
+    "SLL-POP-050",
+    "SLL-POP-068",
+    "SLL-POP-038",
+    "SLL-POP-067",
+    "SLL-POP-005"
   ],
   "lowerOrder": [
     "purple",
@@ -144,5 +135,6 @@
     150
   ],
   "centerGapMm": 200,
-  "support": "所有支架底座前缘抵到原柜前挡边，底部脚垫落在斜板上；商品底部落在托钩。此为几何接触检查，非摩擦或抗倾覆实测。"
+  "support": "所有支架底座前缘抵到原柜前挡边，底部脚垫落在斜板上；商品底部落在托钩。此为几何接触检查，非摩擦或抗倾覆实测。",
+  "salesDataPublic": false
 }

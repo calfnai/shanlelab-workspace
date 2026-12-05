@@ -3,24 +3,24 @@
   "title": "成都麓镇 · POP STICKER 双面中岛",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "按用户黄蓝分层图：上层单排POP STICKER、中层单排周边、最下层备货。支架底座抵住原有前挡边，托钩承托商品；两排稿已撤销。",
+  "description": "按用户黄蓝图单排摆放；已撤出I LOVE ME及旧视觉主推，常规POP候选按已有销售资料复核。最下层备货，原柜体不变。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "两排悬放稿及其展示/出库用量已撤销，旧v01/v02表不作当前出库依据。支架38个只是位置示意，不是采购数；底座尺寸仍为视频估算，不用假设摩擦系数令物体停在斜面中间。当前图示15种商品/色款、每面19个位置，最终货盘和8主推名单未定，不含ART STICKER。",
-  "currentFocus": "每面9个POP位＋10个周边位，周边左右各5个、中间留空；147×105mm/110×150mm为用户图示位置框。双面先重复同组候选。所有支架底座接前挡边、脚垫接斜板、商品底接托钩，只做几何接触检查；真实尺寸、关节承重、重心和抗倾覆待实物试摆。",
+  "note": "I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
+  "currentFocus": "每面上层单排9个POP位、中层单排10个周边位（左右各5、中央留空）、最下层库存；双面重复同组候选。支架接原前挡边、商品底接托钩，仅核对估算几何；真实尺寸、承重和抗倾覆待实物试摆。",
   "items": [
     {
       "file": "documents/luzhen-popsticker-v03/images/single-row-layout-support.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/single-row-layout-support-thumb.webp",
-      "label": "按黄蓝图 · 单排与底座止挡",
-      "status": "修改稿 · 稳定性未实测",
-      "note": "上层9个POP位，中层10个周边位；右侧近看底座与原柜前挡边接触。"
+      "label": "已售常规候选更新 · 单排与止挡",
+      "status": "销售来源已复核 · 摆位及货盘待选",
+      "note": "撤出I LOVE ME；9款常规POP候选按已有销售记录重新排序，未公开销售明细。"
     },
     {
       "file": "documents/luzhen-popsticker-v03/images/single-row-iso.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/single-row-iso-thumb.webp",
       "label": "A · 上POP下周边，库存最下层",
-      "status": "按用户单排分层图修改",
+      "status": "候选已复核 · 待最终选款",
       "note": "真实商品图在位置框内等比试摆，周边实际尺寸未核对。"
     },
     {
@@ -33,16 +33,16 @@
   ],
   "links": [
     {
-      "label": "打开Three.js · 黄蓝单排布局",
-      "href": "documents/luzhen-popsticker-v03/?v=single-row-stop-20261205"
+      "label": "打开Three.js · 已售常规候选",
+      "href": "documents/luzhen-popsticker-v03/?v=sales-checked-20261205"
     },
     {
       "label": "止挡接触近看 · 底座抵前挡边",
-      "href": "documents/luzhen-popsticker-v03/?view=stand&v=single-row-stop-20261205"
+      "href": "documents/luzhen-popsticker-v03/?view=stand&v=sales-checked-20261205"
     },
     {
       "label": "周边单排近看",
-      "href": "documents/luzhen-popsticker-v03/?view=middle&v=single-row-stop-20261205"
+      "href": "documents/luzhen-popsticker-v03/?view=middle&v=sales-checked-20261205"
     },
     {
       "label": "用户黄蓝位置图",
@@ -50,7 +50,7 @@
     },
     {
       "label": "下载当前Three.js源码",
-      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=single-row-stop-20261205"
+      "href": "documents/luzhen-popsticker-v03/threejs-source.zip?v=sales-checked-20261205"
     },
     {
       "label": "旧展示用量撤销说明",
@@ -97,6 +97,11 @@
       "date": "2026-12-05",
       "source": "用户给黄蓝单排位置图，并指出斜板两排会滚落、此前忽略摩擦和止挡",
       "summary": "两排稿撤销。当前按每面上层9个POP位、中层10个周边位（左右各5、中央留空）、最下层库存建模。将支架底座前缘落实到原柜前挡边，脚垫落到层板表面，商品底边落到托钩。只验证估算几何的接触，不冒称实物承重或抗倾覆通过。旧v01/v02展示及出库用量撤销，候选及实际尺寸仍待核对。"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "用户指出I LOVE ME从未销售，要求依据销售数据选款",
+      "summary": "撤回原按视觉选择的主推名单，I LOVE ME从当前模型及候选移除。常规POP候选按已有销售记录及条码重新核对，8主推候选＋1补充，节庆/联名是否带入另列待回复；周边未匹配成交的现售手机包不标为零销量或热销。历史销量与麓镇备货分开，新核对表只在本地交付；不公开销售数据，旧建议表撤回。"
     }
   ]
 }
