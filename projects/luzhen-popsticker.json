@@ -7,8 +7,15 @@
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
   "note": "物料为用户初稿，未作印刷确认。只预览正面，背面未提供；83mm横条宽665mm和安装位置为估算；侧面两款贴纸待独立原稿与尺寸。A原柜、8个位置、中层样品和最下层库存保持。支架尺寸为估算，16支仅模型示意；2组真实案例重复示范8个位置，最终主推名单未定。",
-  "currentFocus": "用尺寸图原画面试装：吊牌436×313mm、横条高83mm、层板长条1500×69mm。上层海报和包包会遮挡低位横条及吊牌下沿，待带实物核对。",
+  "currentFocus": "新增货盘建议v01：8款主推＋4款补充贴纸＋6个周边色款，共18个可售款，不上ART STICKER。按用户nov24参考表格式整理，选款、库存及新搭配待核对；保留A原柜新物料试装。",
   "items": [
+    {
+      "file": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png",
+      "thumb": "documents/luzhen-popsticker-v03/assortment/featured-pairings-thumb.webp",
+      "label": "货盘建议 · 8款主推搭配",
+      "status": "建议稿 · 尚未选定",
+      "note": "2组手机包、3组护照夹、3组卡套应用；另补充4款贴纸，不含ART STICKER。手机包色款编码及新搭配尺寸待核对。"
+    },
     {
       "file": "documents/luzhen-popsticker-v03/images/materials-comparison.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/materials-comparison-thumb.webp",
@@ -32,6 +39,14 @@
     }
   ],
   "links": [
+    {
+      "label": "下载货盘建议v01 · 按参考表格式",
+      "href": "documents/luzhen-popsticker-v03/assortment/luzhen-assortment-draft-v01.xlsx"
+    },
+    {
+      "label": "看8款主推搭配图",
+      "href": "documents/luzhen-popsticker-v03/assortment/featured-pairings.png"
+    },
     {
       "label": "打开 Three.js · A新物料试装",
       "href": "documents/luzhen-popsticker-v03/?v=materials-20261205"
@@ -86,6 +101,11 @@
       "date": "2026-12-05",
       "source": "用户提供物料初稿合成图与尺寸图",
       "summary": "将尺寸图原画面接入A版，新增物料及商品可见开关，保留右上吊牌留白。当前商品遮挡部分低位横条和吊牌下沿，待实物复核；未作为印刷或最终摆位确认。侧面两款贴纸待独立原稿与尺寸，背面画面未提供。"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "用户要求推荐麓镇货盘，提供nov24备货表作为格式，并明确不上ART STICKER",
+      "summary": "按参考格式新建啵啵贴和周边两页建议稿。8主推＋4补充贴纸＋6周边色款共18款；先以视觉区分及现有应用初选，不把niko首批量当作销量排名。首批可售264件、展示试贴24件只是起始试配；价格、结算留空。避开参考图带niko标识的磁带款，尚未作为最终选款或3D货盘。"
     }
   ]
 }
