@@ -19,7 +19,6 @@
 | --- | --- | --- |
 | niko and… | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/niko.json | https://calfnai.github.io/shanlelab-workspace/#niko |
 | MLBB 3×3 | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/booth-3x3.json | https://calfnai.github.io/shanlelab-workspace/#booth-3x3 |
-| NOWRE B1 | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/nowre.json | https://calfnai.github.io/shanlelab-workspace/#nowre |
 | 成都 2C2D | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/chengdu-2c2d.json | https://calfnai.github.io/shanlelab-workspace/#chengdu-2c2d |
 | 4×4 | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/booth-4x4.json | https://calfnai.github.io/shanlelab-workspace/#booth-4x4 |
 | TUNTUN | https://raw.githubusercontent.com/calfnai/shanlelab-workspace/main/projects/tuntun-popsticker.json | https://calfnai.github.io/shanlelab-workspace/#tuntun-popsticker |
