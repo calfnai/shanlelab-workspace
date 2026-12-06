@@ -2,9 +2,9 @@
   "id": "mlbb-gift",
   "title": "MLBB／MCT 活动工作区",
   "en": "01 / MLBB × MCT · ICONSIAM",
-  "description": "赛事款、售卖赠礼、601钻兑奖、投票集章与两周现场展位，放在同一个活动工作区。",
+  "description": "三款抽钻贴纸、MCT赛事赠礼、IG集章、两类现场海报、两周展位、常规货盘与宣传达人执行，统一接续。",
   "conversation": "d5ba0668",
-  "note": "当前终稿为用户2026-11-10提供的MCTLOGO款PDF（卡背信息与整包正面效果）。保留早期选定C原版与送审里程碑；细微修订及矢量测试按用户2026-11-15要求清理；用户确认终稿与官方审批分别记录。 用户11月10日进一步强调：仅此一场，限量获得，发完即止。详细同步图v02已生成，待用户审阅。 2026-11-12展位推广口径更新：本摊位购买任意商品可获赠MCT Event PopSticker Badge，每日50套，配额赠完即止；总版800套包含官方与摊位分配，非卖品，活动结束后不再赠送或售卖。新海报为审阅稿，未送印；原确认终稿继续置顶。 11月12日v09更新：MCT海报以总版800套为核心，每天50套为次要领取说明；总量包括官方与摊位，购买任意商品可获赠，活动后不再赠送或售卖。新视觉与投票执行未视为用户选定或已上线活动。",
+  "note": "当前终稿为用户2026-11-10提供的MCTLOGO款PDF（卡背信息与整包正面效果）。保留早期选定C原版与送审里程碑；细微修订及矢量测试按用户2026-11-15要求清理；用户确认终稿与官方审批分别记录。 用户11月10日进一步强调：仅此一场，限量获得，发完即止。详细同步图v02已生成，待用户审阅。 2026-11-12展位推广口径更新：本摊位购买任意商品可获赠MCT Event PopSticker Badge，每日50套，配额赠完即止；总版800套包含官方与摊位分配，非卖品，活动结束后不再赠送或售卖。新海报为审阅稿，未送印；原确认终稿继续置顶。 11月12日v09更新：MCT海报以总版800套为核心，每天50套为次要领取说明；总量包括官方与摊位，购买任意商品可获赠，活动后不再赠送或售卖。新视觉与投票执行未视为用户选定或已上线活动。 2026-12-06按后续用户决定纠正：关注IG打1章；每天前50位购买任意POPSTICKER可获MCT赠礼。早期投票与MVP/SAVAGE选项任务不再作为现行玩法。补齐两类现场海报，其中摊位海报含单款和三款两版，均未自动视为最终验收或送印。",
   "items": [
     {
       "file": "documents/mct-final-20261110/page-1.png",
@@ -52,8 +52,50 @@
       "file": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png",
       "thumb": "documents/mlbb-mct-campaign/stamp-mission-A5-review.webp",
       "label": "集章任务 · MVP or SAVAGE · A5桌牌",
-      "status": "已生成 · 待评审／未发送主办方",
-      "note": "无需购买的任务草稿。两周集章点位及印章配置尚待主办确认。"
+      "status": "历史任务草稿 · 已被IG集章方案替代",
+      "note": "仅供追溯，不作为当前现场任务；现行规则为关注Instagram，经工作人员核验后领取1章。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/layla-package.png",
+      "thumb": "documents/mlbb-mct-campaign/layla-package.webp",
+      "label": "抽钻贴纸 · Layla",
+      "status": "原包装素材",
+      "note": "沿用既有原包装图；正面最新确认稿另见11月12日原图。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/orange-package.png",
+      "thumb": "documents/mlbb-mct-campaign/orange-package.webp",
+      "label": "抽钻贴纸 · 橙色款",
+      "status": "已有预览素材 · 终稿待核",
+      "note": "三款均属于本次售卖抽钻产品；橙绿现有图片是预览素材，不据此推定最终名称、SKU对应或奖额。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/green-package.png",
+      "thumb": "documents/mlbb-mct-campaign/green-package.webp",
+      "label": "抽钻贴纸 · 绿色款",
+      "status": "已有预览素材 · 终稿待核",
+      "note": "三款均属于本次售卖抽钻产品；橙绿现有图片是预览素材，不据此推定最终名称、SKU对应或奖额。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.png",
+      "thumb": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.webp",
+      "label": "海报01A · 摊位集章／买赠 · Layla单款版",
+      "status": "已生成 · 待评审／未确认送印",
+      "note": "12月5日原图合成稿。关注IG打1章；每日前50位购买任意POPSTICKER可获MCT赠礼。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png",
+      "thumb": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.webp",
+      "label": "海报01B · 摊位集章／买赠 · 三款抽钻版",
+      "status": "已生成 · 待评审／未确认送印",
+      "note": "12月5日原图合成稿。展示三款抽钻贴纸；橙绿采用已有预览素材。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/current-organizer-rally-prizes-poster.png",
+      "thumb": "documents/mlbb-mct-campaign/current-organizer-rally-prizes-poster.webp",
+      "label": "海报02 · 官方集章奖品说明",
+      "status": "已生成 · 待评审／未确认送印",
+      "note": "独立奖品说明图。插画为示意，不代表额外实物奖品；兑换安排以主办方最新规则为准。"
     }
   ],
   "links": [
@@ -113,10 +155,10 @@
     }
   },
   "conversationName": "MLBB赛事包 MCT赛事Logo贴纸",
-  "currentFocus": "MCT海报以总版800套为核心，每天50套为次要领取说明；总量包括官方与摊位，购买任意商品可获赠，活动后不再赠送或售卖。",
+  "currentFocus": "三款抽钻产品＋MCT赠礼，统一现场玩法、海报、两周展位与宣传交接。",
   "progress": {
-    "updated": "2026-11-12",
-    "summary": "MCT海报以总版800套为核心，每天50套为次要领取说明；总量包括官方与摊位，购买任意商品可获赠，活动后不再赠送或售卖。",
+    "updated": "2026-12-06",
+    "summary": "已按后续用户决定整理完整活动范围：三款抽钻、MCT赠礼、IG集章、两类海报、两周展位、常规货盘与宣传达人执行。具体图稿和交付状态逐项保留。",
     "decisions": [
       {
         "title": "11.12 · 总量稀缺与投票预热",
@@ -155,15 +197,15 @@
       "booth-3x3"
     ],
     "cover": {
-      "project": "booth-3x3",
-      "file": "documents/booth-paper-island-current/current-booth-front.png"
+      "project": "mlbb-gift",
+      "file": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png"
     },
-    "intro": "同一场活动，串起产品、参与和现场。先看目前用哪版，再找到对应的玩法、展位和执行文件。",
+    "intro": "三款抽钻贴纸与MCT限定赠礼一起推进：产品、现场玩法、两类海报、两周展位、常规货盘和宣传交接，在这里统一查找。",
     "weeks": [
       {
         "title": "第一周 · MCT SEA",
         "dates": "12.10—12.13",
-        "venue": "Suralai Hall · MarsCoolplay 拼摊",
+        "venue": "Suralai Hall · MarsCoolplay 4号摊位内拼摊",
         "summary": "SHANLE LAB 纸中岛进入 MarsCoolplay 摊位。中岛2米长边平行右侧边界，正面朝右侧通道；摆位图待评审。",
         "image": {
           "project": "booth-3x3",
@@ -175,7 +217,7 @@
         "title": "第二周 · M8 Wildcard",
         "dates": "12.17—12.20",
         "venue": "Hall 2 · 7号独立摊位 · 3×3米",
-        "summary": "独立展位集中展示售卖款、MCT赠礼与互动。纸中岛、黑柜、整铺地毯为当前空间参考；背景布和灯具备选仍待确认。",
+        "summary": "Hall 2的7号独立展位，3×3米、三面开放。纸中岛、黑柜、地毯及正背面图稿统一交接；背景布与灯具备选保留各自状态。",
         "image": {
           "project": "booth-3x3",
           "file": "documents/booth-paper-island-current/current-booth-front.png"
@@ -185,19 +227,19 @@
     ],
     "products": [
       {
-        "title": "MLBB 联名售卖款",
-        "tag": "售卖 · 抽钻",
+        "title": "Layla 抽钻贴纸",
+        "tag": "售卖款 01 / 共三款",
         "image": {
-          "project": "mlbb-retail",
-          "file": "documents/mlbb-retail-progress/final-front-20261112/front.png"
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-mct-campaign/layla-package.png"
         },
-        "summary": "Layla 正面采用11月12日用户确认原图；背面、内卡和工艺沿用11月10日整套确认稿。",
+        "summary": "现有确认资料中的Layla款，沿用真实包装素材，并提供11月12日正面终稿。",
         "points": [
-          "Layla 已确认发售价：150 THB／包。",
-          "3枚表情贴＋1张幸运卡；有机会获得601钻，并非每包中奖。",
-          "现行兑奖指引适用 SLL-POP-074／076／077；不将MCT赠送款列入抽钻兑奖。"
+          "已确认的Layla发售价：150 THB／包。",
+          "有机会获得601钻；并非每包中奖。",
+          "三款共同使用现行客服兑奖流程；以实际卡面核验。"
         ],
-        "status": "用户确认设计 · 生产及实际兑奖另核",
+        "status": "Layla正面用户已确认 · 后续交付按记录核实",
         "links": [
           {
             "label": "正面终稿原图",
@@ -210,6 +252,38 @@
         ]
       },
       {
+        "title": "橙色抽钻贴纸",
+        "tag": "售卖款 02 / 共三款",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-mct-campaign/orange-package.png"
+        },
+        "summary": "本次带往现场的三款抽钻产品之一；目前找回的包装图片为橙色预览素材。",
+        "points": [
+          "与Layla、绿色款一同纳入活动产品区。",
+          "最终商品名称、正式图稿与SKU对应待核对。",
+          "不把Layla的售价或601钻奖额直接套用至本款。"
+        ],
+        "status": "产品纳入本次活动 · 所示图为已有预览",
+        "links": []
+      },
+      {
+        "title": "绿色抽钻贴纸",
+        "tag": "售卖款 03 / 共三款",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-mct-campaign/green-package.png"
+        },
+        "summary": "本次带往现场的三款抽钻产品之一；目前找回的包装图片为绿色预览素材。",
+        "points": [
+          "三款范围已经明确，不能继续写成“下一款投票决定”。",
+          "最终商品名称、正式图稿与SKU对应待核对。",
+          "各款奖项以实际卡面及客服核验为准。"
+        ],
+        "status": "产品纳入本次活动 · 所示图为已有预览",
+        "links": []
+      },
+      {
         "title": "MCT 赛事赠送款",
         "tag": "赛事限定 · 赠送",
         "image": {
@@ -220,7 +294,7 @@
         "points": [
           "总版800套，官方与摊位共同分配；不是本摊位800套。",
           "每天100套：官方50套＋SHANLE摊位50套。",
-          "摊位购买任意商品可获赠，配额赠完即止；非卖品。"
+          "本摊位每天前50位购买任意POPSTICKER的顾客可获赠，配额赠完即止；非卖品。"
         ],
         "status": "用户确认终稿 · 官方审批另核",
         "links": [
@@ -237,9 +311,55 @@
     ],
     "activities": [
       {
-        "title": "购买 → 拆包 → 601钻兑奖",
+        "title": "关注 Instagram，领取1个活动章",
+        "tag": "现行集章任务",
+        "summary": "到SHANLE摊位关注IG，并向工作人员展示；无需购买，已有粉丝也可参与。",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png"
+        },
+        "steps": [
+          "工作人员核验Instagram关注状态。",
+          "按主办方每摊位只可设置1个stamp的规则盖章。",
+          "集齐其他摊位印章后，按官方规则兑换奖品。"
+        ],
+        "status": "用户已拍板的现场方案 · 海报待评审",
+        "links": [
+          {
+            "label": "查看三款版摊位海报原图",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png"
+          }
+        ]
+      },
+      {
+        "title": "购买任意 POPSTICKER，每日前50位获赠",
+        "tag": "MCT限定赠礼",
+        "summary": "MCT赛事款用于免费赠送，摊位赠礼与官方集章奖品分别执行。",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mct-final-20261110/page-1.png"
+        },
+        "steps": [
+          "顾客购买任意POPSTICKER，按当天前50位的摊位配额赠送。",
+          "总版800套，八个活动日每天官方50套＋SHANLE摊位50套。",
+          "每日配额赠完即止；不把赠礼条件扩大为任意周边商品。"
+        ],
+        "status": "现行领取条件 · 赠送款设计已确认",
+        "links": [
+          {
+            "label": "MCT 用户确认终稿 PDF",
+            "href": "documents/mct-final-20261110/MCTLOGO-final.pdf"
+          },
+          {
+            "label": "设计与用途审批申请 · 已发送阶段稿",
+            "href": "documents/mct-email-sent.html"
+          }
+        ]
+      },
+      {
+        "title": "购买三款抽钻贴纸 → 拆包 → 中奖后兑奖",
         "tag": "现行客服指引 · 12.02",
-        "summary": "中奖卡通过手写MLBB账号绑定兑奖；不是现场每包都送钻。",
+        "summary": "适用三款售卖抽钻贴纸。先看实际卡面，中奖才进入兑奖；Layla海报中的601钻不是全部款式的统一奖额。",
         "image": {
           "project": "mlbb-retail",
           "file": "documents/marscoolplay-redemption-guide/zh-01.png"
@@ -255,69 +375,6 @@
           {
             "label": "中英兑奖执行页",
             "href": "documents/marscoolplay-redemption-guide/index.html"
-          }
-        ]
-      },
-      {
-        "title": "购买任意商品 → 领取MCT赠礼",
-        "tag": "赠礼机制",
-        "summary": "将赛事限定赠礼与售卖款分清，现场按当天摊位配额执行。",
-        "image": {
-          "project": "mlbb-gift",
-          "file": "documents/mlbb-booth-v09-20261112/04-MCT-only800-594x841mm.png"
-        },
-        "steps": [
-          "介绍总版800套、官方与摊位共同分配。",
-          "本摊位买任意商品可获赠；每天50套配额，赠完即止。",
-          "投票或集章本身不自动获得MCT赠品。"
-        ],
-        "status": "执行口径已记录 · 海报仍为审阅稿",
-        "links": [
-          {
-            "label": "MCT 赠礼海报 PDF · 审阅稿",
-            "href": "documents/mlbb-booth-v09-20261112/04-MCT-only800-594x841mm.pdf"
-          }
-        ]
-      },
-      {
-        "title": "橙色还是绿色？下一款由你选",
-        "tag": "投票提案",
-        "summary": "观众亲手贴钻石造型不干胶投票；最高票候选作为下一款推出方向。",
-        "image": {
-          "project": "mlbb-retail",
-          "file": "documents/mlbb-booth-v12-20261112/03-vote-board-A3-420x297mm.png"
-        },
-        "steps": [
-          "当前方案：A3横版投票板＋16×13mm钻石贴，替代早期A2／A4方案。",
-          "拟首批500枚；材料、试切、计票起止和公示安排待落实。",
-          "橙绿款是 upcoming 候选，不能当作已经发售。"
-        ],
-        "status": "图稿已生成 · 未开放投票／未下单印制",
-        "links": [
-          {
-            "label": "A3投票板与钻石贴交付包 · 审阅稿",
-            "href": "documents/mlbb-booth-v12-20261112/diamond-voting-review-pack-v12.zip"
-          }
-        ]
-      },
-      {
-        "title": "MVP or SAVAGE? 选一个，来集章",
-        "tag": "集章任务草稿",
-        "summary": "找到MCT赛事款，告诉工作人员更喜欢MVP还是SAVAGE，领取活动印章；草稿设定无需购买。",
-        "image": {
-          "project": "mlbb-gift",
-          "file": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
-        },
-        "steps": [
-          "A5桌面任务牌已生成。",
-          "两周的点位、印章配置及主办方接入仍需确认。",
-          "与买赠、抽钻兑奖、橙绿投票分别执行。"
-        ],
-        "status": "任务与桌牌待评审 · 尚未发送主办方",
-        "links": [
-          {
-            "label": "A5集章桌牌原图 · 待评审",
-            "href": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
           }
         ]
       }
@@ -366,21 +423,21 @@
     ],
     "next": [
       {
-        "title": "落实两周现场分工",
-        "detail": "与MarsCoolplay对齐第一周中岛摆位、领证、陈列和补货；第二周核对独立展位搭建、灯具和收摊安排。"
+        "title": "确认当前海报与产品原图",
+        "detail": "核对三款正式名称／SKU对应、橙绿终稿，以及摊位两版海报和官方奖品海报的最终输出与印制状态。"
       },
       {
-        "title": "把互动与主办方对接",
-        "detail": "确认两周集章点位、任务与印章配置；确认橙绿投票是否执行以及计票方式。草稿不视为活动已上线。"
+        "title": "对齐两周现场执行",
+        "detail": "落实IG核验与印章、每日赠礼库存、Mars兑奖客服、26款背面货盘和周边陈列；对齐转场、搭建与垃圾清运。"
       },
       {
-        "title": "把确认状态核实到交付",
-        "detail": "跟进官方审批、印刷／生产、到货、兑奖客服采用和宣传排期；用户确认图稿不自动代表这些环节已完成。"
+        "title": "跟进宣传与达人落地",
+        "detail": "按Brief核实实际发布、达人确认及现场接待；将已发送、已确认、已执行分别记录。"
       }
     ],
     "files": [
       {
-        "title": "产品与赠礼",
+        "title": "三款抽钻与MCT赠礼",
         "links": [
           {
             "label": "售卖款正面终稿",
@@ -397,23 +454,19 @@
         ]
       },
       {
-        "title": "现场玩法与兑奖",
+        "title": "当前现场玩法与海报",
         "links": [
           {
-            "label": "中英兑奖操作页／PDF",
+            "label": "中英兑奖执行页／PDF",
             "href": "documents/marscoolplay-redemption-guide/index.html"
           },
           {
-            "label": "A3投票物料与摆位",
-            "href": "documents/mlbb-booth-v12-20261112/index.html"
+            "label": "01 / SHANLE摊位活动海报",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.png"
           },
           {
-            "label": "集章A5任务牌 · 待评审",
-            "href": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
-          },
-          {
-            "label": "活动宣传与达人合作 Brief",
-            "href": "documents/mct-activity-brief/brief.pdf"
+            "label": "02 / 官方集章奖品海报",
+            "href": "documents/mlbb-mct-campaign/current-organizer-rally-prizes-poster.png"
           }
         ]
       },
@@ -437,7 +490,186 @@
             "href": "demos/booth-reach-160-v08/"
           }
         ]
+      },
+      {
+        "title": "货盘与宣传",
+        "links": [
+          {
+            "label": "26款陈列原图",
+            "href": "documents/mct-back-sale-selection-current/selection-26-review.png"
+          },
+          {
+            "label": "设计师正背面与交接",
+            "href": "documents/booth-designer-handoff-v09-20261114/index.html"
+          },
+          {
+            "label": "宣传与达人 Brief · 4页PDF",
+            "href": "documents/mct-activity-brief/brief.pdf"
+          }
+        ]
       }
-    ]
+    ],
+    "skuNote": "现行兑奖文件覆盖 SLL-POP-074／SLL-POP-076／SLL-POP-077 三款。现有资料未核清三款编号与颜色的一一对应，因此不擅自配号；MCT赛事赠送款不属于抽钻兑奖产品。",
+    "posters": [
+      {
+        "title": "01 / SHANLE摊位活动海报",
+        "summary": "一类海报、两套完整版本：Layla单款版与三款抽钻版。两版均含IG集章、抽钻提示和MCT买赠说明。",
+        "images": [
+          {
+            "project": "mlbb-gift",
+            "file": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.png"
+          },
+          {
+            "project": "mlbb-gift",
+            "file": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png"
+          }
+        ],
+        "links": [
+          {
+            "label": "Layla版 PNG",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.png"
+          },
+          {
+            "label": "Layla版可编辑 SVG",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-layla-source-art.svg"
+          },
+          {
+            "label": "三款版 PNG",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.png"
+          },
+          {
+            "label": "三款版可编辑 SVG",
+            "href": "documents/mlbb-mct-campaign/stamp-rally-three-source-art.svg"
+          }
+        ]
+      },
+      {
+        "title": "02 / 官方集章奖品海报",
+        "summary": "另一张独立奖品说明图，不与摊位海报拼成上下半张。当前为已生成的示意稿，奖品及兑换执行以主办方最新通知为准。",
+        "images": [
+          {
+            "project": "mlbb-gift",
+            "file": "documents/mlbb-mct-campaign/current-organizer-rally-prizes-poster.png"
+          }
+        ],
+        "links": [
+          {
+            "label": "官方奖品说明 PNG",
+            "href": "documents/mlbb-mct-campaign/current-organizer-rally-prizes-poster.png"
+          }
+        ]
+      }
+    ],
+    "prizes": [
+      {
+        "title": "5章 · 每日300份",
+        "detail": "Tournament Chest Lv2 Skin（标注价值10.81钻）＋Sticker＋Emmanuel Pin。"
+      },
+      {
+        "title": "6—10章 · 每日200份",
+        "detail": "Tournament Chest Lv4 Skin（标注价值280钻）＋Sticker＋Emmanuel Pin＋Keychain。"
+      },
+      {
+        "title": "11—20章 · 每日100份",
+        "detail": "Tournament Chest Lv7 Special Skin（标注价值899钻）＋Sticker＋Keychain。"
+      }
+    ],
+    "prizeNote": "以上按现有奖品海报整理，先到先得、当日送完即止。括号内钻石数字是皮肤价值标注，不是额外发放钻石；插画不代表额外实物赠品。",
+    "assortment": {
+      "title": "背面常规款货盘与周边",
+      "summary": "独立中岛背面另有26款常规POPSTICKER陈列，及ArtSticker／TaggySticker／周边等现场品类；与三款抽钻、MCT赠礼一起备货和讲解。",
+      "images": [
+        {
+          "project": "booth-3x3",
+          "file": "documents/mct-back-sale-selection-current/selection-26-review.png"
+        },
+        {
+          "project": "booth-3x3",
+          "file": "documents/booth-designer-handoff-v09-20261114/current-designer-art/back.jpg"
+        }
+      ],
+      "links": [
+        {
+          "label": "26款陈列原图",
+          "href": "documents/mct-back-sale-selection-current/selection-26-review.png"
+        },
+        {
+          "label": "设计师正背面与交接",
+          "href": "documents/booth-designer-handoff-v09-20261114/index.html"
+        }
+      ]
+    },
+    "boothArtwork": [
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-designer-handoff-v09-20261114/current-designer-art/front.jpg"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-designer-handoff-v09-20261114/current-designer-art/back.jpg"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-backdrop-3000x3000.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-backdrop-outward.png"
+      }
+    ],
+    "boothApplications": [
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/backface-wireframes/A-brand-use.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/backface-wireframes/application-headset.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/backface-wireframes/application-case.png"
+      }
+    ],
+    "reachImages": [
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-reach-v08-20261113/01-back-highest-row.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-reach-v08-20261113/07-side-thin-board.png"
+      }
+    ],
+    "marketing": {
+      "images": [
+        {
+          "project": "booth-3x3",
+          "file": "documents/mct-activity-brief/preview.jpg"
+        }
+      ],
+      "summary": "已有4页活动宣传与达人合作Brief，覆盖两周活动、三款抽钻产品、MCT赠礼和达人现场体验。文件交付与实际发帖、达人确认分别记录。",
+      "points": [
+        {
+          "title": "官方社媒内容",
+          "detail": "Brief规划3条内容：MCT联名介绍、三款抽钻贴纸、到场指引。排期是建议，不等于已经发布；首周与次周场地信息须分别写清。"
+        },
+        {
+          "title": "达人合作与现场体验",
+          "detail": "20位为合作目标，不是已确认到场人数。协调现场领取、真实拆包与拍摄，收集发布链接和反馈；预留赠礼配额另核实。"
+        },
+        {
+          "title": "两周持续宣传",
+          "detail": "第一周MarsCoolplay拼摊，第二周Hall 2独立摊位。第二周位置与提醒可另做Story；已有Brief中的早期开放时间以最新现场安排为准。"
+        }
+      ],
+      "links": [
+        {
+          "label": "宣传与达人 Brief · 4页PDF",
+          "href": "documents/mct-activity-brief/brief.pdf"
+        }
+      ]
+    },
+    "superseded": "橙绿“下一款由你决定”投票、MVP／SAVAGE二选一集章，以及“购买任意商品”旧买赠文字均属于早期方案。当前按三款抽钻售卖、关注IG打1章、每日前50位购买任意POPSTICKER获MCT赠礼执行；旧稿仅在文件与历史区追溯。"
   }
 }

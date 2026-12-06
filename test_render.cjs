@@ -53,7 +53,7 @@ for(const route of [campaign.id,'mlbb-mct','mlbb-retail','booth-3x3','mlbb-booth
   context.location.hash='#'+route;context.render();
   assert.ok(element('#content').innerHTML.includes(`<h1>${campaign.title}</h1>`),route);
 }
-for(const view of ['overview','products','play','booth','files']){
+for(const view of ['overview','products','play','posters','booth','marketing','files']){
   context.renderCampaign(campaign,view);
   const html=element('#content').innerHTML;
   assert.ok(html.includes(`data-campaign-view="${view}" aria-pressed="true"`));
@@ -64,8 +64,20 @@ for(const view of ['overview','products','play','booth','files']){
   }
 }
 const play=(()=>{context.renderCampaign(campaign,'play');return element('#content').innerHTML;})();
-assert.ok(play.includes('601钻兑奖')&&play.includes('每天50套')&&play.includes('尚未发送主办方'));
-assert.ok(play.includes('中奖卡')&&play.includes('A3横版'));
+assert.ok(play.includes('Instagram')&&play.includes('前50位')&&play.includes('任意POPSTICKER'));
+assert.ok(play.includes('中奖')&&play.includes('Server ID')&&play.includes('用户确认到账'));
+assert.ok(!play.includes('下一款由你选')&&!play.includes('MVP or SAVAGE'));
+assert.equal(campaign.campaign.products.length,4);
+assert.equal(campaign.campaign.posters.length,2);
+assert.equal(campaign.campaign.posters[0].images.length,2);
+context.renderCampaign(campaign,'products');
+for(const name of ['Layla 抽钻贴纸','橙色抽钻贴纸','绿色抽钻贴纸','MCT 赛事赠送款','26款','SLL-POP-077'])assert.ok(element('#content').innerHTML.includes(name),name);
+context.renderCampaign(campaign,'posters');
+for(const name of ['stamp-rally-layla-source-art','stamp-rally-three-source-art','current-organizer-rally-prizes-poster','.svg','未确认送印'])assert.ok(element('#content').innerHTML.includes(name),name);
+context.renderCampaign(campaign,'marketing');
+assert.ok(element('#content').innerHTML.includes('20位')&&element('#content').innerHTML.includes('不是已确认'));
+context.renderCampaign(campaign,'booth');
+for(const name of ['selection-26-review.png','设计师接近最终稿 · 正面联名款','设计师接近最终稿 · 背面常规款','撤展'])assert.ok(element('#content').innerHTML.includes(name),name);
 const nav=element('#navigation').innerHTML;
 assert.ok(nav.includes('data-id="mlbb-gift"'));
 assert.ok(!nav.includes('data-id="mlbb-retail"')&&!nav.includes('data-id="booth-3x3"'));
@@ -73,9 +85,9 @@ context.location.hash='#home';context.render();
 context.document.querySelector('#search').oninput({target:{value:'601'}});
 assert.ok(element('#results').innerHTML.includes(campaign.title));
 assert.ok(!element('#results').innerHTML.includes('href="#mlbb-retail"'));
-console.log('PASS: unified campaign routes, five views, source image indices, current rules, navigation and grouped search');
+console.log('PASS: unified campaign routes, seven views, source image indices, current rules, navigation and grouped search');
 
-for(const view of ['products','play','booth','files']){
+for(const view of ['products','play','posters','booth','marketing','files']){
  context.location.hash='#mlbb-gift/'+view;context.render();
  assert.ok(element('#content').innerHTML.includes(`data-campaign-view="${view}" aria-pressed="true"`));
 }
