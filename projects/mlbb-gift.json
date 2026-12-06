@@ -1,8 +1,8 @@
 {
   "id": "mlbb-gift",
-  "title": "MLBB 赛事赠送款",
-  "en": "02 / EVENT GIFT",
-  "description": "MCT确认终稿不变；关键为整场总版仅800套，含官方与摊位分配。摊位购任意商品可获赠，每天50套为次级领取安排。",
+  "title": "MLBB／MCT 活动工作区",
+  "en": "01 / MLBB × MCT · ICONSIAM",
+  "description": "赛事款、售卖赠礼、601钻兑奖、投票集章与两周现场展位，放在同一个活动工作区。",
   "conversation": "d5ba0668",
   "note": "当前终稿为用户2026-11-10提供的MCTLOGO款PDF（卡背信息与整包正面效果）。保留早期选定C原版与送审里程碑；细微修订及矢量测试按用户2026-11-15要求清理；用户确认终稿与官方审批分别记录。 用户11月10日进一步强调：仅此一场，限量获得，发完即止。详细同步图v02已生成，待用户审阅。 2026-11-12展位推广口径更新：本摊位购买任意商品可获赠MCT Event PopSticker Badge，每日50套，配额赠完即止；总版800套包含官方与摊位分配，非卖品，活动结束后不再赠送或售卖。新海报为审阅稿，未送印；原确认终稿继续置顶。 11月12日v09更新：MCT海报以总版800套为核心，每天50套为次要领取说明；总量包括官方与摊位，购买任意商品可获赠，活动后不再赠送或售卖。新视觉与投票执行未视为用户选定或已上线活动。",
   "items": [
@@ -47,6 +47,13 @@
       "label": "C — MVP + SAVAGE · 早期已选定概念",
       "status": "历史已选定",
       "note": "2026-11-06曾选定；2026-11-10用户提供终稿PDF，当前以终稿为准。"
+    },
+    {
+      "file": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png",
+      "thumb": "documents/mlbb-mct-campaign/stamp-mission-A5-review.webp",
+      "label": "集章任务 · MVP or SAVAGE · A5桌牌",
+      "status": "已生成 · 待评审／未发送主办方",
+      "note": "无需购买的任务草稿。两周集章点位及印章配置尚待主办确认。"
     }
   ],
   "links": [
@@ -137,5 +144,300 @@
     "checkedAt": "2026-11-12",
     "sourceConversation": "d1139134",
     "status": "v09已生成待评审；活动为提案未开放；原产品确认与审批状态保留"
+  },
+  "aliases": [
+    "mlbb-mct"
+  ],
+  "campaign": {
+    "updated": "2026-12-06",
+    "memberIds": [
+      "mlbb-retail",
+      "booth-3x3"
+    ],
+    "cover": {
+      "project": "booth-3x3",
+      "file": "documents/booth-paper-island-current/current-booth-front.png"
+    },
+    "intro": "同一场活动，串起产品、参与和现场。先看目前用哪版，再找到对应的玩法、展位和执行文件。",
+    "weeks": [
+      {
+        "title": "第一周 · MCT SEA",
+        "dates": "12.10—12.13",
+        "venue": "Suralai Hall · MarsCoolplay 拼摊",
+        "summary": "SHANLE LAB 纸中岛进入 MarsCoolplay 摊位。中岛2米长边平行右侧边界，正面朝右侧通道；摆位图待评审。",
+        "image": {
+          "project": "booth-3x3",
+          "file": "documents/booth-paper-island-current/week1-marscoolplay-integration.png"
+        },
+        "status": "拼摊安排已明确 · 效果图待评审"
+      },
+      {
+        "title": "第二周 · M8 Wildcard",
+        "dates": "12.17—12.20",
+        "venue": "Hall 2 · 7号独立摊位 · 3×3米",
+        "summary": "独立展位集中展示售卖款、MCT赠礼与互动。纸中岛、黑柜、整铺地毯为当前空间参考；背景布和灯具备选仍待确认。",
+        "image": {
+          "project": "booth-3x3",
+          "file": "documents/booth-paper-island-current/current-booth-front.png"
+        },
+        "status": "独立参展安排已明确 · 设计稿待确认"
+      }
+    ],
+    "products": [
+      {
+        "title": "MLBB 联名售卖款",
+        "tag": "售卖 · 抽钻",
+        "image": {
+          "project": "mlbb-retail",
+          "file": "documents/mlbb-retail-progress/final-front-20261112/front.png"
+        },
+        "summary": "Layla 正面采用11月12日用户确认原图；背面、内卡和工艺沿用11月10日整套确认稿。",
+        "points": [
+          "Layla 已确认发售价：150 THB／包。",
+          "3枚表情贴＋1张幸运卡；有机会获得601钻，并非每包中奖。",
+          "现行兑奖指引适用 SLL-POP-074／076／077；不将MCT赠送款列入抽钻兑奖。"
+        ],
+        "status": "用户确认设计 · 生产及实际兑奖另核",
+        "links": [
+          {
+            "label": "正面终稿原图",
+            "href": "documents/mlbb-retail-progress/final-front-20261112/front.png"
+          },
+          {
+            "label": "整套确认稿（正面以11.12为准）",
+            "href": "documents/mlbb-retail-progress/final-20261110/final.png"
+          }
+        ]
+      },
+      {
+        "title": "MCT 赛事赠送款",
+        "tag": "赛事限定 · 赠送",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mct-final-20261110/page-1.png"
+        },
+        "summary": "MCT LOGO／MVP／SAVAGE 采用11月10日用户确认终稿，保留早期 C 原版及已发送审阅里程碑。",
+        "points": [
+          "总版800套，官方与摊位共同分配；不是本摊位800套。",
+          "每天100套：官方50套＋SHANLE摊位50套。",
+          "摊位购买任意商品可获赠，配额赠完即止；非卖品。"
+        ],
+        "status": "用户确认终稿 · 官方审批另核",
+        "links": [
+          {
+            "label": "MCT 用户确认终稿 PDF",
+            "href": "documents/mct-final-20261110/MCTLOGO-final.pdf"
+          },
+          {
+            "label": "设计与用途审批申请 · 已发送阶段稿",
+            "href": "documents/mct-email-sent.html"
+          }
+        ]
+      }
+    ],
+    "activities": [
+      {
+        "title": "购买 → 拆包 → 601钻兑奖",
+        "tag": "现行客服指引 · 12.02",
+        "summary": "中奖卡通过手写MLBB账号绑定兑奖；不是现场每包都送钻。",
+        "image": {
+          "project": "mlbb-retail",
+          "file": "documents/marscoolplay-redemption-guide/zh-01.png"
+        },
+        "steps": [
+          "先辨别内卡背面的 WINNER／THANK YOU。",
+          "兑奖用户本人在 Claim ID 空白处手写数字 User ID；聊天另提供 User ID、Server ID和整卡两面照片。",
+          "Mars客服核验并充值；用户确认到账后才记录成功兑奖。",
+          "普通未中奖咨询不登记；充值失败、卡片失效或折现诉求另作异常处理。"
+        ],
+        "status": "教程已邮件交付用户 · Mars实际采用待核",
+        "links": [
+          {
+            "label": "中英兑奖执行页",
+            "href": "documents/marscoolplay-redemption-guide/index.html"
+          }
+        ]
+      },
+      {
+        "title": "购买任意商品 → 领取MCT赠礼",
+        "tag": "赠礼机制",
+        "summary": "将赛事限定赠礼与售卖款分清，现场按当天摊位配额执行。",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-booth-v09-20261112/04-MCT-only800-594x841mm.png"
+        },
+        "steps": [
+          "介绍总版800套、官方与摊位共同分配。",
+          "本摊位买任意商品可获赠；每天50套配额，赠完即止。",
+          "投票或集章本身不自动获得MCT赠品。"
+        ],
+        "status": "执行口径已记录 · 海报仍为审阅稿",
+        "links": [
+          {
+            "label": "MCT 赠礼海报 PDF · 审阅稿",
+            "href": "documents/mlbb-booth-v09-20261112/04-MCT-only800-594x841mm.pdf"
+          }
+        ]
+      },
+      {
+        "title": "橙色还是绿色？下一款由你选",
+        "tag": "投票提案",
+        "summary": "观众亲手贴钻石造型不干胶投票；最高票候选作为下一款推出方向。",
+        "image": {
+          "project": "mlbb-retail",
+          "file": "documents/mlbb-booth-v12-20261112/03-vote-board-A3-420x297mm.png"
+        },
+        "steps": [
+          "当前方案：A3横版投票板＋16×13mm钻石贴，替代早期A2／A4方案。",
+          "拟首批500枚；材料、试切、计票起止和公示安排待落实。",
+          "橙绿款是 upcoming 候选，不能当作已经发售。"
+        ],
+        "status": "图稿已生成 · 未开放投票／未下单印制",
+        "links": [
+          {
+            "label": "A3投票板与钻石贴交付包 · 审阅稿",
+            "href": "documents/mlbb-booth-v12-20261112/diamond-voting-review-pack-v12.zip"
+          }
+        ]
+      },
+      {
+        "title": "MVP or SAVAGE? 选一个，来集章",
+        "tag": "集章任务草稿",
+        "summary": "找到MCT赛事款，告诉工作人员更喜欢MVP还是SAVAGE，领取活动印章；草稿设定无需购买。",
+        "image": {
+          "project": "mlbb-gift",
+          "file": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
+        },
+        "steps": [
+          "A5桌面任务牌已生成。",
+          "两周的点位、印章配置及主办方接入仍需确认。",
+          "与买赠、抽钻兑奖、橙绿投票分别执行。"
+        ],
+        "status": "任务与桌牌待评审 · 尚未发送主办方",
+        "links": [
+          {
+            "label": "A5集章桌牌原图 · 待评审",
+            "href": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
+          }
+        ]
+      }
+    ],
+    "boothImages": [
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-all-fixtures-dimensions-en.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-island-dimensions-en.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-layout-dimensions-en.png"
+      }
+    ],
+    "boothAlternatives": [
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-booth-no-backdrop.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/current-booth-no-backdrop-lighting.png"
+      },
+      {
+        "project": "booth-3x3",
+        "file": "documents/booth-paper-island-current/backface-wireframes/A-brand-use.png"
+      }
+    ],
+    "operations": [
+      {
+        "title": "对公众开放",
+        "detail": "12月10—12日及17—20日11:00开门；12月13日10:00开门。展商分别可提前至09:00／08:00进场。均为泰国时间；每日摊位收摊时间仍待主办确认。"
+      },
+      {
+        "title": "搭建与转场",
+        "detail": "第一周按Suralai Hall及MarsCoolplay安排统筹；第二周Hall 2为12月14—16日。手册规定16日仅修整、贴画，15:00后仅商品与展示物进场；具体施工按最新场馆要求核对。"
+      },
+      {
+        "title": "撤展与清场",
+        "detail": "第二周手册列出12月20日22:00至21日06:00撤展，时间表为暂定。展商自行清洁、拆除装饰并把垃圾送至指定容器；大型纸展架、地毯的处置与清运收费尚待确认。"
+      }
+    ],
+    "next": [
+      {
+        "title": "落实两周现场分工",
+        "detail": "与MarsCoolplay对齐第一周中岛摆位、领证、陈列和补货；第二周核对独立展位搭建、灯具和收摊安排。"
+      },
+      {
+        "title": "把互动与主办方对接",
+        "detail": "确认两周集章点位、任务与印章配置；确认橙绿投票是否执行以及计票方式。草稿不视为活动已上线。"
+      },
+      {
+        "title": "把确认状态核实到交付",
+        "detail": "跟进官方审批、印刷／生产、到货、兑奖客服采用和宣传排期；用户确认图稿不自动代表这些环节已完成。"
+      }
+    ],
+    "files": [
+      {
+        "title": "产品与赠礼",
+        "links": [
+          {
+            "label": "售卖款正面终稿",
+            "href": "documents/mlbb-retail-progress/final-front-20261112/front.png"
+          },
+          {
+            "label": "售卖款整套确认稿",
+            "href": "documents/mlbb-retail-progress/final-20261110/final.png"
+          },
+          {
+            "label": "MCT赠送款终稿 PDF",
+            "href": "documents/mct-final-20261110/MCTLOGO-final.pdf"
+          }
+        ]
+      },
+      {
+        "title": "现场玩法与兑奖",
+        "links": [
+          {
+            "label": "中英兑奖操作页／PDF",
+            "href": "documents/marscoolplay-redemption-guide/index.html"
+          },
+          {
+            "label": "A3投票物料与摆位",
+            "href": "documents/mlbb-booth-v12-20261112/index.html"
+          },
+          {
+            "label": "集章A5任务牌 · 待评审",
+            "href": "documents/mlbb-mct-campaign/stamp-mission-A5-review.png"
+          },
+          {
+            "label": "活动宣传与达人合作 Brief",
+            "href": "documents/mct-activity-brief/brief.pdf"
+          }
+        ]
+      },
+      {
+        "title": "展位与尺寸",
+        "links": [
+          {
+            "label": "当前整体／背面／摆位",
+            "href": "documents/booth-paper-island-current/index.html"
+          },
+          {
+            "label": "完整英文尺寸三页 ZIP",
+            "href": "documents/booth-paper-island-current/current-complete-dimensions-en.zip"
+          },
+          {
+            "label": "设计师总交接包",
+            "href": "documents/booth-designer-handoff-v09-20261114/index.html"
+          },
+          {
+            "label": "160cm取货互动3D校核",
+            "href": "demos/booth-reach-160-v08/"
+          }
+        ]
+      }
+    ]
   }
 }
