@@ -21,6 +21,13 @@
       "note": "用户更新确认正面，原图原样归档；替换11月10日总览中的正面，其他背面及工艺不变。"
     },
     {
+      "file": "documents/mlbb-product-posters-20261208/lineup.png",
+      "thumb": "documents/mlbb-product-posters-20261208/lineup.webp",
+      "label": "12.08 · MLBB 三款同框海报 · 朋友圈版",
+      "status": "已生成 · 待审阅",
+      "note": "三款摆在同一俯拍布景，保留包装轮廓，黄款采用确认正面，橙绿沿用包装预览。开到 WINNER 卡可兑奖 601 钻。"
+    },
+    {
       "file": "documents/mlbb-product-posters-20261208/overview.webp",
       "thumb": "documents/mlbb-product-posters-20261208/overview.webp",
       "label": "12.08 · MLBB 三款抽钻贴纸场景海报",
@@ -323,6 +330,11 @@
     }
   ],
   "links": [
+    {
+      "label": "12.08 · MLBB 朋友圈文案 · 中英文",
+      "href": "documents/mlbb-product-posters-20261208/moments-caption-zh-en.txt",
+      "kind": "document"
+    },
     {
       "label": "12.08 · 四格兑奖漫画 · A4打印PDF",
       "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-现场兑奖牌-A4.pdf",
