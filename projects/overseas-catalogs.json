@@ -1101,9 +1101,21 @@
         "body": "最新周边资料已核对为12条记录、11款在售、1款停产，补入7个EAN与产品规格。Cloudflare与Vercel均已实际发布；搜索、旧分享链接、导出与抽屉叠层检查通过。4款价格冲突、5个EAN、新款图片及定制MOQ保持待确认。未将原始报价表或内部采购信息放入公开工作区。",
         "source": "https://shanle-lab-lifestyle-online-list.pages.dev/",
         "status": "两平台已上线验证 · 待确认数据继续补齐 · 待用户复核"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "PopSticker 五款节庆与限定新品改用英文品名",
+        "body": "Cloudflare 选款页结尾的五款已按原中文品名配英文展示名。SLL-SE-062 Merry Christmas；SLL-SE-063 Christmas Celebration；SLL-SE-064 Winter Snowscape；SLL-SE-065 Retro Cassette；SLL-SE-066 Shanghai Exclusive Bandage Sticker。桌面与手机浏览器均核对卡片和详情标题。",
+        "source": "https://shanle-lab-popsticker.pages.dev/",
+        "status": "Cloudflare 已上线验证"
       }
     ],
     "resources": [
+      {
+        "title": "PopSticker 五款新品英文品名 · 线上截图",
+        "detail": "2026-12-08：Cloudflare 页面底部五款的实际显示。",
+        "href": "documents/overseas-progress/screens/popsticker-seasonal-english-20261208.webp"
+      },
       {
         "title": "Lifestyle 资料更新 · 核对记录",
         "detail": "2026-11-21：Cloudflare与Vercel线上文件一致性、交互、导出与抽屉回归；仅记录检查范围与待确认项，不附原始报价表。",
