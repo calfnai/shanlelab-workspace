@@ -7,6 +7,13 @@
   "note": "用户明确本次上传才是最终版正面。正面原图原样保存并置顶；11月10日整套总览保留，其正面参考由11月12日图片替代，其他部分不变。 v12：按用户要求，投票改为A3板＋钻石小不干胶，替代A4人工记票提案；最高票候选下一款推出，当前未开放。原确认产品终稿不变。 12.02：按用户要求将19列审核流程表简化为8列成功兑奖台账，预填486个流水号；增加款式SKU，仅用户确认到账后登记。凭证选填、按需提供；无法充值、卡片失效、要求折现等另入异常诉求，普通未中奖咨询不登记。",
   "items": [
     {
+      "file": "documents/marscoolplay-redemption-guide/现场兑奖牌-预览.png",
+      "thumb": "documents/marscoolplay-redemption-guide/现场兑奖牌-预览.png",
+      "label": "12.08 · 现场兑奖牌 · A4中英同牌",
+      "status": "已生成 · 待用户审阅",
+      "note": "抽中中奖卡→扫码联系兑奖客服→确认钻石到账后撕卡。二维码与原卡一致，PDF和300dpi PNG已输出；未印制。"
+    },
+    {
       "file": "documents/mlbb-retail-progress/final-front-20261112/front.png",
       "thumb": "documents/mlbb-retail-progress/final-front-20261112/front.png",
       "label": "2026.11.12 · 用户确认正面终稿",
@@ -17,22 +24,22 @@
       "file": "documents/marscoolplay-redemption-guide/success-log-template.png",
       "thumb": "documents/marscoolplay-redemption-guide/success-log-template.png",
       "label": "12.02 · 成功兑奖台账 · 8列／486个预留编号",
-      "status": "空白台账结构 · 已更新Google Sheets",
-      "note": "仅展示预填流水号和空白字段，非真实用户或实际成功记录。Case ID为MCP-0001至MCP-0486；款式SKU、受理时间、经办人、两项游戏ID、兑奖单号及选填凭证。只在用户确认到账后登记，异常诉求另表沟通。 适用款式：074、076、077。"
+      "status": "历史流程 · 12.08起暂停使用",
+      "note": "12.08起改用当前现场兑奖牌：扫码联系客服，确认到账后撕卡。此前手写及登记要求暂停；本图仅作历史记录。"
     },
     {
       "file": "documents/marscoolplay-redemption-guide/zh-01.png",
       "thumb": "documents/marscoolplay-redemption-guide/zh-01.png",
       "label": "12.02 · 手写账号绑定兑奖 · 中文单页",
-      "status": "替换版已邮件发给用户 · 待用户转群",
-      "note": "保留原卡中奖／未中奖对照和用户本人手写MLBB User ID；只登记已到账结果，凭证选填并按需提供。无法充值、卡片失效、要求折现等归入异常诉求，不占成功流水号。 适用款式：074、076、077。"
+      "status": "历史流程 · 12.08起暂停使用",
+      "note": "12.08起改用当前现场兑奖牌：扫码联系客服，确认到账后撕卡。此前手写及登记要求暂停；本图仅作历史记录。"
     },
     {
       "file": "documents/marscoolplay-redemption-guide/en-01.png",
       "thumb": "documents/marscoolplay-redemption-guide/en-01.png",
       "label": "12.02 · 手写账号绑定兑奖 · 英文单页",
-      "status": "替换版已邮件发给用户 · 待用户转群",
-      "note": "保留原卡中奖／未中奖对照和用户本人手写MLBB User ID；只登记已到账结果，凭证选填并按需提供。无法充值、卡片失效、要求折现等归入异常诉求，不占成功流水号。 适用款式：074、076、077。"
+      "status": "历史流程 · 12.08起暂停使用",
+      "note": "12.08起改用当前现场兑奖牌：扫码联系客服，确认到账后撕卡。此前手写及登记要求暂停；本图仅作历史记录。"
     },
     {
       "file": "documents/mlbb-booth-v12-20261112/03-vote-board-A3-420x297mm.png",
@@ -289,27 +296,37 @@
   ],
   "links": [
     {
-      "label": "12.02 · 重写中英客服教程 · 用户确认到账后登记",
+      "label": "12.08 · 现场兑奖牌 · A4打印PDF",
+      "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-现场兑奖牌-A4.pdf",
+      "kind": "document"
+    },
+    {
+      "label": "12.08 · 现场兑奖牌 · 300dpi PNG",
+      "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-现场兑奖牌-A4-300dpi.png",
+      "kind": "document"
+    },
+    {
+      "label": "12.08 · 当前现场兑奖牌 · 扫码、到账、撕卡",
       "href": "documents/marscoolplay-redemption-guide/index.html",
       "kind": "document"
     },
     {
-      "label": "中文单页 PDF · 卡片判别／用户手写／客服流程",
+      "label": "历史流程 · 中文单页 PDF · 卡片判别／用户手写／客服流程",
       "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-手写绑定兑奖图解-中文.pdf",
       "kind": "document"
     },
     {
-      "label": "English one-page support guide PDF",
+      "label": "历史流程 · English one-page support guide PDF",
       "href": "documents/marscoolplay-redemption-guide/MarsCoolplay-Redemption-Guide-EN.pdf",
       "kind": "document"
     },
     {
-      "label": "复制成功台账8列表头 TSV",
+      "label": "历史流程 · 复制成功台账8列表头 TSV",
       "href": "documents/marscoolplay-redemption-guide/Google-Sheets-表头.tsv",
       "kind": "document"
     },
     {
-      "label": "中英文群发说明 · 三款售卖抽钻款",
+      "label": "12.08 · 当前现场兑奖执行说明",
       "href": "documents/marscoolplay-redemption-guide/给合作方的说明.md",
       "kind": "document"
     },
@@ -385,7 +402,7 @@
     }
   ],
   "conversationName": "MLBB表情包充值贴纸",
-  "currentFocus": "手写账号绑定兑奖的中英文教程与群说明已精简并邮件发给用户：只列适用款式、兑奖步骤与双方分工。用户确认到账后才登记成功表。",
+  "currentFocus": "现场兑奖改为三步：抽中中奖卡→扫码联系兑奖客服→用户确认钻石到账后撕毁中奖卡。暂停客服登记和卡面手写。A4中英同牌已生成，待审阅。",
   "milestone": {
     "title": "正面终稿更新 · 用户确认",
     "date": "2026-11-12",
@@ -395,12 +412,12 @@
     "next": "正面以11月12日原图执行，其余部分参考11月10日确认稿。"
   },
   "progress": {
-    "updated": "2026-12-02",
-    "summary": "手写账号绑定兑奖的中英文教程与群说明已精简并邮件发给用户：只列适用款式、兑奖步骤与双方分工。用户确认到账后才登记成功表。",
+    "updated": "2026-12-08",
+    "summary": "现场兑奖改为三步：抽中中奖卡→扫码联系兑奖客服→用户确认钻石到账后撕毁中奖卡。暂停客服登记和卡面手写。A4中英同牌已生成，待审阅。",
     "next": [
       {
-        "title": "由用户转发群说明并交接Mars客服",
-        "detail": "邮件已发给用户，含中文及英文PNG/PDF、中英文群说明TXT和在线登记表链接。请按实际客服账号配置表格编辑权限；群转发和Mars实际采用尚未核实。"
+        "title": "审阅并打印A4现场兑奖牌",
+        "detail": "中英同牌，放大原兑奖二维码；确认到账后再撕毁中奖卡。无需客服登记或卡面手写。已输出A4 PDF和300dpi PNG，原二维码及150/300dpi渲染解码一致；实际印制和现场使用未核实。"
       },
       {
         "title": "核对钻石贴与投票物料",
@@ -412,6 +429,10 @@
       }
     ],
     "decisions": [
+      {
+        "title": "12.08 · 现场兑奖流程大幅简化",
+        "detail": "用户明确改为抽中后立即扫码联系客服兑奖，完成并确认钻石到账后撕毁中奖卡。本轮暂停Google Sheet和客服登记，不再要求在卡上手写个人信息。旧流程保留历史，当前以三步现场牌为准。"
+      },
       {
         "title": "12.02 · 对外采用手写账号绑定兑奖说明",
         "detail": "对外材料围绕手写MLBB User ID将中奖卡与兑奖账号对应，便于客服核对和发奖。图解、中英文群说明与邮件正文统一口径，仅解释兑奖方法与客服分工。"
@@ -487,6 +508,10 @@
     ],
     "history": [
       {
+        "title": "12.08 · A4中英现场兑奖牌已生成",
+        "detail": "只呈现中奖、扫码联系客服、到账后撕毁中奖卡三步。使用原中奖卡参考及同一高清二维码；A4单页PDF、300dpi PNG和预览已生成，二维码在原卡、源图和150/300dpi渲染中解码到同一入口；待用户审阅，未印制。"
+      },
+      {
         "title": "12.02 · 精简版兑奖材料已邮件交付",
         "detail": "图解与群说明仅保留适用款式、手写账号绑定、卡背结果判别、客服充值、到账后登记及异常沟通。两版PNG、两版PDF和群说明TXT共五项附件已发送并读回核对；表头说明同步精简。"
       },
@@ -560,7 +585,7 @@
   },
   "galleryLabel": "用户确认终稿与历史版本",
   "sync": {
-    "checkedAt": "2026-12-02",
-    "status": "精简版图解、群说明和邮件已交付用户并读回核对，公开材料同步更新；群转发与Mars采用未核实。"
+    "checkedAt": "2026-12-08",
+    "status": "现场三步兑奖牌已生成并同步；旧手写/登记材料标为历史。Google Sheet保留，本轮不登记；未印制或确认现场采用。"
   }
 }
