@@ -144,6 +144,18 @@
       "sha256": "230b0c619fe1d7fac83231fc7a143e05fe978edaa09984a8737e8a54c1ce3230",
       "kind": "desktop",
       "scope": "Cloudflare 线上实际页面末尾五款。1440 和 390 像素视口均验证产品卡片及详情标题。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/popsticker-shanghai-exclusive-20261208.webp",
+      "url": "https://shanle-lab-popsticker.pages.dev/",
+      "capturedAt": "2026-12-08T17:39+08:00",
+      "dimensions": [
+        980,
+        594
+      ],
+      "sha256": "d23da243f5c067dce92286f3c29c6b690e99a9fc796466336cfa3d231e03492c",
+      "kind": "desktop",
+      "scope": "Cloudflare 线上上海限定款详情。桌面和手机均核对商品卡及详情图，图片字节与原始附件一致。"
     }
   ],
   "pdfs": [

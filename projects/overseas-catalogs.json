@@ -1108,12 +1108,24 @@
         "body": "Cloudflare 选款页结尾的五款已按原中文品名配英文展示名。SLL-SE-062 Merry Christmas；SLL-SE-063 Christmas Celebration；SLL-SE-064 Winter Snowscape；SLL-SE-065 Retro Cassette；SLL-SE-066 Shanghai Exclusive Bandage Sticker。桌面与手机浏览器均核对卡片和详情标题。",
         "source": "https://shanle-lab-popsticker.pages.dev/",
         "status": "Cloudflare 已上线验证"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "上海限定 PopSticker 补上用户原图",
+        "body": "SLL-SE-066 的商品卡与详情已使用用户补发的 865 × 616 产品设计图。线上图与附件逐字节一致，桌面与手机显示均核对。",
+        "source": "https://shanle-lab-popsticker.pages.dev/",
+        "status": "Cloudflare 已上线验证"
       }
     ],
     "resources": [
       {
+        "title": "上海限定 PopSticker · 线上详情截图",
+        "detail": "SLL-SE-066，显示用户提供的产品原图。",
+        "href": "documents/overseas-progress/screens/popsticker-shanghai-exclusive-20261208.webp"
+      },
+      {
         "title": "PopSticker 五款新品英文品名 · 线上截图",
-        "detail": "2026-12-08：Cloudflare 页面底部五款的实际显示。",
+        "detail": "2026-12-08：五款英文品名上线时的历史截图。上海限定款产品图随后已补齐。",
         "href": "documents/overseas-progress/screens/popsticker-seasonal-english-20261208.webp"
       },
       {
