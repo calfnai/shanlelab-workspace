@@ -1,4 +1,4 @@
-"""Build the single current TUNTUN review. Withdrawn images stay in history only."""
+"""Build the current user final; November explorations remain explicitly historical."""
 from pathlib import Path
 from html import escape
 import json
@@ -48,5 +48,53 @@ page += fig('source/pet-references/pet-real-phone-scale.jpg','现有手机应用
 page += r'''</div></details></section></main><footer><p>两款产品定稿原文件保持不变。六枚组合修订图与生活应用使用内置 imagegen 制作，分别作为候选待评审。Meeko 手册仅在本地作为参考，未随页面公开。</p><p>v06 九枚拆分方案已撤回；v07 三枚结构已由用户最新的六枚明确要求替代。v01 三图、v02 的 05 / 06 / 07 同样不再展示，历史原文件保留。<a href="README.md">状态与提示词索引</a> · <a href="review-state.json">版本状态</a> · <a href="product-finalization.json">两款产品定稿记录</a></p></footer><script>
 document.querySelectorAll('[data-photo]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-photo]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.getElementById('scene-photo').src=button.dataset.photo;document.getElementById('scene-photo').alt=button.dataset.caption;document.getElementById('scene-link').href=button.dataset.photo;document.getElementById('scene-caption').textContent=button.dataset.caption;}));
 </script></body></html>'''
+final = json.loads((R/'product-finalization.json').read_text())
+assert final['date'] == '2026-12-12' and final['totalPieces'] == 4
+
+def replace_once(old, new):
+    global page
+    assert page.count(old) == 1, old
+    page = page.replace(old, new, 1)
+
+replace_once('TUNTUN · 六枚组合与定稿产品 · v08', 'TUNTUN · 四枚用户定稿 · 2026.12.12')
+replace_once('SHANLE LAB × TUNTUN · V08 / 2026.11.21', 'SHANLE LAB × TUNTUN · V09 / 2026.12.12')
+replace_once('两款定稿，<br>快乐随身。', 'TUNTUN，<br>四枚定稿。')
+replace_once('两款产品已于 2026.11.19 获用户确认定稿。按最新更正，零食组合为六枚：三只兔子独立，另加三枚食物与英文连体小贴；手机、包包及空间图继续保留。', '2026.12.12 用户确认最终定稿：三只兔子各一枚，加披萨＋YUM!连体小贴一枚，共四枚。纸卡正反面、成品效果与刀线出血示意，以本轮两张用户原图为准。')
+replace_once('两款产品 · 用户确认定稿</span>', '四枚组合 · 用户确认最终定稿</span>')
+nav_start = page.index('<nav aria-label="当前评审">')
+nav_end = page.index('</nav>', nav_start) + len('</nav>')
+page = page[:nav_start] + '<nav aria-label="当前评审"><a href="#current-final">12月12日四枚定稿</a><a href="#historical-products">11月设计历史</a><a href="#applications">阶段应用探索</a><a href="#niko">现场中岛探索</a><a href="#booth">故事展位探索</a><a href="#packaging">包装参考</a><a href="design-process.html">设计过程 · 图文复盘</a></nav>' + page[nav_end:]
+
+current = '<section id="current-final"><span class="eyebrow">USER-CONFIRMED FINAL / 2026.12.12</span><h2>三只兔子＋披萨 YUM!，共四枚</h2><p>当前采用用户提供的两张PNG原图，原样保存。三只角色分别为披萨兔、椰子兔与粉色冰淇淋兔；仅保留披萨＋YUM!这一枚食物英文小贴。</p>'
+for art in reversed(final['artworks']):
+    current += fig(art['file'], art['label'] + ' · 用户确认定稿', art['scope'] + '；2026.12.12 原图归档，文件内容未修改。')
+current += '<p class="smallprint">确认范围按上述截图记录；本轮未接收可编辑矢量刀模源稿。<a href="product-finalization.json">查看定稿范围与文件指纹</a>。</p></section>'
+replace_once('<main>', '<main>' + current)
+
+history_start = page.index('<section id="products">')
+history_end = page.index('<section id="applications">', history_start)
+history = page[history_start:history_end]
+history = history.replace('两款产品，确认定稿', '11月19日 · 两款阶段定稿（历史）')
+history = history.replace('2026.11.19 用户确认定稿 · 本轮保留原图不改。', '2026.11.19 阶段定稿 · 历史原图保留；当前采用12月12日用户四枚定稿。')
+history = history.replace('<h2>三只兔子，三枚食物英文小贴</h2>', '<h2>11月21日 · 六枚探索（历史）</h2>')
+history = history.replace('修订候选 · 三只兔子贴＋三枚食物英文组合贴，共六枚。', '历史六枚探索 · 已由2026.12.12用户确认的四枚定稿替代。')
+page = page[:history_start] + '<details id="historical-products"><summary>查看11月阶段设计与六枚探索（历史，非当前定稿）</summary>' + history + '</details>' + page[history_end:]
+
+replace_once('表情款用在手机，街机款在包包上组成一组小场景。以成人手掌、完整手机和包身作参照，贴纸保持日常小物的大小。', '以下是11月两款阶段方案的手机、包包应用探索，仍待单独评审；尚未按12月12日四枚定稿更新。')
+page = page.replace('新增应用场景，待评审。', '11月阶段应用探索，待单独评审。')
+replace_once('04 · 三枚零食小剧场，保留继续比较', '04 · 三枚零食小剧场，历史方向')
+replace_once('用户反馈“还行”：记录为方向暂留，原图不改，不扩大为生产或整体包装批准。', '11月用户反馈“还行”的阶段方向，原图留作追溯；当前采用12月12日四枚用户定稿。')
+footer_start = page.index('<footer>')
+footer_end = page.index('</footer>', footer_start) + len('</footer>')
+page = page[:footer_start] + '<footer><p>2026.12.12当前定稿由用户提供，两张PNG原图原样保存。11月的两款阶段定稿、六枚探索及其他生成图保留历史，旧应用与空间图不因本次产品定稿自动获得确认。</p><p>六枚结构已被当前四枚定稿替代；更早撤回稿保持原撤回状态。<a href="README.md">状态与来源索引</a> · <a href="review-state.json">版本状态</a> · <a href="product-finalization.json">当前定稿记录</a></p></footer>' + page[footer_end:]
+replace_once('</script>', '''function revealHistoricalTarget(){
+  const id=decodeURIComponent(location.hash.slice(1));
+  if(!id)return;
+  const target=document.getElementById(id);
+  if(!target)return;
+  for(let parent=target.parentElement;parent;parent=parent.parentElement){if(parent.tagName==='DETAILS')parent.open=true;}
+}
+window.addEventListener('hashchange',revealHistoricalTarget);revealHistoricalTarget();
+</script>''')
 (R/'index.html').write_text(page)
-print('Built single v08 review; three rabbits plus three food-word stickers, six total; prior count revisions superseded.')
+print('Built v09: user-confirmed four-piece final dated 2026-12-12; previous designs historical.')

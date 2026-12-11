@@ -1,109 +1,88 @@
 {
   "id": "tuntun-popsticker",
-  "title": "TUNTUN · 定稿与六枚组合",
+  "title": "TUNTUN · 四枚用户定稿",
   "en": "12 / TUNTUN POPSTICKER",
-  "description": "两款原定稿保留；最新零食组合为三只兔子＋三枚食物英文连体小贴，共六枚。",
+  "description": "2026.12.12用户确认最终定稿：三只兔子＋披萨YUM!连体小贴，共四枚；纸卡正反面、效果与刀线出血示意原图归档。",
   "conversation": "f393b1e3",
   "conversationName": "TUNTUN 啵啵贴与中岛展位概念",
-  "note": "用户最新更正并明确六枚结构：三只兔子各一枚，另有披萨＋YUM!、冰淇淋＋SWEET!、椰子＋CHILL!各一枚小贴。英文与小食物相连，兔子独立。已完成六枚包装与展开图，待评审；08 / 09原定稿不变，其他应用与空间图保留。 新增设计过程HTML图文复盘，覆盖参考、纠错、定稿、应用与六枚组合；原有定稿和候选状态保持。",
+  "note": "当前依据为用户2026.12.12提供并确认的两张PNG原图，原样保存：卡背信息与背景纸卡、四枚成品效果及刀线出血示意。此前六枚探索及11月两款阶段定稿保留历史。应用和空间方案保持单独评审状态。",
   "items": [
     {
-      "file": "documents/tuntun-popsticker-20261119-v01/08-mood-trio-063.png",
-      "thumb": "documents/tuntun-popsticker-20261119-v01/08-mood-trio-063.png",
-      "label": "v04 · B 表情组合 / 参考063 · 产品定稿",
-      "status": "用户确认定稿 · 2026.11.19",
-      "note": "贴纸、纸卡、完整SHANLE LAB标识、POP STICKER专用字标和包装外形均获用户确认；定稿原图保持不变。"
+      "file": "documents/tuntun-popsticker-20261119-v01/21-user-final-product-diecut-20261212.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/21-user-final-product-diecut-20261212.png",
+      "label": "12月12日 · 成品效果与刀线出血示意",
+      "status": "用户确认最终定稿 · 2026.12.12",
+      "note": "四枚贴纸组合、排版及刀线出血示意；用户原图原样归档。"
     },
     {
-      "file": "documents/tuntun-popsticker-20261119-v01/09-arcade-collage-052.png",
-      "thumb": "documents/tuntun-popsticker-20261119-v01/09-arcade-collage-052.png",
-      "label": "v04 · C 街机拼贴 / 参考052 · 产品定稿",
-      "status": "用户确认定稿 · 2026.11.19",
-      "note": "贴纸、纸卡、完整SHANLE LAB标识、POP STICKER专用字标和包装外形均获用户确认；定稿原图保持不变。"
-    },
-    {
-      "file": "documents/tuntun-popsticker-20261119-v01/18-six-piece-package.png",
-      "thumb": "documents/tuntun-popsticker-20261119-v01/18-six-piece-package.png",
-      "label": "v08 · 六枚装包装 / 三只兔子＋三枚食物英文",
-      "status": "已生成 · 六枚组合修订待用户评审",
-      "note": "包装标注6 PIECES；兔子上无英文，三个食物小图标分别与YUM! / SWEET! / CHILL!合成三枚连体小贴。"
-    },
-    {
-      "file": "documents/tuntun-popsticker-20261119-v01/19-six-piece-sticker-set.png",
-      "thumb": "documents/tuntun-popsticker-20261119-v01/19-six-piece-sticker-set.png",
-      "label": "v08 · 六枚展开 / 角色独立、食物英文连体",
-      "status": "已生成 · 六枚组合修订待用户评审",
-      "note": "上排三只兔子各一枚，下排披萨＋YUM!、冰淇淋＋SWEET!、椰子＋CHILL!各一枚，共六枚。"
+      "file": "documents/tuntun-popsticker-20261119-v01/20-user-final-card-front-back-20261212.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/20-user-final-card-front-back-20261212.png",
+      "label": "12月12日 · 纸卡正反面",
+      "status": "用户确认最终定稿 · 2026.12.12",
+      "note": "卡背信息与背景纸卡；用户原图原样归档。"
     },
     {
       "file": "documents/tuntun-popsticker-20261119-v01/12-phone-application.png",
       "thumb": "documents/tuntun-popsticker-20261119-v01/12-phone-application.png",
       "label": "v05 · 手持包装与手机应用",
-      "status": "已生成 · 应用场景待用户评审",
-      "note": "沿用定稿表情款，YAY头像用于正常手机；成人手掌与完整手机作尺度参照。"
+      "status": "11月阶段探索 · 待单独评审",
+      "note": "沿用定稿表情款，YAY头像用于正常手机；成人手掌与完整手机作尺度参照。 本次产品定稿不自动确认该应用或空间方案。"
     },
     {
       "file": "documents/tuntun-popsticker-20261119-v01/13-bag-application.png",
       "thumb": "documents/tuntun-popsticker-20261119-v01/13-bag-application.png",
       "label": "v05 · 包包应用 / 四枚小贴片",
-      "status": "已生成 · 应用场景待用户评审",
-      "note": "沿用定稿街机款，披萨、椰子、星星和短语贴组成小幅场景；保持完整成人包身作参照。"
-    },
-    {
-      "file": "documents/tuntun-popsticker-20261119-v01/04-products-multipatch.png",
-      "thumb": "documents/tuntun-popsticker-20261119-v01/04-products-multipatch.png",
-      "label": "A · 三枚零食小剧场 · 方向暂留",
-      "status": "用户反馈还行 · 保留比较",
-      "note": "保留原图与设计方向，不扩大为包装、生产或整体方案批准。"
+      "status": "11月阶段探索 · 待单独评审",
+      "note": "沿用定稿街机款，披萨、椰子、星星和短语贴组成小幅场景；保持完整成人包身作参照。 本次产品定稿不自动确认该应用或空间方案。"
     },
     {
       "file": "documents/tuntun-popsticker-20261119-v01/10-niko-latest-photo-scale.png",
       "thumb": "documents/tuntun-popsticker-20261119-v01/10-niko-latest-photo-scale.png",
       "label": "v03 · 最新现场中岛 / 四包小商品",
-      "status": "已生成 · 待用户评审",
-      "note": "以最新照片为基准保留商品挂位、木托盘、卡套与护照夹陈列，立牌展示故事与应用；非现场量测。"
+      "status": "11月阶段探索 · 待单独评审",
+      "note": "以最新照片为基准保留商品挂位、木托盘、卡套与护照夹陈列，立牌展示故事与应用；非现场量测。 本次产品定稿不自动确认该应用或空间方案。"
     },
     {
       "file": "documents/tuntun-popsticker-20261119-v01/11-story-shop-booth.png",
       "thumb": "documents/tuntun-popsticker-20261119-v01/11-story-shop-booth.png",
       "label": "v03 · 快乐营业中 / 故事与试贴",
-      "status": "已生成 · 待用户评审",
-      "note": "增加连续漫画、分组挂货、表情窗口与应用试贴。修订小包装、手机、护照夹尺度，三米级概念占地未实测。"
+      "status": "11月阶段探索 · 待单独评审",
+      "note": "增加连续漫画、分组挂货、表情窗口与应用试贴。修订小包装、手机、护照夹尺度，三米级概念占地未实测。 本次产品定稿不自动确认该应用或空间方案。"
     }
   ],
   "links": [
     {
-      "label": "设计过程 · 图文复盘",
-      "href": "documents/tuntun-popsticker-20261119-v01/design-process.html",
-      "kind": "document"
-    },
-    {
-      "label": "v08 六枚组合修订 / 当前完整页",
+      "label": "四枚用户定稿 / 当前完整页",
       "href": "documents/tuntun-popsticker-20261119-v01/index.html",
       "kind": "document"
     },
     {
-      "label": "当前与撤回版本状态",
-      "href": "documents/tuntun-popsticker-20261119-v01/review-state.json",
-      "kind": "document"
-    },
-    {
-      "label": "两款产品定稿记录与文件指纹",
+      "label": "定稿范围与两张原图文件指纹",
       "href": "documents/tuntun-popsticker-20261119-v01/product-finalization.json",
       "kind": "document"
     },
     {
-      "label": "六枚组合 / 三只兔子与三枚食物英文小贴",
+      "label": "设计过程 · 含12月12日定稿",
+      "href": "documents/tuntun-popsticker-20261119-v01/design-process.html",
+      "kind": "document"
+    },
+    {
+      "label": "当前与历史版本状态",
+      "href": "documents/tuntun-popsticker-20261119-v01/review-state.json",
+      "kind": "document"
+    },
+    {
+      "label": "四枚组合 / 三只兔子＋披萨YUM!",
       "href": "documents/tuntun-popsticker-20261119-v01/assortment-three-originals.json",
       "kind": "document"
     }
   ],
-  "currentFocus": "三只兔子独立＋三枚食物英文连体小贴，共六枚；按最新明确要求修订，图像待评审。",
-  "galleryLabel": "两款用户定稿 · 六枚组合修订",
+  "currentFocus": "2026.12.12用户确认四枚最终定稿，纸卡正反面、效果与刀线出血示意按两张用户原图记录。",
+  "galleryLabel": "12月12日用户定稿 · 四枚组合",
   "sync": {
-    "checkedAt": "2026-11-21",
+    "checkedAt": "2026-12-12",
     "sourceConversation": "f393b1e3",
-    "status": "设计过程HTML图文复盘已完成并加入入口；两款产品定稿原图不变，六枚组合、应用和空间图保持待评审。"
+    "status": "用户两张定稿PNG原样保存并置顶；当前四枚，旧六枚探索及11月阶段定稿转历史；应用、空间保持单独评审。"
   },
   "withdrawnItems": [
     {
@@ -180,6 +159,66 @@
   "cancelledScope": [
     "v01 单枚大徽章、奶油色中岛与展位因比例和创意不合要求已否决，不恢复推荐。",
     "v02四肖像平面比例稿、过大排货中岛和单薄轻型展位已撤出当前评审，不恢复推荐。",
-    "v06九枚拆分和v07三枚角色英文合并均已被六枚结构替代；当前是三只兔子独立，另外三枚食物英文连体小贴。"
-  ]
+    "v06九枚、v07三枚与v08六枚均为历史过程；2026-12-12当前采用三只兔子＋披萨YUM!的四枚用户定稿。"
+  ],
+  "historicalItems": [
+    {
+      "file": "documents/tuntun-popsticker-20261119-v01/08-mood-trio-063.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/08-mood-trio-063.png",
+      "label": "v04 · B 表情组合 / 参考063 · 产品定稿",
+      "status": "历史阶段设计 · 当前采用2026.12.12四枚用户定稿",
+      "note": "贴纸、纸卡、完整SHANLE LAB标识、POP STICKER专用字标和包装外形均获用户确认；定稿原图保持不变。 2026.12.12起转为历史，当前定稿以本轮用户原图为准。"
+    },
+    {
+      "file": "documents/tuntun-popsticker-20261119-v01/09-arcade-collage-052.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/09-arcade-collage-052.png",
+      "label": "v04 · C 街机拼贴 / 参考052 · 产品定稿",
+      "status": "历史阶段设计 · 当前采用2026.12.12四枚用户定稿",
+      "note": "贴纸、纸卡、完整SHANLE LAB标识、POP STICKER专用字标和包装外形均获用户确认；定稿原图保持不变。 2026.12.12起转为历史，当前定稿以本轮用户原图为准。"
+    },
+    {
+      "file": "documents/tuntun-popsticker-20261119-v01/18-six-piece-package.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/18-six-piece-package.png",
+      "label": "v08 · 六枚装包装 / 三只兔子＋三枚食物英文",
+      "status": "历史阶段设计 · 当前采用2026.12.12四枚用户定稿",
+      "note": "包装标注6 PIECES；兔子上无英文，三个食物小图标分别与YUM! / SWEET! / CHILL!合成三枚连体小贴。 2026.12.12起转为历史，当前定稿以本轮用户原图为准。"
+    },
+    {
+      "file": "documents/tuntun-popsticker-20261119-v01/19-six-piece-sticker-set.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/19-six-piece-sticker-set.png",
+      "label": "v08 · 六枚展开 / 角色独立、食物英文连体",
+      "status": "历史阶段设计 · 当前采用2026.12.12四枚用户定稿",
+      "note": "上排三只兔子各一枚，下排披萨＋YUM!、冰淇淋＋SWEET!、椰子＋CHILL!各一枚，共六枚。 2026.12.12起转为历史，当前定稿以本轮用户原图为准。"
+    },
+    {
+      "file": "documents/tuntun-popsticker-20261119-v01/04-products-multipatch.png",
+      "thumb": "documents/tuntun-popsticker-20261119-v01/04-products-multipatch.png",
+      "label": "A · 三枚零食小剧场 · 方向暂留",
+      "status": "历史阶段设计 · 当前采用2026.12.12四枚用户定稿",
+      "note": "保留原图与设计方向，不扩大为包装、生产或整体方案批准。 2026.12.12起转为历史，当前定稿以本轮用户原图为准。"
+    }
+  ],
+  "confirmation": {
+    "date": "2026-12-12",
+    "state": "用户确认最终定稿",
+    "totalPieces": 4,
+    "rabbitPieces": 3,
+    "foodWordPieces": 1,
+    "word": "YUM!",
+    "artworks": [
+      {
+        "file": "documents/tuntun-popsticker-20261119-v01/20-user-final-card-front-back-20261212.png",
+        "sha256": "56c0126c711df533605c95e4e154cb471737de93592324aa0a413281596aea9f"
+      },
+      {
+        "file": "documents/tuntun-popsticker-20261119-v01/21-user-final-product-diecut-20261212.png",
+        "sha256": "dd981331a7add57257ff3931c0e2f0305bafc5740fc9a28dab79e1c3d66b3b6e"
+      }
+    ],
+    "scope": [
+      "三只兔子与披萨YUM!小贴的四枚组合",
+      "纸卡正反面",
+      "成品效果与刀线出血示意，按用户提供截图记录"
+    ]
+  }
 }

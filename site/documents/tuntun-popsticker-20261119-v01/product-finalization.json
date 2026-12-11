@@ -1,18 +1,92 @@
 {
-  "date": "2026-11-19",
-  "state": "用户确认产品定稿",
-  "scope": "TUNTUN MOOD CLUB 与 TUNTUN PLAY CLUB 两套产品视觉设计",
-  "products": [
+  "date": "2026-12-12",
+  "state": "用户确认最终定稿",
+  "productName": "TUNTUN SNACK CLUB",
+  "scope": [
+    "三只兔子与披萨YUM!小贴的四枚组合",
+    "纸卡正反面",
+    "成品效果与刀线出血示意，按用户提供截图记录"
+  ],
+  "totalPieces": 4,
+  "rabbitPieces": 3,
+  "foodWordPieces": 1,
+  "wordsOnRabbits": false,
+  "pieces": [
     {
-      "file": "08-mood-trio-063.png",
-      "sha256": "65bd5eee6ad726c5b2541ccbaf790cb49ed3c3065714cc5e120d5be828d855f7",
-      "state": "用户确认定稿，原图保留"
+      "kind": "rabbit",
+      "theme": "披萨兔",
+      "word": null
     },
     {
-      "file": "09-arcade-collage-052.png",
-      "sha256": "3ca617829771c1d332594f420d2673feafe7912c3a7214fc8a35ee2f6a61d20e",
-      "state": "用户确认定稿，原图保留"
+      "kind": "rabbit",
+      "theme": "椰子兔",
+      "word": null
+    },
+    {
+      "kind": "rabbit",
+      "theme": "粉色冰淇淋兔",
+      "word": null
+    },
+    {
+      "kind": "food-word",
+      "theme": "披萨",
+      "word": "YUM!",
+      "contourIntent": "小披萨与YUM!共用一个连续外轮廓"
     }
   ],
-  "applications": "新增手机和包包应用图单独作为应用候选，不改变两款产品定稿。"
+  "artworks": [
+    {
+      "file": "20-user-final-card-front-back-20261212.png",
+      "label": "纸卡正反面",
+      "scope": "卡背信息与背景纸卡",
+      "sha256": "56c0126c711df533605c95e4e154cb471737de93592324aa0a413281596aea9f",
+      "bytes": 652264,
+      "widthPixels": 2133,
+      "heightPixels": 973,
+      "origin": "用户提供PNG原图，原样保存",
+      "state": "用户确认最终定稿"
+    },
+    {
+      "file": "21-user-final-product-diecut-20261212.png",
+      "label": "成品效果与刀线出血示意",
+      "scope": "四枚贴纸组合、排版及刀线出血示意",
+      "sha256": "dd981331a7add57257ff3931c0e2f0305bafc5740fc9a28dab79e1c3d66b3b6e",
+      "bytes": 639674,
+      "widthPixels": 1931,
+      "heightPixels": 923,
+      "origin": "用户提供PNG原图，原样保存",
+      "state": "用户确认最终定稿"
+    }
+  ],
+  "authority": "以2026-12-12用户提供并确认的两张PNG原图为当前定稿依据，原图不重绘、不裁切、不改字。",
+  "supersedes": {
+    "files": [
+      "18-six-piece-package.png",
+      "19-six-piece-sticker-set.png"
+    ],
+    "state": "六枚探索改为历史；当前采用四枚用户定稿。"
+  },
+  "historicalConfirmations": [
+    {
+      "date": "2026-11-19",
+      "state": "2026-11-19用户确认的阶段视觉定稿，保留历史；当前定稿以2026-12-12原图为准。",
+      "scope": "TUNTUN MOOD CLUB 与 TUNTUN PLAY CLUB 两套产品视觉设计",
+      "products": [
+        {
+          "file": "08-mood-trio-063.png",
+          "sha256": "65bd5eee6ad726c5b2541ccbaf790cb49ed3c3065714cc5e120d5be828d855f7",
+          "state": "用户确认定稿，原图保留"
+        },
+        {
+          "file": "09-arcade-collage-052.png",
+          "sha256": "3ca617829771c1d332594f420d2673feafe7912c3a7214fc8a35ee2f6a61d20e",
+          "state": "用户确认定稿，原图保留"
+        }
+      ],
+      "applications": "新增手机和包包应用图单独作为应用候选，不改变两款产品定稿。"
+    }
+  ],
+  "applications": "11月手机、包包及空间图保留原评审状态，不因本次产品定稿自动确认。",
+  "sourceFormat": "PNG截图；本轮未接收可编辑矢量刀模源文件。",
+  "productionVerification": "本次记录用户设计定稿，不新增实物打样或刀模工程验证结论。"
 }
