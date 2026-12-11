@@ -21,3 +21,6 @@
 @media(max-width:700px){.blue-placement{left:40%;top:10%;width:16%}.blue-small-placement{left:63%;top:11%;width:10%}.cover-photo{height:100%}.cover-art{height:29%;bottom:0}}
 
 .application-art{overflow:hidden}.application-art svg{display:block;overflow:hidden;width:100%;height:auto}
+
+/* Photo and artwork share one coordinate space at every screen size. */
+.bag-window>svg.bag-source{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
