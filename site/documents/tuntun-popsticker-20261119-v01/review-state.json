@@ -1,10 +1,10 @@
 {
-  "version": "v08",
-  "date": "2026-11-21",
+  "version": "v09",
+  "date": "2026-12-12",
   "retained": [
     {
       "file": "04-products-multipatch.png",
-      "state": "用户反馈还行，方向暂留；不是生产批准"
+      "state": "11月方向暂留记录，当前按12月12日用户定稿执行；原图保留历史。"
     }
   ],
   "candidates": [
@@ -27,16 +27,6 @@
       "file": "13-bag-application.png",
       "direction": "街机款独立贴片用于包包",
       "state": "已生成并逐张查看，待用户评审；沿用已定稿产品贴纸。"
-    },
-    {
-      "file": "18-six-piece-package.png",
-      "direction": "三只兔子与三枚食物英文小贴，六枚装包装",
-      "state": "已生成并逐张查看，符合最新六枚组合要求，图像待用户评审。"
-    },
-    {
-      "file": "19-six-piece-sticker-set.png",
-      "direction": "六枚展开：三只兔子独立，三枚食物英文各自连体",
-      "state": "已生成并逐张查看，英文不连在兔子上；图像待用户评审。"
     }
   ],
   "withdrawn": [
@@ -67,20 +57,23 @@
     {
       "file": "17-three-integrated-stickers.png",
       "state": "用户更正数量与组合方式后被六枚结构替代；三只兔子与三枚食物英文组合贴应彼此独立。"
+    },
+    {
+      "file": "18-six-piece-package.png",
+      "state": "历史六枚探索，已由2026-12-12用户确认的四枚定稿替代；原图保留。"
+    },
+    {
+      "file": "19-six-piece-sticker-set.png",
+      "state": "历史六枚探索，已由2026-12-12用户确认的四枚定稿替代；原图保留。"
     }
   ],
   "packagingSource": "source/pet-references/pet-063-actual-front.jpg",
   "outlineSource": "source/pet-references/approved-popsticker-outline.png",
-  "widthRecordMm": 147,
-  "heightRecordsConflictMm": [
-    100,
-    105
-  ],
   "boothFootprintAssumptionM": [
     3,
     3
   ],
-  "limitations": "定稿范围为两款产品视觉设计；应用场景与空间图不作为实物量测、刀模或施工依据。",
+  "limitations": "已记录用户设计定稿与PNG原图；未接收可编辑矢量刀模源稿，不新增生产、打样或空间施工验收结论。",
   "decisions": [
     {
       "date": "2026-11-19",
@@ -133,45 +126,36 @@
       ],
       "correction": "用户更正为六枚并明确：三只兔子各一枚；披萨＋YUM!、冰淇淋＋SWEET!、椰子＋CHILL!各为一枚食物英文连体小贴。",
       "approval": "六枚结构为用户最新明确要求；新图待独立评审。"
+    },
+    {
+      "date": "2026-12-12",
+      "scope": [
+        "20-user-final-card-front-back-20261212.png",
+        "21-user-final-product-diecut-20261212.png"
+      ],
+      "correction": "以用户本轮两张原图为最终定稿：三只兔子独立，加披萨＋YUM!小贴一枚，共四枚；纸卡正反面与效果、刀线出血示意一并记录。",
+      "approval": "用户明确确认定稿；本轮两张原图为当前依据。"
     }
   ],
-  "currentRepairStatus": "两套品牌标识与包装外形修订已获用户确认，两款产品定稿；定稿图原文件保持不变。",
+  "currentRepairStatus": "2026-12-12用户确认两张原图定稿；按原图保存品牌标识、卡背信息、背景纸卡、四枚排版与刀线出血示意。",
   "brandAssets": [
     "source/pet-references/shanlelab-logo-original.png",
     "source/brand/popsticker-logo-original-white.png",
     "source/brand/brand-assets-reference.svg"
   ],
-  "finalized": [
-    {
-      "file": "08-mood-trio-063.png",
-      "direction": "参考063的表情与文字组合",
-      "state": "用户确认产品定稿",
-      "confirmedAt": "2026-11-19"
-    },
-    {
-      "file": "09-arcade-collage-052.png",
-      "direction": "参考052的街机窗口拼贴",
-      "state": "用户确认产品定稿",
-      "confirmedAt": "2026-11-19"
-    }
-  ],
-  "currentApplicationStatus": "两张应用图已生成并逐张核对；手机与包包应用单独待评审，产品定稿不变。",
+  "currentApplicationStatus": "11月手机和包包应用图仍为阶段应用候选，未按12月12日四枚定稿更新；不扩大本次确认范围。",
   "newAssortment": {
-    "name": "TUNTUN SNACK CLUB · 六枚组合",
-    "state": "六枚结构已明确，修订图待用户评审",
-    "arrangement": "一包六枚：三只兔子独立，另配三枚食物英文连体小贴",
+    "name": "TUNTUN SNACK CLUB · 四枚用户定稿",
+    "state": "用户确认最终定稿",
+    "date": "2026-12-12",
+    "arrangement": "三只兔子各一枚，加披萨＋YUM!连体小贴一枚，共四枚",
     "mainPieces": 3,
-    "miniPieces": 3,
-    "totalPieces": 6,
-    "sourceOriginals": [
-      "source/three-originals-20261120/pizza-original.jpg",
-      "source/three-originals-20261120/pink-icecream-original.jpg",
-      "source/three-originals-20261120/coconut-original.jpg"
-    ],
-    "finalProductsPreserved": [
-      "08-mood-trio-063.png",
-      "09-arcade-collage-052.png"
-    ],
+    "miniPieces": 1,
+    "totalPieces": 4,
+    "rabbitPieces": 3,
+    "foodWordPieces": 1,
+    "wordsOnRabbits": false,
+    "separateWordPieces": 0,
     "pieces": [
       {
         "kind": "rabbit",
@@ -180,12 +164,12 @@
       },
       {
         "kind": "rabbit",
-        "theme": "冰淇淋兔",
+        "theme": "椰子兔",
         "word": null
       },
       {
         "kind": "rabbit",
-        "theme": "椰子兔",
+        "theme": "粉色冰淇淋兔",
         "word": null
       },
       {
@@ -193,24 +177,69 @@
         "theme": "披萨",
         "word": "YUM!",
         "contourIntent": "小披萨与YUM!共用一个连续外轮廓"
-      },
-      {
-        "kind": "food-word",
-        "theme": "冰淇淋",
-        "word": "SWEET!",
-        "contourIntent": "小冰淇淋与SWEET!共用一个连续外轮廓"
-      },
-      {
-        "kind": "food-word",
-        "theme": "椰子",
-        "word": "CHILL!",
-        "contourIntent": "小椰子与CHILL!共用一个连续外轮廓"
       }
     ],
-    "rabbitPieces": 3,
-    "foodWordPieces": 3,
-    "wordsOnRabbits": false,
-    "separateWordPieces": 0
+    "sourceArtworks": [
+      "20-user-final-card-front-back-20261212.png",
+      "21-user-final-product-diecut-20261212.png"
+    ],
+    "images": [
+      {
+        "file": "20-user-final-card-front-back-20261212.png",
+        "sha256": "56c0126c711df533605c95e4e154cb471737de93592324aa0a413281596aea9f"
+      },
+      {
+        "file": "21-user-final-product-diecut-20261212.png",
+        "sha256": "dd981331a7add57257ff3931c0e2f0305bafc5740fc9a28dab79e1c3d66b3b6e"
+      }
+    ],
+    "supersedes": {
+      "files": [
+        "18-six-piece-package.png",
+        "19-six-piece-sticker-set.png"
+      ],
+      "state": "六枚探索改为历史；当前采用四枚用户定稿。"
+    },
+    "historicalPhaseImagesPreserved": [
+      "08-mood-trio-063.png",
+      "09-arcade-collage-052.png"
+    ]
   },
-  "currentNewAssortmentStatus": "六枚包装与展开图均已生成并逐张查看：三只兔子独立，三枚小食物分别与YUM! / SWEET! / CHILL!连体；18 / 19 待用户评审。"
+  "currentNewAssortmentStatus": "当前采用2026-12-12用户确认四枚定稿：三只兔子＋披萨YUM!一枚小贴。",
+  "historicalFinalized": [
+    {
+      "file": "08-mood-trio-063.png",
+      "direction": "参考063的表情与文字组合",
+      "state": "11月19日阶段定稿，历史保留；当前采用12月12日用户原图。",
+      "confirmedAt": "2026-11-19"
+    },
+    {
+      "file": "09-arcade-collage-052.png",
+      "direction": "参考052的街机窗口拼贴",
+      "state": "11月19日阶段定稿，历史保留；当前采用12月12日用户原图。",
+      "confirmedAt": "2026-11-19"
+    }
+  ],
+  "finalized": [
+    {
+      "file": "20-user-final-card-front-back-20261212.png",
+      "direction": "纸卡正反面",
+      "state": "用户确认最终定稿",
+      "confirmedAt": "2026-12-12"
+    },
+    {
+      "file": "21-user-final-product-diecut-20261212.png",
+      "direction": "成品效果与刀线出血示意",
+      "state": "用户确认最终定稿",
+      "confirmedAt": "2026-12-12"
+    }
+  ],
+  "currentPackagingSource": "20-user-final-card-front-back-20261212.png",
+  "historicalDimensionRecords": {
+    "widthRecordMm": 147,
+    "heightRecordsConflictMm": [
+      100,
+      105
+    ]
+  }
 }
