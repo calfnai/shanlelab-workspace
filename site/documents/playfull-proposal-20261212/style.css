@@ -15,3 +15,9 @@
 @media print{.art-dialog{display:none!important}}
 
 .direction-switch{display:flex;gap:8px;align-items:center;font-size:11px;margin:0 0 16px}.direction-switch>span{color:#627084;margin-right:4px}.direction-switch button{border:1px solid #c6cdd8;background:transparent;color:#172840;padding:6px 12px;font:inherit;cursor:pointer}.direction-switch button[aria-pressed="true"]{background:#184ce3;border-color:#184ce3;color:#fff}.application-grid{height:58%}.package-copy .direction-switch{margin-bottom:22px}@media(max-width:700px){.application-grid{height:auto}.direction-switch{flex-wrap:wrap;font-size:10px}.direction-switch button{padding:6px 9px}}@media print{.direction-switch{display:none!important}.application-grid{height:65%}}
+
+/* Keep concept pieces inside the visible blue case face. */
+.blue-placement{left:40%;top:10%;width:16%}.blue-small-placement{left:63%;top:11%;width:10%}.cover-photo{height:100%}.cover-photo img{object-fit:contain;object-position:center}.cover-art{height:25%;bottom:2%}
+@media(max-width:700px){.blue-placement{left:40%;top:10%;width:16%}.blue-small-placement{left:63%;top:11%;width:10%}.cover-photo{height:100%}.cover-art{height:29%;bottom:0}}
+
+.application-art{overflow:hidden}.application-art svg{display:block;overflow:hidden;width:100%;height:auto}
