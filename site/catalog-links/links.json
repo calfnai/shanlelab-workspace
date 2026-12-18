@@ -1,0 +1,204 @@
+[
+  {
+    "title": "SHANLE LAB · 货盘总入口",
+    "desc": "介绍完整产品线，从这里开始。",
+    "group": "常用入口",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-overseas.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-overseas.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "PopSticker",
+    "desc": "查看款式、货号与产品报价。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-popsticker.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-popsticker.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "ArtSticker",
+    "desc": "艺术贴纸在线选款与产品报价。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-artsticker-online-list.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-artsticker-online-list.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "Lifestyle · 周边",
+    "desc": "生活用品与配件货盘。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-lifestyle-online-list.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-lifestyle-online-list.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "Pimple Patches · 亚洲版",
+    "desc": "亚洲版痘痘贴选款。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-pimplepatch-online-list.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-pimplepatch-online-list.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "Pimple Patches · US / EU",
+    "desc": "欧美版痘痘贴选款。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-pimplepatch-online-list.pages.dev/us-eu/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-pimplepatch-online-list.vercel.app/us-eu/"
+      }
+    ]
+  },
+  {
+    "title": "Stress-Relief · 解压贴纸",
+    "desc": "解压贴纸系列。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-overseas.pages.dev/stress-relief/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-overseas.vercel.app/stress-relief/"
+      }
+    ]
+  },
+  {
+    "title": "SHANLE · 儿童创意贴纸",
+    "desc": "SHANLE 独立品牌产品目录。",
+    "group": "选款货盘",
+    "links": [
+      {
+        "label": "Vercel",
+        "url": "https://shanle-product-catalog-vercel.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "SHANLE LAB · 品牌介绍",
+    "desc": "向客户介绍品牌与创意产品。",
+    "group": "品牌与资料",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanlelab-international.pages.dev/#page-01"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanlelab-international.vercel.app/#page-01"
+      }
+    ]
+  },
+  {
+    "title": "SHANLE LAB · Catalog 2026",
+    "desc": "完整目录展示。",
+    "group": "品牌与资料",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-catalog-2026.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-catalog-2026.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "Pimple Patches Box · 亚洲版介绍",
+    "desc": "痘痘贴盒装产品介绍。",
+    "group": "品牌与资料",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-pimple-patches-box-en-as.pages.dev/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-pimple-patches-box-en-as.vercel.app/"
+      }
+    ]
+  },
+  {
+    "title": "SHANLE · 公司与品牌手册",
+    "desc": "SHANLE 公司及品牌资料。",
+    "group": "品牌与资料",
+    "links": [
+      {
+        "label": "Vercel",
+        "url": "https://shanle-product-catalog-vercel.vercel.app/about/"
+      }
+    ]
+  },
+  {
+    "title": "选款纸下载",
+    "desc": "下载后可打印、勾选和填写数量。",
+    "group": "下单与定制",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-overseas.pages.dev/downloads/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-overseas.vercel.app/downloads/"
+      }
+    ]
+  },
+  {
+    "title": "定制规则",
+    "desc": "查看材质、定制条件和说明。",
+    "group": "下单与定制",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-overseas.pages.dev/customization/"
+      },
+      {
+        "label": "Vercel",
+        "url": "https://shanle-lab-overseas.vercel.app/customization/"
+      }
+    ]
+  }
+]

@@ -481,6 +481,11 @@
   ],
   "links": [
     {
+      "label": "手机货盘链接集合 · Cloudflare / Vercel · 复制与分享",
+      "href": "catalog-links/",
+      "kind": "website"
+    },
+    {
       "label": "现场扫码选款引导单 · A4 打印 PDF",
       "href": "documents/onsite-selection-guide/SHANLE-LAB-Onsite-Selection-Guide-A4.pdf",
       "kind": "document"
