@@ -100,8 +100,13 @@
   ],
   "links": [
     {
-      "label": "12.18 · M8 解说抽钻｜成片、官方回放、艺名与账号、泰语发布文案",
+      "label": "12.18 · M8 解说抽钻｜成片与多线路下载、官方回放、艺名与账号、泰语发布文案",
       "href": "documents/mct-casters/index.html",
+      "kind": "document"
+    },
+    {
+      "label": "12.18 · M8 解说抽钻｜Cloudflare 独立下载页 · 原片 1080p／87 MB、手机版 720p／22 MB",
+      "href": "https://shanle-m8-download.pages.dev/",
       "kind": "document"
     },
     {
@@ -685,8 +690,13 @@
       ],
       "links": [
         {
-          "label": "12.18 · M8 解说抽钻｜成片、官方回放、艺名与账号、泰语发布文案",
+          "label": "12.18 · M8 解说抽钻｜成片与多线路下载、官方回放、艺名与账号、泰语发布文案",
           "href": "documents/mct-casters/index.html",
+          "kind": "document"
+        },
+        {
+          "label": "12.18 · M8 解说抽钻｜Cloudflare 独立下载页 · 原片 1080p／87 MB、手机版 720p／22 MB",
+          "href": "https://shanle-m8-download.pages.dev/",
           "kind": "document"
         },
         {
