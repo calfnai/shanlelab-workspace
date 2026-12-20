@@ -15,6 +15,21 @@
     ]
   },
   {
+    "title": "Retail Cases · 门店陈列案例",
+    "desc": "查看 SHANLE LAB 在不同零售门店的陈列实景。",
+    "group": "常用入口",
+    "links": [
+      {
+        "label": "Cloudflare",
+        "url": "https://shanle-lab-retail-cases.pages.dev/"
+      },
+      {
+        "label": "calfn.com",
+        "url": "https://calfn.com/SHANLE_LAB_Retail_Cases/"
+      }
+    ]
+  },
+  {
     "title": "PopSticker",
     "desc": "查看款式、货号与产品报价。",
     "group": "选款货盘",
