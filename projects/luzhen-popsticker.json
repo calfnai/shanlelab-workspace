@@ -1,14 +1,42 @@
 {
   "id": "luzhen-popsticker",
-  "title": "成都麓镇 · POP STICKER 双面中岛",
+  "title": "成都麓镇 Crossland · 啵啵贴中岛与痘痘贴专区",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "按用户黄蓝图单排摆放；已撤出I LOVE ME及旧视觉主推，常规POP候选按已有销售资料复核。最下层备货，原柜体不变。",
+  "description": "粉色阶梯柜右侧新增痘痘贴专区，可切换两种礼盒摆法。原啵啵贴双面中岛保持单排陈列。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
-  "currentFocus": "每面上层单排9个POP位、中层单排10个周边位（左右各5、中央留空）、最下层库存；双面重复同组候选。支架接原前挡边、商品底接托钩，仅核对估算几何；真实尺寸、承重和抗倾覆待实物试摆。",
+  "note": "痘痘贴现场图为 AI 合成，模型按柜体分段和物料尺寸试摆。原稿与降低遮挡的摆法均待确认。原啵啵贴中岛的选款记录如下。I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
+  "currentFocus": "痘痘贴按单柜单面 1500 × 900 mm 试摆。柜高图题 1150 mm、立面 1200 mm 待复尺，横眉固定方式与礼盒实物尺寸待核对。原啵啵贴中岛按上层 9 位、中层 10 位、底层备货保留。",
   "items": [
+    {
+      "file": "documents/luzhen-pimple-zone/assets/overview.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/thumb.webp",
+      "label": "痘痘贴 · 粉色阶梯柜",
+      "status": "单面试摆 · 待复尺",
+      "note": "沿用原稿的两组叠放，横眉上移 97 mm 为建议。"
+    },
+    {
+      "file": "documents/luzhen-pimple-zone/assets/crossland-scene.png",
+      "thumb": "documents/luzhen-pimple-zone/assets/crossland-scene.png",
+      "label": "痘痘贴 · 现场位置",
+      "status": "AI 合成示意 · 未确认安装",
+      "note": "仅看右段位置和色彩，实际比例与遮挡以尺寸核对为准。"
+    },
+    {
+      "file": "documents/luzhen-pimple-zone/assets/stack.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/stack.webp",
+      "label": "两组各三盒 · 双层",
+      "status": "原稿摆法模拟",
+      "note": "两组礼盒会遮住部分小卡，按旧目录盒型估算。"
+    },
+    {
+      "file": "documents/luzhen-pimple-zone/assets/low.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/low.webp",
+      "label": "六盒单层 · 前四后二",
+      "status": "减轻遮挡的建议 · 待选",
+      "note": "两盒移至后排。四张卡片的可视范围随视线高度变化。"
+    },
     {
       "file": "documents/luzhen-popsticker-v03/images/single-row-layout-support.webp",
       "thumb": "documents/luzhen-popsticker-v03/images/single-row-layout-support-thumb.webp",
@@ -32,6 +60,22 @@
     }
   ],
   "links": [
+    {
+      "label": "痘痘贴专区 · 可旋转试摆",
+      "href": "documents/luzhen-pimple-zone/index.html"
+    },
+    {
+      "label": "前排四盒 · 台面近看",
+      "href": "documents/luzhen-pimple-zone/?view=close&mode=low"
+    },
+    {
+      "label": "现场合成图",
+      "href": "documents/luzhen-pimple-zone/assets/crossland-scene.png"
+    },
+    {
+      "label": "痘痘贴物料尺寸",
+      "href": "documents/luzhen-pimple-zone/assets/sizes.jpg"
+    },
     {
       "label": "打开Three.js · 已售常规候选",
       "href": "documents/luzhen-popsticker-v03/?v=sales-checked-20261205"
@@ -102,6 +146,11 @@
       "date": "2026-12-05",
       "source": "用户指出I LOVE ME从未销售，要求依据销售数据选款",
       "summary": "撤回原按视觉选择的主推名单，I LOVE ME从当前模型及候选移除。常规POP候选按已有销售记录及条码重新核对，8主推候选＋1补充，节庆/联名是否带入另列待回复；周边未匹配成交的现售手机包不标为零销量或热销。历史销量与麓镇备货分开，新核对表只在本地交付；不公开销售数据，旧建议表撤回。"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "Crossland 店铺新增痘痘贴专区，附陈列稿、物料规格、现场标记及柜体图",
+      "summary": "在粉色阶梯柜右侧单面试摆。保留啵啵贴中岛。双层原稿、单层前四后二和横眉上移均为预览，柜高、实物尺寸与固定方式待核。"
     }
   ]
 }
