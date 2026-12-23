@@ -3,39 +3,39 @@
   "title": "成都麓镇 Crossland · 啵啵贴中岛与痘痘贴专区",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "粉色阶梯柜右侧新增痘痘贴专区，可切换两种礼盒摆法。原啵啵贴双面中岛保持单排陈列。",
+  "description": "Crossland 右端 80 cm 痘痘贴专区按新成稿更新。左双卡、右主画面和台垫，另保留独立啵啵贴中岛。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "痘痘贴现场图为 AI 合成，模型按柜体分段和物料尺寸试摆。原稿与降低遮挡的摆法均待确认。原啵啵贴中岛的选款记录如下。I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
-  "currentFocus": "痘痘贴按单柜单面 1500 × 900 mm 试摆。柜高图题 1150 mm、立面 1200 mm 待复尺，横眉固定方式与礼盒实物尺寸待核对。原啵啵贴中岛按上层 9 位、中层 10 位、底层备货保留。",
+  "note": "按 12 月 24 日成稿定位。横眉左上字牌向外伸出约 31 mm，安装前核对邻位净空。场景为 AI 合成示意。原啵啵贴中岛的选款记录如下。I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
+  "currentFocus": "粉色阶梯柜右端 800 mm。上下两级立面沿用原柜分段，横眉 800 × 200，左侧两张 152 × 226 卡片，右侧一组主画面和台垫。左下台面留空。",
   "items": [
     {
-      "file": "documents/luzhen-pimple-zone/assets/overview.webp",
-      "thumb": "documents/luzhen-pimple-zone/assets/thumb.webp",
-      "label": "痘痘贴 · 粉色阶梯柜",
-      "status": "单面试摆 · 待复尺",
-      "note": "沿用原稿的两组叠放，横眉上移 97 mm 为建议。"
+      "file": "documents/luzhen-pimple-zone/assets/iso-800.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/thumb-800.webp",
+      "label": "痘痘贴 · 80 cm 专区",
+      "status": "按成稿更新 · 三维预览",
+      "note": "粉色阶梯柜右端，左双卡、右主画面，台垫与标贴靠右。"
     },
     {
-      "file": "documents/luzhen-pimple-zone/assets/crossland-scene.png",
-      "thumb": "documents/luzhen-pimple-zone/assets/crossland-scene.png",
-      "label": "痘痘贴 · 现场位置",
-      "status": "AI 合成示意 · 未确认安装",
-      "note": "仅看右段位置和色彩，实际比例与遮挡以尺寸核对为准。"
+      "file": "documents/luzhen-pimple-zone/assets/scene-800.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/scene-800.webp",
+      "label": "右端 80 cm · 现场位置",
+      "status": "AI 合成示意",
+      "note": "保留相邻陈列，实际颜色与物料以成稿为准。"
     },
     {
-      "file": "documents/luzhen-pimple-zone/assets/stack.webp",
-      "thumb": "documents/luzhen-pimple-zone/assets/stack.webp",
-      "label": "两组各三盒 · 双层",
-      "status": "原稿摆法模拟",
-      "note": "两组礼盒会遮住部分小卡，按旧目录盒型估算。"
+      "file": "documents/luzhen-pimple-zone/assets/layout-800.jpg",
+      "thumb": "documents/luzhen-pimple-zone/assets/layout-800.jpg",
+      "label": "80 cm 设计成稿",
+      "status": "原图",
+      "note": "横眉、两张卡片与右侧主画面位置依据。"
     },
     {
-      "file": "documents/luzhen-pimple-zone/assets/low.webp",
-      "thumb": "documents/luzhen-pimple-zone/assets/low.webp",
-      "label": "六盒单层 · 前四后二",
-      "status": "减轻遮挡的建议 · 待选",
-      "note": "两盒移至后排。四张卡片的可视范围随视线高度变化。"
+      "file": "documents/luzhen-pimple-zone/assets/cabinet-800.webp",
+      "thumb": "documents/luzhen-pimple-zone/assets/cabinet-800.webp",
+      "label": "原柜上的 80 cm 范围",
+      "status": "全柜示意",
+      "note": "左侧仅示柜体，原有啵啵贴中岛独立保留。"
     },
     {
       "file": "documents/luzhen-popsticker-v03/images/single-row-layout-support.webp",
@@ -61,20 +61,24 @@
   ],
   "links": [
     {
-      "label": "痘痘贴专区 · 可旋转试摆",
-      "href": "documents/luzhen-pimple-zone/index.html"
+      "label": "80 cm 专区 · 可旋转预览",
+      "href": "documents/luzhen-pimple-zone/?v=800-20261224"
     },
     {
-      "label": "前排四盒 · 台面近看",
-      "href": "documents/luzhen-pimple-zone/?view=close&mode=low"
+      "label": "80 cm · 全柜定位",
+      "href": "documents/luzhen-pimple-zone/?view=cabinet&v=800-20261224"
     },
     {
       "label": "现场合成图",
-      "href": "documents/luzhen-pimple-zone/assets/crossland-scene.png"
+      "href": "documents/luzhen-pimple-zone/assets/scene-800.webp"
     },
     {
-      "label": "痘痘贴物料尺寸",
-      "href": "documents/luzhen-pimple-zone/assets/sizes.jpg"
+      "label": "设计成稿原图",
+      "href": "documents/luzhen-pimple-zone/assets/layout-800.jpg"
+    },
+    {
+      "label": "物料尺寸原图",
+      "href": "documents/luzhen-pimple-zone/assets/sizes-800.jpg"
     },
     {
       "label": "打开Three.js · 已售常规候选",
@@ -151,6 +155,11 @@
       "date": "2026-12-22",
       "source": "Crossland 店铺新增痘痘贴专区，附陈列稿、物料规格、现场标记及柜体图",
       "summary": "在粉色阶梯柜右侧单面试摆。保留啵啵贴中岛。双层原稿、单层前四后二和横眉上移均为预览，柜高、实物尺寸与固定方式待核。"
+    },
+    {
+      "date": "2026-12-24",
+      "source": "专区改为 80 cm，提供设计成稿及尺寸图。",
+      "summary": "按 800 mm 横眉和新成稿替换原 1500 mm 试摆，原双层、前四后二及横眉上移方案转历史。左下台面保持空白。"
     }
   ]
 }

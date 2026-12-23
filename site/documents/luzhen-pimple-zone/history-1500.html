@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crossland 麓镇店 · 痘痘贴专区</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<header><a href="../../#luzhen-popsticker">‹　成都麓镇　/　CROSSLAND</a><span>SHANLE LAB　·　2026.12.22</span></header>
+<main>
+<div class="heading"><div><p>PIMPLE PATCHES</p><h1>痘痘贴专区</h1></div>
+<div class="lead">右侧粉色阶梯柜 · 单面试摆<br><b>1500 × 900 mm</b><span>　柜高待复尺</span></div></div>
+<section class="layout">
+<div class="left">
+<div id="stage">
+<div id="scene" style="background:center / contain no-repeat url(assets/overview.webp)"></div>
+<nav aria-label="视角"><button data-view="iso" aria-pressed="true">整体</button><button data-view="close">台面</button><button data-view="front">正面</button><button data-view="side">侧面</button><button data-view="top">俯视</button></nav>
+<span id="state">载入模型…</span><button id="save" title="保存当前视角">存图 ↓</button>
+</div>
+<div class="settings">
+<div id="group"><button data-mode="stack" aria-pressed="true">原稿双层</button><button data-mode="low">前排四盒</button><button data-mode="none">隐藏礼盒</button></div>
+<label><input type="checkbox" checked id="raise">横眉上移 97 mm</label></div>
+<p class="info" id="info" aria-live="polite"></p>
+</div>
+<aside>
+<button class="shot" data-pic="crossland-scene.png"><img alt="Crossland 右侧粉色阶梯柜的 AI 现场效果示意" src="assets/crossland-scene.png"><span>放大现场示意 ↗</span></button>
+<p>AI 合成图用于看位置和配色。柜体比例和遮挡请看模型。</p>
+<div class="references"><button data-pic="layout.jpg">陈列原稿 ↗</button><button data-pic="sizes.jpg">物料尺寸 ↗</button></div>
+<div class="references stills"><a href="assets/stack.webp">双层大图 ↗</a><a href="assets/low.webp">前排四盒大图 ↗</a></div></aside>
+</section>
+<section class="check"><h2>试摆核对 <span>单位 mm</span></h2>
+<div class="details"><div><b>左右各 420，中间 660</b><p>两端各放一张 420 × 297 立牌，前方各铺一张 415 × 195 台垫。中间四张 117 × 171 小卡，合计宽 468，余 192 分配给间距与两端留白。</p></div>
+<div><b>先核对横眉固定位置</b><p>图纸上层、下层各高 200。两端立牌高 297，竖放会比下层高 97。试将 1500 × 200 横眉上移 97，顶部会高出柜体，需确认固定方式。异形字牌和小红书标贴沿用原稿。</p></div>
+<div><b>供应商图上有两个柜高</b><p>标题标 1150，立面标 1200。模型暂按 600 柜脚、200 台身、两级各 200 搭建。请复尺总高、台面净深和两级立面，确认礼盒实物大小后再定稿。</p></div></div>
+</section>
+<footer>画面来自原稿截图，展示数量仅供试摆。台卡及横眉的板厚、固定方式待核。　<a href="../luzhen-popsticker-v03/?v=sales-checked-20261205">查看原啵啵贴中岛 ↗</a></footer>
+</main>
+<dialog id="light"><form method="dialog"><button autofocus>关闭 ×</button></form><img alt="原图大图" id="large"></dialog>
+<script>
+const light=document.getElementById('light');
+document.querySelectorAll('[data-pic]').forEach(el=>el.onclick=()=>{document.getElementById('large').src='assets/'+el.dataset.pic;light.showModal()});
+light.onclick=e=>{if(e.target===light)light.close()};
+</script>
+<script type="module">
+import('./display.js').catch(()=>{
+ if(window.modelReady)return;
+ const stage=document.querySelector('#stage');
+ stage.classList.add('fallback');
+ document.getElementById('state').textContent='当前设备显示静态预览';
+ const change=m=>{
+ document.getElementById('scene').style.backgroundImage='url(assets/'+m+'.webp)';
+ document.getElementById('info').textContent=m==='stack'?'两组礼盒按原稿叠放，部分小卡被遮挡。':'四盒在前，两盒在后，便于看到卡面。';
+ document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===m)));
+ };
+ document.querySelectorAll('[data-mode]').forEach(x=>x.onclick=()=>change(x.dataset.mode));
+ change(new URLSearchParams(location.search).get('mode')==='low'?'low':'stack');
+});
+</script>
+</body></html>
