@@ -1120,9 +1120,21 @@
         "body": "SLL-SE-066 的商品卡与详情已使用用户补发的 865 × 616 产品设计图。线上图与附件逐字节一致，桌面与手机显示均核对。",
         "source": "https://shanle-lab-popsticker.pages.dev/",
         "status": "Cloudflare 已上线验证"
+      },
+      {
+        "date": "2026-12-28",
+        "title": "SHANLE 12 月 25 日新品货盘已整理",
+        "body": "本地目录合计 539 条，新增 24 条，更新 58 条。无价格 PDF 45 页，英文展示名与产品原图已在桌面和手机本地预览核对。有一条同货号同条码但规格冲突，留待确认。新款对客价格待确认。",
+        "source": "documents/overseas-progress/screens/shanle-dec25-local-pdf.webp",
+        "status": "本地已验 · Vercel 发布待重新登录"
       }
     ],
     "resources": [
+      {
+        "title": "SHANLE 新品货盘 · 无价格 PDF 首页预览",
+        "detail": "本地 45 页目录的首页，展示首批新品。",
+        "href": "documents/overseas-progress/screens/shanle-dec25-local-pdf.webp"
+      },
       {
         "title": "上海限定 PopSticker · 线上详情截图",
         "detail": "SLL-SE-066，显示用户提供的产品原图。",

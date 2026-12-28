@@ -156,6 +156,17 @@
       "sha256": "d23da243f5c067dce92286f3c29c6b690e99a9fc796466336cfa3d231e03492c",
       "kind": "desktop",
       "scope": "Cloudflare 线上上海限定款详情。桌面和手机均核对商品卡及详情图，图片字节与原始附件一致。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/shanle-dec25-local-pdf.webp",
+      "capturedAt": "2026-12-28T19:05+08:00",
+      "dimensions": [
+        1011,
+        715
+      ],
+      "sha256": "86b3493bafd6bae3d7f81bcf703891ac4c0e98336b1c1dda7f36e557faf47fe2",
+      "kind": "local-pdf",
+      "scope": "本地生成的无价格目录第一页。Vercel 正式站尚未发布。"
     }
   ],
   "pdfs": [
