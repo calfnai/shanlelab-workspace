@@ -1141,9 +1141,21 @@
         "body": "新品区改为每页六条，共四页。图片显示高度约为上版的 1.95 倍，嵌入原图册图片避免额外下采样。目录共 539 条，47 页。线上 PDF 为 21.43 MiB。",
         "source": "shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf",
         "status": "大图版 PDF 已核对"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "记录 go 海外站的新旧路由对照",
+        "body": "老闪乐使用 /shanlestickers/，SHANLE LAB 使用 /lab/。汇总公开目录、品牌资料、门店案例、下载和既有选款链接的对应路径。",
+        "source": "documents/overseas-progress/go-route-map.md",
+        "status": "路由表已整理 · 域名接入待确认"
       }
     ],
     "resources": [
+      {
+        "title": "海外站新旧路由对照",
+        "detail": "老闪乐使用 /shanlestickers/，SHANLE LAB 使用 /lab/。",
+        "href": "documents/overseas-progress/go-route-map.md"
+      },
       {
         "title": "SHANLE 无价格目录 · 新品大图版（47 页）",
         "detail": "前四页每页六条，展示 24 条新品。",

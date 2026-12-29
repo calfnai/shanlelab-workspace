@@ -1,0 +1,47 @@
+# SHANLE 海外站新旧路由对照
+
+老闪乐使用 `/shanlestickers/`，SHANLE LAB 使用 `/lab/`。以下新路径相对于 `https://go.<主域>`。完整域名、站点接入和切换时间待确认。
+
+## 总入口和老闪乐
+
+| 内容 | 现有公开地址 | 拟用新路径 |
+|---|---|---|
+| 海外资料总入口 | [手机货盘链接集合](https://calfnai.github.io/shanlelab-workspace/catalog-links/) | `/` |
+| 老闪乐选款目录 | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/) | `/shanlestickers/` |
+| 老闪乐公司与品牌手册 | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/about/) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/about/) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/about/) | `/shanlestickers/about/` |
+| 老闪乐无价格目录 PDF | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/downloads/SHANLE-Product-Catalog-No-Price.pdf) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/downloads/SHANLE-Product-Catalog-No-Price.pdf) | `/shanlestickers/downloads/SHANLE-Product-Catalog-No-Price.pdf` |
+
+## SHANLE LAB
+
+| 内容 | 现有公开地址 | 拟用新路径 |
+|---|---|---|
+| SHANLE LAB 总入口 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/) · [Vercel 海外版](https://shanle-lab-overseas.vercel.app/) · [Vercel Indonesia 入口](https://shanle-lab-navigation-indonesia.vercel.app/) | `/lab/` |
+| PopSticker 选款 | [Cloudflare Pages](https://shanle-lab-popsticker.pages.dev/) · [Vercel](https://shanle-lab-popsticker.vercel.app/) | `/lab/popsticker/` |
+| ArtSticker 选款 | [Cloudflare Pages](https://shanle-lab-artsticker-online-list.pages.dev/) · [Vercel](https://shanle-lab-artsticker-online-list.vercel.app/) | `/lab/artsticker/` |
+| Lifestyle 周边 | [Cloudflare Pages](https://shanle-lab-lifestyle-online-list.pages.dev/) · [Vercel](https://shanle-lab-lifestyle-online-list.vercel.app/) | `/lab/lifestyle/` |
+| 痘痘贴亚洲选款 | [Cloudflare Pages](https://shanle-lab-pimplepatch-online-list.pages.dev/) · [Vercel](https://shanle-lab-pimplepatch-online-list.vercel.app/) | `/lab/pimple-patches/asia/` |
+| 痘痘贴 US / EU 选款 | [Cloudflare Pages](https://shanle-lab-pimplepatch-online-list.pages.dev/us-eu/) · [Vercel](https://shanle-lab-pimplepatch-online-list.vercel.app/us-eu/) | `/lab/pimple-patches/us-eu/` |
+| 痘痘贴盒装亚洲版介绍 | [Cloudflare Pages](https://shanle-lab-pimple-patches-box-en-as.pages.dev/) · [Vercel](https://shanle-lab-pimple-patches-box-en-as.vercel.app/) | `/lab/pimple-patches/box-asia/` |
+| 解压贴纸选款 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/stress-relief/) · [Vercel](https://shanle-lab-overseas.vercel.app/stress-relief/) | `/lab/stress-relief/` |
+| 品牌介绍 | [Cloudflare Pages](https://shanlelab-international.pages.dev/#page-01) · [Vercel](https://shanlelab-international.vercel.app/#page-01) | `/lab/about/#page-01` |
+| Catalog 2026 | [Cloudflare Pages](https://shanle-lab-catalog-2026.pages.dev/) · [Vercel](https://shanle-lab-catalog-2026.vercel.app/) | `/lab/catalog-2026/` |
+| Retail Cases 门店陈列案例 | [Cloudflare Pages](https://shanle-lab-retail-cases.pages.dev/) · [calfn.com 版本](https://calfn.com/SHANLE_LAB_Retail_Cases/) | `/lab/retail-cases/` |
+| LAB 选款纸与下载 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/downloads/) · [Vercel](https://shanle-lab-overseas.vercel.app/downloads/) | `/lab/downloads/` |
+| 定制规则 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/customization/) · [Vercel](https://shanle-lab-overseas.vercel.app/customization/) | `/lab/customization/` |
+| PopSticker 定制 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/customization/popsticker/) · [Vercel](https://shanle-lab-overseas.vercel.app/customization/popsticker/) | `/lab/customization/popsticker/` |
+| ArtSticker 定制 | [Cloudflare Pages](https://shanle-lab-overseas.pages.dev/customization/artsticker/) · [Vercel](https://shanle-lab-overseas.vercel.app/customization/artsticker/) | `/lab/customization/artsticker/` |
+| 统一下载入口 | 两品牌现有下载见上表 | `/downloads/` 汇集两品牌公开下载 |
+
+门店陈列案例的两个旧站分别保存了各自版本，接入前逐项核对内容来源。品牌介绍的页内锚点沿用原编号。LAB 下载文件沿用当前文件名，旧 `/downloads/<文件名>` 对应 `/lab/downloads/<文件名>`。
+
+## 已发选款链接
+
+| 目录 | 旧地址格式 | 拟用新路径 |
+|---|---|---|
+| 老闪乐 | GitHub Pages 的 `?selection=<选款码>`，Cloudflare Pages 和 Vercel 的 `/selection/<选款码>` | `/shanlestickers/selection/<选款码>` |
+| PopSticker、ArtSticker、Lifestyle | 各品类旧站的 `/selection/<选款码>` | `/lab/<品类>/selection/<选款码>` |
+| 痘痘贴亚洲版 | 原痘痘贴站的 `/selection/<选款码>` | `/lab/pimple-patches/asia/selection/<选款码>` |
+| 痘痘贴 US / EU | 原痘痘贴站的 `/us-eu/selection/<选款码>` | `/lab/pimple-patches/us-eu/selection/<选款码>` |
+| 解压贴纸 | 原 LAB 总站的 `/stress-relief/selection/<选款码>` | `/lab/stress-relief/selection/<选款码>` |
+
+为各品类保留对应的产品标识、选款码和下载文件名。新分享生成各自的新路径。旧站继续服务已发链接，接入验收时逐项核对手机端、商品图、文件下载和选款内容。
