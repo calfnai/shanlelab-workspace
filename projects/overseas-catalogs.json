@@ -1127,18 +1127,40 @@
         "body": "本地目录合计 539 条，新增 24 条，更新 58 条。无价格 PDF 45 页，英文展示名与产品原图已在桌面和手机本地预览核对。有一条同货号同条码但规格冲突，留待确认。新款对客价格待确认。",
         "source": "documents/overseas-progress/screens/shanle-dec25-local-pdf.webp",
         "status": "本地已验 · Vercel 发布待重新登录"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "SHANLE 539 条目录三站上线并完成三地测速",
+        "body": "GitHub Pages 推荐，三地等权 0.80 秒，Cloudflare 2.05 秒。Vercel 已发布到原站，美国 0.34 秒，本次上海和北京探针 18 次连接超时。三个站的目录、图片及无价格 PDF 内容一致。北京探针访问 GitHub 和 Cloudflare 各有 2 次请求失败。",
+        "source": "documents/overseas-progress/shanle-catalog-speed-20261229.json",
+        "status": "三站已核验 · GitHub Pages 推荐"
       }
     ],
     "resources": [
       {
-        "title": "SHANLE 产品目录 · GitHub Pages",
-        "detail": "12 月 25 日货盘，539 条，含选款、分享和无价格 PDF。",
+        "title": "SHANLE 产品目录 · GitHub Pages 推荐入口",
+        "detail": "539 条。六城三轮测速，三地等权平均 0.80 秒。",
         "href": "shanle-catalog/index.html"
       },
       {
         "title": "SHANLE 产品目录 · Cloudflare Pages",
-        "detail": "12 月 25 日货盘的 Cloudflare 入口。",
+        "detail": "539 条。三地等权平均 2.05 秒。",
         "href": "https://shanle-product-catalog.pages.dev/"
+      },
+      {
+        "title": "SHANLE 产品目录 · Vercel 原站",
+        "detail": "539 条。美国探针平均 0.34 秒，上海和北京探针连接超时。",
+        "href": "https://shanle-product-catalog-vercel.vercel.app/"
+      },
+      {
+        "title": "SHANLE 三站测速 · 原始测量记录",
+        "detail": "含六个城市、三轮、各项时间及 Globalping 测量编号。",
+        "href": "documents/overseas-progress/shanle-catalog-speed-20261229.json"
+      },
+      {
+        "title": "SHANLE GitHub Pages · 推荐入口网页截图",
+        "detail": "新版上线后的实际桌面页面，显示目录共 539 条。",
+        "href": "documents/overseas-progress/screens/shanle-catalog-github-20261229.webp"
       },
       {
         "title": "SHANLE 新品货盘 · 无价格 PDF 首页预览",

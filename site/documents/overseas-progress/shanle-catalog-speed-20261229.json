@@ -1,0 +1,2946 @@
+{
+  "measuredAt": "2026-12-29T05:23:03.462329+00:00",
+  "rounds": 3,
+  "resources": [
+    "/",
+    "/products.json",
+    "/products-dec25/001.jpeg"
+  ],
+  "results": {
+    "Cloudflare Pages": {
+      "locations": {
+        "Singapore": {
+          "ms": 323,
+          "complete": 3,
+          "successes": 9
+        },
+        "Bangkok": {
+          "ms": 635,
+          "complete": 3,
+          "successes": 9
+        },
+        "Los Angeles": {
+          "ms": 368,
+          "complete": 3,
+          "successes": 9
+        },
+        "New York": {
+          "ms": 418,
+          "complete": 3,
+          "successes": 9
+        },
+        "Shanghai": {
+          "ms": 3345,
+          "complete": 3,
+          "successes": 9
+        },
+        "Beijing": {
+          "ms": 7224,
+          "complete": 1,
+          "successes": 7
+        }
+      },
+      "regions": {
+        "东南亚": 479,
+        "美国": 393,
+        "中国大陆": 5284
+      },
+      "overall": 2052
+    },
+    "GitHub Pages": {
+      "locations": {
+        "Singapore": {
+          "ms": 106,
+          "complete": 3,
+          "successes": 9
+        },
+        "Bangkok": {
+          "ms": 169,
+          "complete": 3,
+          "successes": 9
+        },
+        "Los Angeles": {
+          "ms": 402,
+          "complete": 3,
+          "successes": 9
+        },
+        "New York": {
+          "ms": 547,
+          "complete": 3,
+          "successes": 9
+        },
+        "Shanghai": {
+          "ms": 1703,
+          "complete": 3,
+          "successes": 9
+        },
+        "Beijing": {
+          "ms": 1883,
+          "complete": 1,
+          "successes": 7
+        }
+      },
+      "regions": {
+        "东南亚": 138,
+        "美国": 474,
+        "中国大陆": 1793
+      },
+      "overall": 802
+    },
+    "Vercel": {
+      "locations": {
+        "Singapore": {
+          "ms": 441,
+          "complete": 3,
+          "successes": 9
+        },
+        "Bangkok": {
+          "ms": 623,
+          "complete": 3,
+          "successes": 9
+        },
+        "Los Angeles": {
+          "ms": 343,
+          "complete": 3,
+          "successes": 9
+        },
+        "New York": {
+          "ms": 335,
+          "complete": 3,
+          "successes": 9
+        },
+        "Shanghai": {
+          "ms": null,
+          "complete": 0,
+          "successes": 0
+        },
+        "Beijing": {
+          "ms": null,
+          "complete": 0,
+          "successes": 0
+        }
+      },
+      "regions": {
+        "东南亚": 532,
+        "美国": 339,
+        "中国大陆": null
+      },
+      "overall": null
+    }
+  },
+  "measurements": [
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/",
+      "repeat": 1,
+      "id": "2owPONtrDQJp3KSRZ00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 74,
+            "dns": 1,
+            "tcp": 5,
+            "tls": 17,
+            "firstByte": 49,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 69,
+            "dns": 3,
+            "tcp": 3,
+            "tls": 19,
+            "firstByte": 43,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 165,
+            "dns": 41,
+            "tcp": 22,
+            "tls": 27,
+            "firstByte": 73,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 119,
+            "dns": 2,
+            "tcp": 9,
+            "tls": 63,
+            "firstByte": 43,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1772,
+            "dns": 125,
+            "tcp": 1191,
+            "tls": 193,
+            "firstByte": 263,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 868,
+            "dns": 2,
+            "tcp": 183,
+            "tls": 334,
+            "firstByte": 348,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/",
+      "repeat": 1,
+      "id": "2RIvI2z9g86g6jvsO00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 286,
+            "dns": 18,
+            "tcp": 4,
+            "tls": 7,
+            "firstByte": 257,
+            "download": 0
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 493,
+            "dns": 30,
+            "tcp": 4,
+            "tls": 8,
+            "firstByte": 450,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 190,
+            "dns": 26,
+            "tcp": 16,
+            "tls": 61,
+            "firstByte": 87,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 107,
+            "dns": 13,
+            "tcp": 54,
+            "tls": 8,
+            "firstByte": 32,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 451,
+            "dns": 42,
+            "tcp": 74,
+            "tls": 76,
+            "firstByte": 258,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 823,
+            "dns": 75,
+            "tcp": 161,
+            "tls": 182,
+            "firstByte": 403,
+            "download": 2
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/",
+      "repeat": 1,
+      "id": "2IJJVBVPqH0WJK7KL00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 673,
+            "dns": 75,
+            "tcp": 5,
+            "tls": 10,
+            "firstByte": 582,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 658,
+            "dns": 128,
+            "tcp": 32,
+            "tls": 46,
+            "firstByte": 448,
+            "download": 4
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 152,
+            "dns": 39,
+            "tcp": 19,
+            "tls": 32,
+            "firstByte": 36,
+            "download": 26
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 262,
+            "dns": 18,
+            "tcp": 12,
+            "tls": 65,
+            "firstByte": 165,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 14999,
+            "dns": 21,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15001,
+            "dns": 8,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products.json",
+      "repeat": 1,
+      "id": "2LtEJiCPfzj9ZTOXw00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 242,
+            "dns": 1,
+            "tcp": 4,
+            "tls": 13,
+            "firstByte": 223,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 370,
+            "dns": 23,
+            "tcp": 4,
+            "tls": 59,
+            "firstByte": 279,
+            "download": 5
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 112,
+            "dns": 2,
+            "tcp": 10,
+            "tls": 34,
+            "firstByte": 64,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 184,
+            "dns": 4,
+            "tcp": 7,
+            "tls": 60,
+            "firstByte": 109,
+            "download": 4
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 610,
+            "dns": 8,
+            "tcp": 183,
+            "tls": 193,
+            "firstByte": 226,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 891,
+            "dns": 5,
+            "tcp": 189,
+            "tls": 354,
+            "firstByte": 342,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products.json",
+      "repeat": 1,
+      "id": "20cRYwEvg0imHy79Q00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 268,
+            "dns": 13,
+            "tcp": 5,
+            "tls": 8,
+            "firstByte": 241,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 658,
+            "dns": 34,
+            "tcp": 3,
+            "tls": 8,
+            "firstByte": 613,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 250,
+            "dns": 31,
+            "tcp": 13,
+            "tls": 24,
+            "firstByte": 181,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 177,
+            "dns": 59,
+            "tcp": 9,
+            "tls": 11,
+            "firstByte": 95,
+            "download": 3
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 683,
+            "dns": 44,
+            "tcp": 73,
+            "tls": 172,
+            "firstByte": 314,
+            "download": 80
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 62,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products.json",
+      "repeat": 1,
+      "id": "2VGpvv1wWYPNqbcQd00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 695,
+            "dns": 82,
+            "tcp": 6,
+            "tls": 11,
+            "firstByte": 595,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 685,
+            "dns": 27,
+            "tcp": 33,
+            "tls": 39,
+            "firstByte": 586,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 165,
+            "dns": 47,
+            "tcp": 21,
+            "tls": 34,
+            "firstByte": 60,
+            "download": 3
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 234,
+            "dns": 13,
+            "tcp": 13,
+            "tls": 25,
+            "firstByte": 181,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 22,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 13,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 1,
+      "id": "2hRPp5zaU4OmdBx4V00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 274,
+            "dns": 17,
+            "tcp": 3,
+            "tls": 17,
+            "firstByte": 237,
+            "download": 0
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 365,
+            "dns": 16,
+            "tcp": 4,
+            "tls": 110,
+            "firstByte": 233,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 194,
+            "dns": 61,
+            "tcp": 12,
+            "tls": 36,
+            "firstByte": 85,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 162,
+            "dns": 28,
+            "tcp": 8,
+            "tls": 60,
+            "firstByte": 64,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 963,
+            "dns": 123,
+            "tcp": 167,
+            "tls": 175,
+            "firstByte": 263,
+            "download": 235
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 5465,
+            "dns": 5,
+            "tcp": 249,
+            "tls": 358,
+            "firstByte": 344,
+            "download": 4509
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 1,
+      "id": "2BWerxJ1AdgmOYGRG00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 271,
+            "dns": 9,
+            "tcp": 3,
+            "tls": 7,
+            "firstByte": 252,
+            "download": 0
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 494,
+            "dns": 33,
+            "tcp": 6,
+            "tls": 9,
+            "firstByte": 446,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 329,
+            "dns": 28,
+            "tcp": 11,
+            "tls": 20,
+            "firstByte": 268,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 475,
+            "dns": 117,
+            "tcp": 8,
+            "tls": 54,
+            "firstByte": 291,
+            "download": 5
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 569,
+            "dns": 42,
+            "tcp": 81,
+            "tls": 83,
+            "firstByte": 266,
+            "download": 97
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 997,
+            "dns": 70,
+            "tcp": 179,
+            "tls": 193,
+            "firstByte": 531,
+            "download": 24
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 1,
+      "id": "2C2vvp4DyQdKXcPM700021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 542,
+            "dns": 1,
+            "tcp": 5,
+            "tls": 9,
+            "firstByte": 526,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 542,
+            "dns": 1,
+            "tcp": 33,
+            "tls": 36,
+            "firstByte": 471,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 155,
+            "dns": 31,
+            "tcp": 26,
+            "tls": 65,
+            "firstByte": 32,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 391,
+            "dns": 173,
+            "tcp": 13,
+            "tls": 57,
+            "firstByte": 88,
+            "download": 60
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 14,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 2,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/",
+      "repeat": 2,
+      "id": "2dLqIkWXX34pxizKW00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 56,
+            "dns": 1,
+            "tcp": 4,
+            "tls": 13,
+            "firstByte": 36,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 306,
+            "dns": 8,
+            "tcp": 4,
+            "tls": 15,
+            "firstByte": 278,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 108,
+            "dns": 0,
+            "tcp": 14,
+            "tls": 27,
+            "firstByte": 66,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 89,
+            "dns": 1,
+            "tcp": 7,
+            "tls": 41,
+            "firstByte": 38,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1718,
+            "dns": 10,
+            "tcp": 176,
+            "tls": 930,
+            "firstByte": 602,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 8050,
+            "dns": 4,
+            "tcp": 187,
+            "tls": 7210,
+            "firstByte": 346,
+            "download": 303
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/",
+      "repeat": 2,
+      "id": "2XOq9o08mYhfBeCG300021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 64,
+            "dns": 8,
+            "tcp": 7,
+            "tls": 34,
+            "firstByte": 11,
+            "download": 4
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 53,
+            "dns": 11,
+            "tcp": 5,
+            "tls": 23,
+            "firstByte": 10,
+            "download": 4
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 64,
+            "dns": 3,
+            "tcp": 8,
+            "tls": 32,
+            "firstByte": 21,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 32,
+            "dns": 1,
+            "tcp": 6,
+            "tls": 17,
+            "firstByte": 7,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 246,
+            "dns": 33,
+            "tcp": 69,
+            "tls": 71,
+            "firstByte": 73,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 552,
+            "dns": 3,
+            "tcp": 180,
+            "tls": 187,
+            "firstByte": 181,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/",
+      "repeat": 2,
+      "id": "2ZXLDMY8jTeN3grZN00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 339,
+            "dns": 9,
+            "tcp": 6,
+            "tls": 39,
+            "firstByte": 280,
+            "download": 5
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 344,
+            "dns": 25,
+            "tcp": 32,
+            "tls": 37,
+            "firstByte": 249,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 97,
+            "dns": 0,
+            "tcp": 25,
+            "tls": 36,
+            "firstByte": 35,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 82,
+            "dns": 3,
+            "tcp": 11,
+            "tls": 19,
+            "firstByte": 48,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 21,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 13,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products.json",
+      "repeat": 2,
+      "id": "2IZZdBqTBkptr8dzo00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 63,
+            "dns": 1,
+            "tcp": 3,
+            "tls": 13,
+            "firstByte": 46,
+            "download": 0
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 274,
+            "dns": 13,
+            "tcp": 4,
+            "tls": 12,
+            "firstByte": 243,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 153,
+            "dns": 0,
+            "tcp": 18,
+            "tls": 29,
+            "firstByte": 105,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 276,
+            "dns": 61,
+            "tcp": 6,
+            "tls": 134,
+            "firstByte": 47,
+            "download": 28
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 614,
+            "dns": 10,
+            "tcp": 175,
+            "tls": 187,
+            "firstByte": 242,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": 200,
+          "timings": {
+            "total": 15000,
+            "dns": 2,
+            "tcp": 201,
+            "tls": 328,
+            "firstByte": 1335,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products.json",
+      "repeat": 2,
+      "id": "2NuPYr0AqAsk4CmZm00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 20,
+            "dns": 1,
+            "tcp": 3,
+            "tls": 8,
+            "firstByte": 7,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 22,
+            "dns": 3,
+            "tcp": 4,
+            "tls": 9,
+            "firstByte": 6,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 62,
+            "dns": 0,
+            "tcp": 15,
+            "tls": 25,
+            "firstByte": 21,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 25,
+            "dns": 1,
+            "tcp": 5,
+            "tls": 12,
+            "firstByte": 7,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 434,
+            "dns": 14,
+            "tcp": 79,
+            "tls": 261,
+            "firstByte": 79,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 749,
+            "dns": 2,
+            "tcp": 160,
+            "tls": 170,
+            "firstByte": 417,
+            "download": 0
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products.json",
+      "repeat": 2,
+      "id": "23BVSNK19NvBP2eAY00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 75,
+            "dns": 8,
+            "tcp": 6,
+            "tls": 38,
+            "firstByte": 17,
+            "download": 6
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 110,
+            "dns": 1,
+            "tcp": 32,
+            "tls": 36,
+            "firstByte": 40,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 112,
+            "dns": 1,
+            "tcp": 22,
+            "tls": 37,
+            "firstByte": 52,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 71,
+            "dns": 1,
+            "tcp": 12,
+            "tls": 17,
+            "firstByte": 41,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 11,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 2,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 2,
+      "id": "2o5DV5D8myURdLhDf00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 173,
+            "dns": 17,
+            "tcp": 7,
+            "tls": 105,
+            "firstByte": 41,
+            "download": 3
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 55,
+            "dns": 6,
+            "tcp": 5,
+            "tls": 14,
+            "firstByte": 29,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 107,
+            "dns": 2,
+            "tcp": 19,
+            "tls": 33,
+            "firstByte": 52,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 53,
+            "dns": 1,
+            "tcp": 7,
+            "tls": 13,
+            "firstByte": 31,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 2148,
+            "dns": 11,
+            "tcp": 185,
+            "tls": 1534,
+            "firstByte": 226,
+            "download": 192
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1854,
+            "dns": 2,
+            "tcp": 221,
+            "tls": 325,
+            "firstByte": 356,
+            "download": 950
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 2,
+      "id": "28rFnf63dtOeOlhLv00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 22,
+            "dns": 1,
+            "tcp": 4,
+            "tls": 9,
+            "firstByte": 6,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 88,
+            "dns": 12,
+            "tcp": 6,
+            "tls": 45,
+            "firstByte": 23,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 127,
+            "dns": 1,
+            "tcp": 10,
+            "tls": 23,
+            "firstByte": 92,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 27,
+            "dns": 1,
+            "tcp": 6,
+            "tls": 12,
+            "firstByte": 6,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1000,
+            "dns": 12,
+            "tcp": 81,
+            "tls": 633,
+            "firstByte": 82,
+            "download": 192
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 582,
+            "dns": 2,
+            "tcp": 180,
+            "tls": 193,
+            "firstByte": 183,
+            "download": 24
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 2,
+      "id": "2ihKbQm1zsK5grxOV00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 27,
+            "dns": 1,
+            "tcp": 5,
+            "tls": 10,
+            "firstByte": 10,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 109,
+            "dns": 2,
+            "tcp": 32,
+            "tls": 36,
+            "firstByte": 39,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 83,
+            "dns": 1,
+            "tcp": 20,
+            "tls": 31,
+            "firstByte": 30,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 182,
+            "dns": 61,
+            "tcp": 12,
+            "tls": 57,
+            "firstByte": 45,
+            "download": 7
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 11,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 1,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/",
+      "repeat": 3,
+      "id": "2P6QV9mn8nKFcNq6p00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 178,
+            "dns": 19,
+            "tcp": 7,
+            "tls": 95,
+            "firstByte": 53,
+            "download": 4
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 89,
+            "dns": 3,
+            "tcp": 4,
+            "tls": 16,
+            "firstByte": 65,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 117,
+            "dns": 0,
+            "tcp": 11,
+            "tls": 28,
+            "firstByte": 77,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 79,
+            "dns": 2,
+            "tcp": 5,
+            "tls": 34,
+            "firstByte": 35,
+            "download": 3
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 604,
+            "dns": 11,
+            "tcp": 183,
+            "tls": 190,
+            "firstByte": 219,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1976,
+            "dns": 2,
+            "tcp": 272,
+            "tls": 323,
+            "firstByte": 1378,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/",
+      "repeat": 3,
+      "id": "2WWGS6N6uZltRDQm700021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 44,
+            "dns": 6,
+            "tcp": 5,
+            "tls": 20,
+            "firstByte": 11,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 80,
+            "dns": 10,
+            "tcp": 5,
+            "tls": 44,
+            "firstByte": 15,
+            "download": 6
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 68,
+            "dns": 0,
+            "tcp": 18,
+            "tls": 24,
+            "firstByte": 25,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 216,
+            "dns": 96,
+            "tcp": 7,
+            "tls": 53,
+            "firstByte": 28,
+            "download": 32
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1606,
+            "dns": 10,
+            "tcp": 1090,
+            "tls": 423,
+            "firstByte": 83,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 488,
+            "dns": 2,
+            "tcp": 157,
+            "tls": 167,
+            "firstByte": 161,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/",
+      "repeat": 3,
+      "id": "2HcG3o10gh1BXQx7O00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 51,
+            "dns": 8,
+            "tcp": 7,
+            "tls": 20,
+            "firstByte": 13,
+            "download": 3
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 142,
+            "dns": 32,
+            "tcp": 30,
+            "tls": 34,
+            "firstByte": 45,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 112,
+            "dns": 0,
+            "tcp": 34,
+            "tls": 33,
+            "firstByte": 45,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 69,
+            "dns": 2,
+            "tcp": 12,
+            "tls": 24,
+            "firstByte": 30,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 14999,
+            "dns": 10,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15001,
+            "dns": 2,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products.json",
+      "repeat": 3,
+      "id": "200UeI0joywogdSXO00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 76,
+            "dns": 1,
+            "tcp": 5,
+            "tls": 14,
+            "firstByte": 55,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 101,
+            "dns": 14,
+            "tcp": 4,
+            "tls": 43,
+            "firstByte": 35,
+            "download": 5
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 96,
+            "dns": 0,
+            "tcp": 11,
+            "tls": 28,
+            "firstByte": 57,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 82,
+            "dns": 2,
+            "tcp": 5,
+            "tls": 34,
+            "firstByte": 38,
+            "download": 3
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 836,
+            "dns": 9,
+            "tcp": 174,
+            "tls": 185,
+            "firstByte": 290,
+            "download": 178
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 899,
+            "dns": 2,
+            "tcp": 185,
+            "tls": 314,
+            "firstByte": 397,
+            "download": 1
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products.json",
+      "repeat": 3,
+      "id": "2g7s8tWG5lQdPcC7Q00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 23,
+            "dns": 1,
+            "tcp": 4,
+            "tls": 10,
+            "firstByte": 6,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 27,
+            "dns": 5,
+            "tcp": 3,
+            "tls": 12,
+            "firstByte": 6,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 220,
+            "dns": 0,
+            "tcp": 13,
+            "tls": 25,
+            "firstByte": 181,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 293,
+            "dns": 117,
+            "tcp": 5,
+            "tls": 70,
+            "firstByte": 54,
+            "download": 47
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 258,
+            "dns": 12,
+            "tcp": 81,
+            "tls": 82,
+            "firstByte": 83,
+            "download": 0
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15001,
+            "dns": 2,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products.json",
+      "repeat": 3,
+      "id": "2tfuAs26ZthEQVRye00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 30,
+            "dns": 1,
+            "tcp": 6,
+            "tls": 10,
+            "firstByte": 11,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 345,
+            "dns": 1,
+            "tcp": 33,
+            "tls": 38,
+            "firstByte": 272,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 90,
+            "dns": 3,
+            "tcp": 21,
+            "tls": 34,
+            "firstByte": 31,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 55,
+            "dns": 1,
+            "tcp": 12,
+            "tls": 19,
+            "firstByte": 22,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 12,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 2,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "Cloudflare Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 3,
+      "id": "2xtWt50uv9UGjGCpi00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 69,
+            "dns": 1,
+            "tcp": 3,
+            "tls": 14,
+            "firstByte": 50,
+            "download": 1
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 161,
+            "dns": 11,
+            "tcp": 5,
+            "tls": 104,
+            "firstByte": 37,
+            "download": 4
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 105,
+            "dns": 4,
+            "tcp": 8,
+            "tls": 32,
+            "firstByte": 60,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 74,
+            "dns": 2,
+            "tcp": 7,
+            "tls": 35,
+            "firstByte": 29,
+            "download": 1
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 596,
+            "dns": 9,
+            "tcp": 176,
+            "tls": 184,
+            "firstByte": 222,
+            "download": 5
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15001,
+            "dns": 1,
+            "tcp": 273,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    },
+    {
+      "site": "GitHub Pages",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 3,
+      "id": "2FUEBNPqlDfzj8rz700021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 19,
+            "dns": 2,
+            "tcp": 3,
+            "tls": 8,
+            "firstByte": 4,
+            "download": 2
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 62,
+            "dns": 34,
+            "tcp": 4,
+            "tls": 14,
+            "firstByte": 9,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 114,
+            "dns": 2,
+            "tcp": 7,
+            "tls": 74,
+            "firstByte": 31,
+            "download": 0
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 38,
+            "dns": 2,
+            "tcp": 5,
+            "tls": 21,
+            "firstByte": 8,
+            "download": 2
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 1049,
+            "dns": 11,
+            "tcp": 72,
+            "tls": 579,
+            "firstByte": 76,
+            "download": 311
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 497,
+            "dns": 2,
+            "tcp": 155,
+            "tls": 162,
+            "firstByte": 157,
+            "download": 21
+          }
+        }
+      ]
+    },
+    {
+      "site": "Vercel",
+      "asset": "/products-dec25/001.jpeg",
+      "repeat": 3,
+      "id": "2QljEdyhXWtUidRyr00021lxa",
+      "probes": [
+        {
+          "country": "SG",
+          "city": "Singapore",
+          "asn": 56300,
+          "network": "MYREPUBLIC",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 37,
+            "dns": 1,
+            "tcp": 4,
+            "tls": 11,
+            "firstByte": 21,
+            "download": 0
+          }
+        },
+        {
+          "country": "TH",
+          "city": "Bangkok",
+          "asn": 133481,
+          "network": "AIS Fibre",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 136,
+            "dns": 11,
+            "tcp": 32,
+            "tls": 48,
+            "firstByte": 43,
+            "download": 2
+          }
+        },
+        {
+          "country": "US",
+          "city": "Los Angeles",
+          "asn": 20001,
+          "network": "Charter Communications",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 141,
+            "dns": 0,
+            "tcp": 24,
+            "tls": 41,
+            "firstByte": 75,
+            "download": 1
+          }
+        },
+        {
+          "country": "US",
+          "city": "New York",
+          "asn": 701,
+          "network": "Verizon",
+          "status": "finished",
+          "http": 200,
+          "timings": {
+            "total": 158,
+            "dns": 62,
+            "tcp": 14,
+            "tls": 48,
+            "firstByte": 28,
+            "download": 6
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Shanghai",
+          "asn": 4134,
+          "network": "Chinanet Backbone",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15000,
+            "dns": 11,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        },
+        {
+          "country": "CN",
+          "city": "Beijing",
+          "asn": 4808,
+          "network": "China Unicom Beijing Province Network",
+          "status": "failed",
+          "http": null,
+          "timings": {
+            "total": 15001,
+            "dns": 1,
+            "tcp": null,
+            "tls": null,
+            "firstByte": null,
+            "download": null
+          }
+        }
+      ]
+    }
+  ],
+  "method": {
+    "metric": "每个城市以三轮中完整轮次的三项 HTTP GET 总耗时中位数计算。每轮分别请求首页、产品数据和首张图。三地区等权平均。",
+    "limits": "失败不计入成功耗时。中国大陆没有成功轮次的站点无三地均值。仅反映本次抽测。",
+    "recommendation": "GitHub Pages"
+  }
+}

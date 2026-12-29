@@ -167,6 +167,18 @@
       "sha256": "86b3493bafd6bae3d7f81bcf703891ac4c0e98336b1c1dda7f36e557faf47fe2",
       "kind": "local-pdf",
       "scope": "本地生成的无价格目录第一页。Vercel 正式站尚未发布。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/shanle-catalog-github-20261229.webp",
+      "url": "https://calfnai.github.io/shanlelab-workspace/shanle-catalog/",
+      "capturedAt": "2026-12-29T13:24+08:00",
+      "dimensions": [
+        1440,
+        1120
+      ],
+      "sha256": "47fd3b7c716a4e4ea5e5d822796d329918c60e369d628e77827554bc69416812",
+      "kind": "desktop",
+      "scope": "正式 GitHub Pages 的 SHANLE 539 条目录页面。"
     }
   ],
   "pdfs": [
