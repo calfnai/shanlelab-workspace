@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SHANLE Product Catalog · Multi-select Edition</title>
+  <meta name="description" content="Browse, multi-select, and share the SHANLE Indonesia trade collection with product details and wholesale pricing (freight excluded).">
+  <meta property="og:title" content="SHANLE Product Catalog · Multi-select Edition">
+  <meta property="og:description" content="Browse, multi-select, and share the SHANLE Indonesia trade collection with product details and wholesale pricing (freight excluded).">
+  <meta name="theme-color" content="#f5f3ee">
+  <style>
+    :root { --ink:#172321; --muted:#66736e; --line:#dfe4de; --paper:#f5f3ee; --white:#fffefb; --accent:#ec6849; --accent-dark:#b54632; --teal:#1e7772; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    button,input,select { font:inherit; }
+    button { cursor:pointer; }
+    [hidden] { display:none !important; }
+    .catalog-shell,.shared-selection-shell { min-height:100vh; }
+    .catalog-header,.shared-header { display:flex; align-items:center; justify-content:space-between; min-height:78px; padding:16px max(24px,calc((100vw - 1280px) / 2)); border-bottom:1px solid var(--line); background:rgb(255 254 251 / .86); }
+    .brand-lockup { display:inline-flex; align-items:center; gap:11px; color:inherit; text-decoration:none; }
+    .brand-mark { display:grid; width:42px; height:42px; place-items:center; border-radius:12px 12px 12px 4px; background:var(--accent); color:var(--white); font-size:14px; font-weight:800; }
+    .brand-lockup strong { display:block; font-size:15px; line-height:1; }
+    .brand-lockup small { display:block; margin-top:4px; color:var(--muted); font-size:9px; letter-spacing:.08em; line-height:1; }
+    .header-actions { display:flex; align-items:center; gap:18px; }
+    .about-link,.download-link { display:inline-flex; min-height:42px; align-items:center; justify-content:center; padding:0 17px; border:1px solid var(--line); border-radius:3px; background:var(--white); color:var(--ink); font-size:12px; font-weight:750; text-decoration:none; }
+    .about-link:hover,.download-link:hover { border-color:#b8c7c1; background:#f2f5f0; }
+    .download-link { gap:7px; border-color:var(--accent); color:var(--accent-dark); }
+    .download-link::before { content:"↓"; font-size:15px; line-height:1; }
+    .guide-link { display:inline-flex; min-height:42px; align-items:center; justify-content:center; padding:0 18px; border:1px solid var(--teal); border-radius:3px; background:var(--teal); color:var(--white); font-size:12px; font-weight:750; text-decoration:none; }
+    .guide-link:hover { border-color:var(--accent-dark); background:var(--accent-dark); }
+    .clear-selection { padding:7px 0; border:0; background:transparent; color:var(--teal); font-size:12px; font-weight:700; }
+    .clear-selection:hover { color:var(--accent-dark); }
+    main { width:min(1280px,calc(100% - 48px)); margin:0 auto; }
+    .catalog-intro { display:flex; align-items:end; justify-content:space-between; gap:56px; padding:86px 0 58px; }
+    .eyebrow { margin:0 0 13px; color:var(--accent-dark); font-size:11px; font-weight:750; letter-spacing:.12em; line-height:1.2; text-transform:uppercase; }
+    h1,h2,p { margin-top:0; }
+    h1 { max-width:700px; margin-bottom:20px; font-size:50px; font-weight:650; line-height:1.04; }
+    .catalog-intro h1 { max-width:none; white-space:nowrap; font-size:clamp(28px,3.8vw,48px); letter-spacing:-.03em; }
+    .intro-copy { max-width:540px; margin-bottom:0; color:var(--muted); font-size:15px; line-height:1.6; }
+    .catalog-intro .intro-copy { max-width:none; }
+    .catalog-stats { display:grid; grid-template-columns:repeat(3,auto); gap:28px; padding-bottom:4px; }
+    .catalog-stats div { display:grid; gap:4px; }
+    .catalog-stats strong { font-size:26px; font-weight:650; line-height:1; }
+    .catalog-stats span { color:var(--muted); font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+    .catalog-controls { display:flex; align-items:center; gap:10px; padding:14px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .search-field,.category-field { display:flex; align-items:center; min-height:44px; border:1px solid var(--line); background:var(--white); }
+    .search-field { flex:1 1 380px; gap:9px; padding:0 12px; }
+    .search-symbol { color:var(--teal); font-size:23px; line-height:1; transform:rotate(-20deg); }
+    .search-field input { width:100%; min-width:0; border:0; outline:0; background:transparent; color:var(--ink); font-size:13px; }
+    .search-field input::placeholder { color:#89938e; }
+    .category-field { flex:0 1 220px; padding:0 10px; }
+    .category-field select { width:100%; border:0; outline:0; background:var(--white); color:var(--ink); font-size:13px; }
+    .control-divider { width:1px; height:24px; margin:0 4px; background:var(--line); }
+    .segmented-control,.view-toggle { display:flex; align-items:center; min-height:44px; border:1px solid var(--line); background:var(--white); }
+    .segmented-control button,.view-toggle button { min-height:42px; border:0; background:transparent; color:var(--muted); }
+    .segmented-control button { min-width:50px; padding:0 13px; font-size:11px; font-weight:750; letter-spacing:.08em; }
+    .view-toggle button { width:42px; font-size:20px; line-height:1; }
+    .segmented-control button.is-active,.view-toggle button.is-active { background:var(--ink); color:var(--white); }
+    .icon-button { display:grid; width:30px; height:30px; flex:0 0 auto; place-items:center; border:0; background:transparent; color:var(--muted); font-size:22px; line-height:1; }
+    .icon-button:hover { color:var(--accent-dark); }
+    .product-section { padding:64px 0 100px; }
+    .section-heading { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:25px; }
+    .section-heading .eyebrow { margin-bottom:8px; }
+    h2 { margin-bottom:0; font-size:28px; font-weight:650; line-height:1.15; }
+    .result-count { color:var(--muted); font-size:12px; }
+    .product-results { display:grid; gap:16px; }
+    .gallery-view { grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .product-card { position:relative; display:block; min-width:0; padding:0; overflow:hidden; border:1px solid var(--line); border-radius:6px; background:var(--white); color:inherit; text-align:left; transition:border-color 160ms ease,transform 160ms ease,box-shadow 160ms ease; }
+    .product-card:hover { border-color:#b8c7c1; box-shadow:0 10px 24px rgb(29 54 49 / .08); transform:translateY(-2px); }
+    .product-card.is-selected { border-color:var(--accent); box-shadow:0 10px 24px rgb(236 104 73 / .13); }
+    .product-card-main { display:block; width:100%; min-width:0; padding:0; border:0; background:transparent; color:inherit; text-align:left; }
+    .product-image-wrap { display:block; aspect-ratio:1 / 1.04; overflow:hidden; background:#f0efeb; }
+    .product-image-wrap img { display:block; width:100%; height:100%; object-fit:contain; }
+    .product-card-body { position:relative; display:block; padding:16px 16px 17px; }
+    .product-category { display:block; margin-bottom:7px; color:var(--teal); font-size:10px; font-weight:750; letter-spacing:.08em; line-height:1.2; text-transform:uppercase; }
+    .product-name { display:block; min-height:39px; padding-right:22px; font-size:14px; font-weight:650; line-height:1.4; }
+    .product-card-meta { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; color:var(--muted); font-size:12px; line-height:1.35; }
+    .product-card-meta span:first-child { min-width:0; overflow-wrap:anywhere; }
+    .product-card-meta span:last-child { color:var(--accent-dark); font-weight:750; white-space:nowrap; }
+    .product-card-arrow { position:absolute; right:15px; bottom:16px; color:var(--accent); font-size:18px; }
+    .select-toggle { position:absolute; top:12px; left:12px; z-index:2; display:grid; width:31px; height:31px; place-items:center; padding:0; border:1px solid rgb(23 35 33 / .18); border-radius:50%; background:rgb(255 254 251 / .9); color:var(--ink); font-size:16px; font-weight:800; line-height:1; }
+    .select-toggle:hover { border-color:var(--accent); color:var(--accent-dark); }
+    .select-toggle.is-selected { border-color:var(--accent); background:var(--accent); color:var(--white); }
+    .list-view { grid-template-columns:1fr; }
+    .list-view .product-card-main { display:grid; grid-template-columns:142px minmax(0,1fr); align-items:stretch; }
+    .list-view .product-image-wrap { aspect-ratio:auto; min-height:142px; }
+    .list-view .product-card-body { display:grid; grid-template-columns:minmax(160px,1.6fr) minmax(105px,.8fr) minmax(110px,.8fr) auto; align-items:center; gap:16px; padding:20px 22px; }
+    .list-view .product-category { margin:0; }
+    .list-view .product-name { min-height:auto; padding:0; }
+    .list-view .product-card-meta { display:contents; }
+    .list-view .product-card-meta span:first-child { color:var(--muted); }
+    .list-view .product-card-meta span:last-child { font-size:15px; }
+    .list-view .product-card-arrow { position:static; justify-self:end; }
+    .empty-state { display:grid; min-height:180px; place-items:center; align-content:center; gap:6px; border:1px dashed #bbc8c2; color:var(--muted); text-align:center; }
+    .empty-state strong { color:var(--ink); }
+    .catalog-footer { border-top:1px solid var(--line); background:var(--white); }
+    .catalog-footer-inner { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:34px 0 38px; }
+    .footer-brand-lines { display:grid; gap:4px; margin:0 0 24px; color:var(--teal); font-size:15px; font-weight:750; line-height:1.45; }
+    .footer-brand-lines p { margin:0; }
+    .footer-brand-lines p:first-child { color:var(--ink); font-weight:700; }
+    .footer-brand-lines p:nth-child(2) { color:var(--muted); font-weight:350; }
+    .footer-brand-lines p:nth-child(3) { color:var(--teal); font-weight:400; }
+    .footer-contact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; padding-top:22px; border-top:1px solid var(--line); }
+    .footer-contact-column { display:grid; align-content:start; gap:7px; color:var(--muted); font-size:12px; line-height:1.5; }
+    .footer-contact-title { margin-bottom:2px; color:var(--ink); font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    .footer-contact-column a { color:inherit; text-decoration:none; }
+    .footer-contact-column a:hover { color:var(--accent-dark); text-decoration:underline; }
+    .footer-contact-column address { margin:0; font-style:normal; }
+    .detail-backdrop,.selection-backdrop,.share-backdrop,.tutorial-backdrop { position:fixed; inset:0; z-index:30; display:grid; place-items:center; padding:24px; background:rgb(18 32 29 / .56); }
+    .detail-dialog,.selection-dialog,.share-dialog,.tutorial-dialog { position:relative; width:min(820px,100%); max-height:min(780px,calc(100vh - 48px)); overflow:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); box-shadow:0 24px 70px rgb(0 0 0 / .22); }
+    .detail-dialog { display:grid; grid-template-columns:minmax(270px,.9fr) minmax(300px,1.1fr); }
+    .dialog-close { position:absolute; top:13px; right:13px; z-index:2; background:rgb(255 254 251 / .8); }
+    .detail-image-wrap { min-height:420px; background:#f0efeb; }
+    .detail-image-wrap img { display:block; width:100%; height:100%; min-height:420px; object-fit:contain; }
+    .detail-content { padding:58px 42px 40px; }
+    .detail-content h2 { max-width:350px; margin-bottom:17px; font-size:31px; }
+    .detail-price { margin-bottom:34px; color:var(--accent-dark); font-size:22px; font-weight:750; }
+    .detail-price small,.shared-product-price span { margin-left:7px; color:var(--muted); font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .detail-facts,.shared-product-facts { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 24px; margin:0; }
+    .detail-facts div,.shared-product-facts div { min-width:0; padding-top:10px; border-top:1px solid var(--line); }
+    .detail-facts dt,.shared-product-facts dt { margin-bottom:5px; color:var(--muted); font-size:10px; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
+    .detail-facts dd,.shared-product-facts dd { margin:0; overflow-wrap:anywhere; font-size:13px; line-height:1.35; }
+    .primary-button,.secondary-button { display:inline-flex; min-height:42px; align-items:center; justify-content:center; padding:0 17px; border-radius:3px; font-size:12px; font-weight:750; text-decoration:none; }
+    .primary-button { border:1px solid var(--accent); background:var(--accent); color:var(--white); }
+    .primary-button:hover { border-color:var(--accent-dark); background:var(--accent-dark); }
+    .secondary-button { border:1px solid var(--line); background:var(--white); color:var(--ink); }
+    .secondary-button:hover { border-color:#b8c7c1; background:#f2f5f0; }
+    .detail-select-button { width:100%; margin-top:30px; }
+    .selection-bar { position:fixed; right:0; bottom:0; left:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:13px max(24px,calc((100vw - 1280px) / 2)); border-top:1px solid #d8b2a9; background:rgb(255 254 251 / .97); box-shadow:0 -12px 30px rgb(29 54 49 / .08); }
+    .selection-summary { display:flex; min-width:0; align-items:center; gap:11px; }
+    .selection-count { display:grid; width:34px; height:34px; flex:0 0 auto; place-items:center; border-radius:50%; background:var(--accent); color:var(--white); font-size:13px; font-weight:800; }
+    .selection-summary span:last-child { display:grid; gap:3px; }
+    .selection-summary strong { font-size:13px; }
+    .selection-summary small { color:var(--muted); font-size:11px; }
+    .selection-actions,.dialog-actions,.share-dialog-actions { display:flex; align-items:center; gap:9px; }
+    .selection-dialog,.share-dialog,.tutorial-dialog { padding:44px 42px 38px; }
+    .selection-dialog,.share-dialog,.tutorial-dialog { width:min(640px,100%); }
+    .selection-dialog h2,.share-dialog h2,.tutorial-dialog h2 { max-width:500px; margin-bottom:13px; font-size:31px; }
+    .selection-dialog-copy,.share-dialog > p:not(.eyebrow),.tutorial-intro { max-width:500px; margin-bottom:25px; color:var(--muted); font-size:14px; line-height:1.55; }
+    .selected-product-list { display:grid; max-height:380px; margin:25px 0; overflow:auto; border-top:1px solid var(--line); }
+    .selected-product-row { display:grid; grid-template-columns:48px minmax(0,1fr) 30px; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--line); }
+    .selected-product-row img { width:48px; height:48px; object-fit:contain; background:#f0efeb; }
+    .selected-product-row > span { display:grid; min-width:0; gap:3px; }
+    .selected-product-row strong,.selected-product-row small { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .selected-product-row strong { font-size:13px; }
+    .selected-product-row small { color:var(--muted); font-size:11px; }
+    .dialog-actions { justify-content:flex-end; }
+    .share-dialog { width:min(580px,100%); }
+    .share-link-field { display:flex; margin:25px 0 12px; }
+    .share-link-field input { width:100%; min-width:0; min-height:44px; padding:0 12px; border:1px solid var(--line); outline:0; background:#f5f6f2; color:var(--ink); font-size:12px; }
+    .share-status { min-height:18px; margin:15px 0 0; color:var(--teal); font-size:12px; }
+    .share-status.is-error { color:var(--accent-dark); }
+    .tutorial-dialog { width:min(600px,100%); padding:47px 48px 42px; }
+    .tutorial-steps { display:grid; gap:16px; margin:28px 0 31px; padding:0; list-style:none; }
+    .tutorial-steps li { display:grid; grid-template-columns:34px minmax(112px,.82fr) minmax(0,1fr); gap:14px; align-items:center; }
+    .tutorial-number { align-self:start; padding-top:6px; color:var(--accent); font-size:11px; font-weight:800; letter-spacing:.08em; }
+    .tutorial-steps li > div { display:grid; gap:4px; }
+    .tutorial-steps strong { font-size:14px; }
+    .tutorial-steps small { color:var(--muted); font-size:13px; line-height:1.45; }
+    .tutorial-visual { position:relative; display:flex; min-height:74px; align-items:center; justify-content:center; overflow:hidden; border:1px solid #e8c6bc; border-radius:9px; background:#fff6ed; }
+    .tutorial-visual-select { gap:8px; padding:9px; background:#fdf0e3; }
+    .mini-selection-card { position:relative; display:grid; width:42px; height:55px; padding:5px; border:1px solid #ead4c3; border-radius:5px; background:var(--white); box-shadow:0 4px 0 rgb(236 104 73 / .11); transform:rotate(-5deg); }
+    .mini-selection-card + .mini-selection-card { transform:rotate(6deg); }
+    .mini-selection-art { display:grid; place-items:center; border-radius:3px; background:#f6c4c5; color:#914c59; font-size:19px; }
+    .mini-selection-card + .mini-selection-card .mini-selection-art { background:#c6e7ea; color:#1e7772; }
+    .mini-check { position:absolute; top:-7px; right:-7px; display:grid; width:19px; height:19px; place-items:center; border:2px solid var(--white); border-radius:50%; background:var(--accent); color:var(--white); font-size:10px; font-weight:800; }
+    .tutorial-visual-review { background:#f8dadd; }
+    .mini-review-tray { display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:6px; width:calc(100% - 18px); min-height:33px; padding:7px 8px; border:1px solid #e0b3b6; border-radius:5px; background:var(--white); box-shadow:0 4px 0 rgb(122 59 70 / .12); }
+    .mini-review-tray span { overflow:hidden; color:#7a3b46; font-size:9px; font-weight:750; text-overflow:ellipsis; white-space:nowrap; }
+    .mini-review-tray strong { padding:4px 5px; border-radius:3px; background:var(--accent); color:var(--white); font-size:8px; }
+    .mini-review-tray b { display:grid; width:16px; height:16px; place-items:center; border-radius:50%; background:#1e7772; color:var(--white); font-size:9px; }
+    .tutorial-visual-share { background:#d6f0f2; }
+    .mini-share-card { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:3px 8px; width:calc(100% - 18px); padding:8px 9px; border:1px solid #acd9de; border-radius:5px; background:var(--white); box-shadow:0 4px 0 rgb(30 119 114 / .12); }
+    .mini-share-card span { overflow:hidden; color:var(--muted); font-size:8px; text-overflow:ellipsis; white-space:nowrap; }
+    .mini-share-card strong { grid-row:span 2; color:var(--teal); font-size:20px; line-height:1; }
+    .mini-share-card small { color:var(--teal); font-size:8px; font-weight:750; }
+    .tutorial-start { width:100%; }
+    .shared-selection-main { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:75px 0 100px; }
+    .back-to-catalog { color:var(--teal); font-size:12px; font-weight:700; text-decoration:none; }
+    .shared-selection-hero { display:flex; align-items:end; justify-content:space-between; gap:42px; padding-bottom:48px; }
+    .shared-selection-hero h1 { margin-bottom:17px; }
+    .shared-selection-copy { max-width:540px; margin-bottom:0; color:var(--muted); font-size:15px; line-height:1.6; }
+    .shared-selection-meta { display:grid; flex:0 0 auto; gap:4px; padding-bottom:4px; }
+    .shared-selection-meta strong { font-size:36px; font-weight:650; line-height:1; }
+    .shared-selection-meta span { color:var(--muted); font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+    .shared-selection-controls { display:flex; align-items:center; justify-content:flex-end; gap:12px; padding:13px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); color:var(--muted); font-size:12px; }
+    .shared-product-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; padding-top:34px; }
+    .shared-product-card { overflow:hidden; border:1px solid var(--line); background:var(--white); }
+    .shared-product-image { aspect-ratio:1 / .93; background:#f0efeb; }
+    .shared-product-image img { display:block; width:100%; height:100%; object-fit:contain; }
+    .shared-product-body { padding:19px 20px 22px; }
+    .shared-product-heading h2 { min-height:64px; margin-bottom:16px; font-size:17px; line-height:1.35; }
+    .shared-product-price { margin-bottom:20px; color:var(--accent-dark); font-size:17px; font-weight:750; }
+    .shared-product-facts { gap:12px; }
+    .shared-product-facts dt { font-size:9px; }
+    .shared-product-facts dd { font-size:11px; }
+    .shared-product-grid.shared-list-view { grid-template-columns:1fr; gap:12px; }
+    .shared-list-view .shared-product-card { display:grid; grid-template-columns:220px minmax(0,1fr); }
+    .shared-list-view .shared-product-image { min-height:190px; aspect-ratio:auto; }
+    .shared-list-view .shared-product-body { display:grid; grid-template-columns:minmax(180px,1.2fr) minmax(120px,.55fr) minmax(360px,1.5fr); align-items:center; gap:28px; padding:22px 26px; }
+    .shared-list-view .shared-product-heading h2 { min-height:auto; margin-bottom:0; }
+    .shared-list-view .shared-product-price { margin:0; }
+    .shared-list-view .shared-product-facts { grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .shared-empty-state { max-width:620px; padding:80px 0; }
+    .shared-empty-state h1 { margin-bottom:16px; font-size:42px; }
+    .shared-empty-state p:not(.eyebrow) { margin-bottom:28px; color:var(--muted); line-height:1.6; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .product-card-main:focus-visible,.select-toggle:focus-visible,.about-link:focus-visible,.download-link:focus-visible,.guide-link:focus-visible,.primary-button:focus-visible,.secondary-button:focus-visible { outline:3px solid rgb(30 119 114 / .28); outline-offset:2px; }
+    @media (max-width:980px) { .catalog-intro { align-items:start; flex-direction:column; gap:34px; } .catalog-stats { width:100%; justify-content:space-between; } .gallery-view { grid-template-columns:repeat(3,minmax(0,1fr)); } .list-view .product-card-body { grid-template-columns:minmax(130px,1.4fr) minmax(100px,.8fr) minmax(105px,.8fr) auto; } .shared-product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .shared-list-view .shared-product-card { grid-template-columns:180px minmax(0,1fr); } .shared-list-view .shared-product-body { grid-template-columns:minmax(150px,1fr) minmax(110px,.55fr) minmax(250px,1.35fr); gap:18px; } }
+    @media (max-width:720px) { .catalog-header,.shared-header { min-height:70px; padding:14px 20px; } .header-actions { flex-wrap:wrap; justify-content:flex-end; gap:8px; } .about-link,.download-link,.guide-link { min-height:38px; padding:0 11px; font-size:11px; } main,.shared-selection-main { width:min(100% - 40px,560px); } .catalog-intro,.shared-selection-main { padding-top:54px; } h1,.shared-selection-hero h1 { font-size:38px; } .catalog-intro h1 { white-space:normal; font-size:32px; } .intro-copy { font-size:14px; } .catalog-intro .intro-copy { max-width:530px; } .catalog-controls { display:grid; grid-template-columns:minmax(0,1fr) auto; } .search-field { grid-column:1 / -1; } .category-field { min-width:0; } .control-divider { display:none; } .segmented-control { justify-self:end; } .view-toggle { grid-column:1 / -1; justify-self:start; } .product-section { padding-top:48px; } .section-heading { align-items:start; flex-direction:column; gap:10px; } .gallery-view { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .product-card-body { padding:13px 12px 14px; } .product-name { min-height:58px; padding-right:12px; font-size:13px; } .product-card-meta { align-items:start; flex-direction:column; gap:5px; margin-top:14px; } .product-card-arrow { right:11px; bottom:12px; } .list-view .product-card-main { grid-template-columns:92px minmax(0,1fr); } .list-view .product-image-wrap { min-height:120px; } .list-view .product-card-body { display:block; padding:14px; } .list-view .product-category { margin-bottom:6px; } .list-view .product-name { min-height:auto; margin-bottom:13px; } .list-view .product-card-meta { display:flex; align-items:start; } .list-view .product-card-arrow { position:absolute; right:12px; bottom:14px; } .detail-backdrop,.selection-backdrop,.share-backdrop,.tutorial-backdrop { padding:12px; } .detail-dialog { display:block; max-height:calc(100vh - 24px); } .detail-image-wrap,.detail-image-wrap img { min-height:280px; height:280px; } .detail-content,.selection-dialog,.share-dialog,.tutorial-dialog { padding:32px 22px 26px; } .detail-content h2,.selection-dialog h2,.share-dialog h2,.tutorial-dialog h2 { font-size:26px; } .selection-bar { align-items:stretch; flex-direction:column; gap:11px; padding:12px 20px; } .selection-actions { justify-content:space-between; } .selection-actions .secondary-button,.selection-actions .primary-button { flex:1 1 auto; padding:0 10px; } .selection-actions .clear-selection { flex:0 0 auto; } .dialog-actions,.share-dialog-actions { align-items:stretch; flex-direction:column-reverse; } .dialog-actions > *,.share-dialog-actions > * { width:100%; } .shared-selection-hero { align-items:start; flex-direction:column; gap:26px; padding-bottom:34px; } .shared-selection-controls { align-items:stretch; flex-wrap:wrap; justify-content:flex-start; } .shared-selection-controls .secondary-button { margin-left:auto; } .shared-product-grid { grid-template-columns:1fr; gap:12px; padding-top:24px; } .shared-product-heading h2 { min-height:auto; } .shared-list-view .shared-product-card { grid-template-columns:100px minmax(0,1fr); } .shared-list-view .shared-product-image { min-height:160px; } .shared-list-view .shared-product-body { display:block; padding:15px; } .shared-list-view .shared-product-heading h2 { margin-bottom:13px; } .shared-list-view .shared-product-price { margin-bottom:16px; } .shared-list-view .shared-product-facts { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:390px) { .catalog-stats { gap:13px; } .catalog-stats strong { font-size:22px; } .catalog-stats span { font-size:10px; } .gallery-view { grid-template-columns:1fr; } .product-name { min-height:auto; } .shared-selection-controls .secondary-button { margin-left:0; } }
+    @media (max-width:720px) { .tutorial-steps li { grid-template-columns:28px 94px minmax(0,1fr); gap:9px; } .tutorial-visual { min-height:68px; } .mini-selection-card { width:34px; height:47px; } .mini-selection-art { font-size:16px; } }
+    @media (max-width:720px) { .footer-contact-grid { grid-template-columns:1fr; gap:20px; } }
+    .quote-note { color:var(--muted); font-size:12px; line-height:1.65; max-width:900px; margin:0 0 22px; }
+    .source-name { color:var(--muted); font-size:12px; line-height:1.6; overflow-wrap:anywhere; }
+    .product-card-arrow { display:none; }
+    .product-card-meta { flex-wrap:wrap; gap:8px; }
+    .product-card-meta > span:first-child { overflow-wrap:anywhere; }
+    .product-name { overflow-wrap:anywhere; }
+    .product-image-wrap, .shared-product-image { position:relative; }
+    .product-image-wrap img, .shared-product-image img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
+  </style>
+<link rel="stylesheet" href="./regional-pricing.css"><script src="./regional-pricing.js"></script></head>
+<body>
+  <div id="app"></div>
+  <script>
+    const SELECTION_KEY = "shanle-multi-select-v1";
+    const TUTORIAL_KEY = "shanle-multi-select-tutorial-v1";
+    let products = [];
+    let legacyProducts = [];
+    let currency = "USD";
+    let viewMode = "gallery";
+
+    const app = document.getElementById("app");
+    const escapeHtml = (value) => String(value ?? "—").replace(/[&<>"']/g, (char) => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#039;" }[char]));
+    const imageUrl = (product) => "." + product.image;
+    const productById = () => new Map([...legacyProducts, ...products].map((product) => [product.uid, product]));
+
+    function formatPrice(product, prefix = "price") {
+      return window.ShanlePricing.text(product, prefix);
+    }
+
+    function encodeSelectionToken(ids) { return ids.join("~"); }
+    function decodeSelectionToken(token) { return decodeURIComponent(token || "").split("~").filter(Boolean); }
+    function getSelectedIds() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(SELECTION_KEY) || "[]");
+        const map = productById();
+        return Array.isArray(saved) ? saved.filter((id) => typeof id === "string" && map.has(id)) : [];
+      } catch { return []; }
+    }
+    function saveSelectedIds(ids) { localStorage.setItem(SELECTION_KEY, JSON.stringify(ids)); }
+    function toggleSelection(id) {
+      const ids = getSelectedIds();
+      saveSelectedIds(ids.includes(id) ? ids.filter((item) => item !== id) : [...ids, id]);
+      renderResults();
+      renderSelectionBar();
+    }
+    function hide(id) { const element = document.getElementById(id); if (element) element.hidden = true; }
+    function show(id) { const element = document.getElementById(id); if (element) element.hidden = false; }
+    function closeDialogs() { ["detail-backdrop","selection-backdrop","share-backdrop","tutorial-backdrop"].forEach(hide); }
+
+    function productCard(product) {
+      const selected = getSelectedIds().includes(product.uid);
+      return `<article class="product-card ${selected ? "is-selected" : ""}">
+        <button class="select-toggle ${selected ? "is-selected" : ""}" type="button" data-select="${escapeHtml(product.uid)}" aria-pressed="${selected}" aria-label="${selected ? "Remove" : "Select"} ${escapeHtml(product.name)}" title="${selected ? "Remove from selection" : "Add to selection"}"><span aria-hidden="true">${selected ? "✓" : ""}</span></button>
+        <button class="product-card-main" type="button" data-detail="${escapeHtml(product.uid)}">
+          <span class="product-image-wrap"><img src="${escapeHtml(imageUrl(product))}" alt="" loading="lazy"></span>
+          <span class="product-card-body"><span class="product-category">${escapeHtml(product.category)}</span><strong class="product-name">${escapeHtml(product.name)}</strong><span class="product-card-meta"><span>Item No. ${escapeHtml(product.itemNo || "—")} · Barcode ${escapeHtml(product.barcode)}</span><span>${escapeHtml(formatPrice(product))}</span></span><span class="product-card-arrow" aria-hidden="true">↗</span></span>
+        </button>
+      </article>`;
+    }
+
+    function renderResults() {
+      const query = (document.getElementById("search")?.value || "").trim().toLowerCase();
+      const category = document.getElementById("category")?.value || "All categories";
+      const filtered = products.filter((product) => {
+        const categoryMatch = category === "All categories" || product.category === category;
+        const queryMatch = !query || [product.name, product.nameZh, product.itemNo, product.barcode, product.category, product.categoryZh, product.brand, product.brandZh].join(" ").toLowerCase().includes(query);
+        return categoryMatch && queryMatch;
+      });
+      const results = document.getElementById("results");
+      if (!results) return;
+      results.className = `product-results ${viewMode === "list" ? "list-view" : "gallery-view"}`;
+      results.innerHTML = filtered.map(productCard).join("");
+      document.getElementById("collection-title").textContent = filtered.length === products.length ? "All products" : `${filtered.length} matching products`;
+      document.getElementById("result-count").textContent = `Showing ${filtered.length} of ${products.length}`;
+      document.getElementById("empty-state").hidden = Boolean(filtered.length);
+      document.getElementById("clear-search").hidden = !query;
+    }
+
+    function renderSelectionBar() {
+      const bar = document.getElementById("selection-bar");
+      if (!bar) return;
+      const count = getSelectedIds().length;
+      bar.hidden = !count;
+      if (!count) return;
+      document.getElementById("selection-count").textContent = count;
+      document.getElementById("selection-label").textContent = `${count === 1 ? "product" : "products"} selected`;
+    }
+
+    function openDetail(id) {
+      const product = productById().get(id);
+      if (!product) return;
+      document.getElementById("detail-image").src = imageUrl(product);
+      document.getElementById("detail-image").alt = product.name;
+      document.getElementById("detail-category").textContent = product.category;
+      document.getElementById("detail-title").textContent = product.name;
+      document.getElementById("detail-name-zh").textContent = product.nameZh || "";
+      document.getElementById("detail-size").textContent = product.size || "—";
+      document.getElementById("detail-carton-size").textContent = product.cartonSize ? product.cartonSize + " cm" : "—";
+      document.getElementById("detail-price").textContent = formatPrice(product);
+      document.getElementById("detail-item").textContent = product.itemNo || "—";
+      document.getElementById("detail-barcode").textContent = product.barcode || "—";
+      document.getElementById("detail-spec").textContent = product.spec ? `${product.spec} pcs / inner pack` : "—";
+      document.getElementById("detail-material").textContent = product.material || "—";
+      document.getElementById("detail-carton").textContent = product.pcsPerCarton ? `${product.pcsPerCarton} pcs` : "—";
+      document.getElementById("detail-styles").textContent = product.styles || "—";
+      const button = document.getElementById("detail-select");
+      const selected = getSelectedIds().includes(product.uid);
+      button.textContent = selected ? "Remove from selection" : "Add to selection";
+      button.dataset.selectDetail = product.uid;
+      show("detail-backdrop");
+    }
+
+    function openReview() {
+      const selected = getSelectedIds().map((id) => productById().get(id)).filter(Boolean);
+      document.getElementById("selected-product-list").innerHTML = selected.map((product) => `<div class="selected-product-row"><img src="${escapeHtml(imageUrl(product))}" alt=""><span><strong>${escapeHtml(product.name)}</strong><small>${escapeHtml(product.itemNo || "—")} · ${escapeHtml(product.category)}</small></span><button class="icon-button" type="button" data-remove="${escapeHtml(product.uid)}" aria-label="Remove ${escapeHtml(product.name)}" title="Remove">×</button></div>`).join("");
+      document.getElementById("selection-title").textContent = `${selected.length} selected ${selected.length === 1 ? "item" : "items"}`;
+      show("selection-backdrop");
+    }
+
+    async function copyLink(link) {
+      try { await navigator.clipboard.writeText(link); return true; } catch { return false; }
+    }
+
+    async function createShareLink() {
+      const ids = getSelectedIds();
+      if (!ids.length) return;
+      const link = `${window.location.origin}/shanlelab-workspace/shanle-catalog/?selection=${encodeSelectionToken(ids)}`;
+      document.getElementById("share-link").value = link;
+      document.getElementById("share-title").textContent = `Share your ${ids.length}-item selection.`;
+      const copied = await copyLink(link);
+      document.getElementById("share-status").textContent = copied ? "Copied to clipboard." : "The link is ready above. Select it to copy manually.";
+      document.getElementById("share-status").className = `share-status ${copied ? "" : "is-error"}`;
+      hide("selection-backdrop");
+      show("share-backdrop");
+    }
+
+    function showTutorial() { show("tutorial-backdrop"); }
+    function dismissTutorial() { localStorage.setItem(TUTORIAL_KEY, "seen"); hide("tutorial-backdrop"); }
+
+    function bindCatalog() {
+      const search = document.getElementById("search");
+      const category = document.getElementById("category");
+      search.addEventListener("input", renderResults);
+      document.getElementById("clear-search").addEventListener("click", () => { search.value = ""; renderResults(); search.focus(); });
+      category.addEventListener("change", renderResults);
+      document.querySelectorAll("[data-currency]").forEach((button) => button.addEventListener("click", () => { currency = button.dataset.currency; document.querySelectorAll("[data-currency]").forEach((item) => item.classList.toggle("is-active", item === button)); renderResults(); }));
+      document.querySelectorAll("[data-view]").forEach((button) => button.addEventListener("click", () => { viewMode = button.dataset.view; document.querySelectorAll("[data-view]").forEach((item) => item.classList.toggle("is-active", item === button)); renderResults(); }));
+      document.getElementById("results").addEventListener("click", (event) => { const select = event.target.closest("[data-select]"); if (select) { event.stopPropagation(); toggleSelection(select.dataset.select); return; } const detail = event.target.closest("[data-detail]"); if (detail) openDetail(detail.dataset.detail); });
+      document.getElementById("selection-bar").addEventListener("click", (event) => { if (event.target.closest("#review-selection")) openReview(); if (event.target.closest("#create-share-link")) createShareLink(); if (event.target.closest("#clear-selection")) { saveSelectedIds([]); renderResults(); renderSelectionBar(); } });
+      document.getElementById("selected-product-list").addEventListener("click", (event) => { const remove = event.target.closest("[data-remove]"); if (remove) { toggleSelection(remove.dataset.remove); openReview(); } });
+      document.getElementById("detail-select").addEventListener("click", () => { toggleSelection(document.getElementById("detail-select").dataset.selectDetail); openDetail(document.getElementById("detail-select").dataset.selectDetail); });
+      document.getElementById("copy-share-link").addEventListener("click", async () => { const copied = await copyLink(document.getElementById("share-link").value); document.getElementById("share-status").textContent = copied ? "Copied to clipboard." : "Select the link above to copy manually."; });
+      document.getElementById("guide-link").addEventListener("click", showTutorial);
+      document.querySelectorAll("[data-close]").forEach((button) => button.addEventListener("click", () => { if (button.dataset.close === "tutorial") dismissTutorial(); else closeDialogs(); }));
+      ["detail-backdrop","selection-backdrop","share-backdrop","tutorial-backdrop"].forEach((id) => document.getElementById(id).addEventListener("mousedown", (event) => { if (event.target === event.currentTarget) { if (id === "tutorial-backdrop") dismissTutorial(); else hide(id); } }));
+      document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeDialogs(); });
+      if (localStorage.getItem(TUTORIAL_KEY) !== "seen") showTutorial();
+      renderResults();
+      renderSelectionBar();
+    }
+
+    function catalogMarkup() {
+      const categories = [...new Set(products.map((product) => product.category))].sort();
+      return `<div class="catalog-shell"><header class="catalog-header"><a class="brand-lockup" href="./#top" aria-label="SHANLE product catalog"><span class="brand-mark">SL</span><span><strong>SHANLE</strong><small>SHANLE Online Product List.</small></span></a><div class="header-actions"><a class="download-link" href="./downloads/SHANLE-Product-Catalog-No-Price.pdf" download="SHANLE-Product-Catalog-No-Price.pdf" aria-label="Download price-free PDF catalog">Download catalog</a><a class="about-link" href="./about/index.html">About SHANLE</a><button id="guide-link" class="guide-link" type="button">How it works</button></div></header><main id="top"><section class="catalog-intro" aria-labelledby="catalog-title"><div><p class="eyebrow">TREND COLLECTIONS · CREATIVE DESIGN</p><h1 id="catalog-title">SHANLE - YOUR TRUSTED STICKER PARTNER</h1><p class="intro-copy">Choose the products you want to discuss, then send one clean link to your team or customer.</p></div><div class="catalog-stats" aria-label="Catalog summary"><div><strong>${products.length}</strong><span>products</span></div><div><strong>${categories.length}</strong><span>categories</span></div><div><strong>UPDATE</strong><span>25 Dec, 2026</span></div></div></section><p class="quote-note">Displayed prices are from the 10 October 2026 wholesale quotation, exclude freight, and are subject to reconfirmation. Ask us for a quote where no price is shown. CNY is the source currency. Converted prices are for reference.</p><section class="catalog-controls" aria-label="Catalog controls"><label class="search-field"><span class="search-symbol" aria-hidden="true">⌕</span><span class="sr-only">Search products</span><input id="search" placeholder="Search name, Item No., or Barcode" type="search"><button id="clear-search" class="icon-button" type="button" aria-label="Clear search" title="Clear search" hidden>×</button></label><label class="category-field"><span class="sr-only">Filter by category</span><select id="category"><option>All categories</option>${categories.map((item) => `<option>${escapeHtml(item)}</option>`).join("")}</select></label><div class="control-divider" aria-hidden="true"></div><div class="segmented-control" aria-label="Currency"><button data-currency="USD" class="is-active" type="button">USD</button><button data-currency="CNY" type="button">CNY</button><button data-currency="IDR" type="button">IDR</button></div><div class="view-toggle" aria-label="View mode"><button data-view="gallery" class="is-active" type="button" aria-label="Gallery view" title="Gallery view">▦</button><button data-view="list" type="button" aria-label="List view" title="List view">☷</button></div></section><section class="product-section" aria-live="polite"><div class="section-heading"><div><p class="eyebrow">STICKER COLLECTION</p><h2 id="collection-title">All products</h2></div><span class="result-count" id="result-count">Showing ${products.length} of ${products.length}</span></div><div id="results" class="product-results gallery-view"></div><div id="empty-state" class="empty-state" hidden><strong>No products found</strong><span>Try another search term or category.</span></div></section></main><aside id="selection-bar" class="selection-bar" hidden aria-label="Selection actions"><div class="selection-summary"><span id="selection-count" class="selection-count">0</span><span><strong id="selection-label">products selected</strong><small>Ready to share with your team</small></span></div><div class="selection-actions"><button id="review-selection" class="secondary-button" type="button">Review selection</button><button id="create-share-link" class="primary-button" type="button">Create share link</button><button id="clear-selection" class="clear-selection" type="button">Clear</button></div></aside><div id="detail-backdrop" class="detail-backdrop" hidden role="presentation"><section class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="detail-title"><button class="dialog-close icon-button" type="button" data-close="detail" aria-label="Close product details" title="Close">×</button><div class="detail-image-wrap"><img id="detail-image" alt=""></div><div class="detail-content"><p class="eyebrow" id="detail-category"></p><h2 id="detail-title"></h2><p id="detail-name-zh" class="source-name"></p><p class="detail-price"><span id="detail-price"></span> <small>Wholesale</small></p><dl class="detail-facts"><div><dt>Item No.</dt><dd id="detail-item"></dd></div><div><dt>Barcode</dt><dd id="detail-barcode"></dd></div><div><dt>Inner pack</dt><dd id="detail-spec"></dd></div><div><dt>Material</dt><dd id="detail-material"></dd></div><div><dt>Carton</dt><dd id="detail-carton"></dd></div><div><dt>Styles</dt><dd id="detail-styles"></dd></div><div><dt>Product size</dt><dd id="detail-size"></dd></div><div><dt>Carton size</dt><dd id="detail-carton-size"></dd></div></dl><button id="detail-select" class="primary-button detail-select-button" type="button"></button></div></section></div><div id="selection-backdrop" class="selection-backdrop" hidden role="presentation"><section class="selection-dialog" role="dialog" aria-modal="true" aria-labelledby="selection-title"><button class="dialog-close icon-button" type="button" data-close="selection" aria-label="Close selection review" title="Close">×</button><p class="eyebrow">Selection review</p><h2 id="selection-title"></h2><p class="selection-dialog-copy">Remove anything you do not want to include, then create one link to share this selection.</p><div id="selected-product-list" class="selected-product-list"></div><div class="dialog-actions"><button class="secondary-button" type="button" data-close="selection">Keep browsing</button><button class="primary-button" type="button" onclick="createShareLink()">Create share link</button></div></section></div><div id="share-backdrop" class="share-backdrop" hidden role="presentation"><section class="share-dialog" role="dialog" aria-modal="true" aria-labelledby="share-title"><button class="dialog-close icon-button" type="button" data-close="share" aria-label="Close share dialog" title="Close">×</button><p class="eyebrow">Selection link ready</p><h2 id="share-title"></h2><p>Anyone with this link can open the same selection and see the product details.</p><label class="share-link-field"><span class="sr-only">Selection share link</span><input id="share-link" readonly></label><div class="share-dialog-actions"><button id="copy-share-link" class="primary-button" type="button">Copy link</button><a id="open-share-link" class="secondary-button" href="#">Open selection</a></div><p id="share-status" class="share-status" aria-live="polite">Your shareable selection link is ready.</p></section></div><div id="tutorial-backdrop" class="tutorial-backdrop" hidden role="presentation"><section class="tutorial-dialog" role="dialog" aria-modal="true" aria-labelledby="tutorial-title"><button class="dialog-close icon-button" type="button" data-close="tutorial" aria-label="Close tutorial" title="Close">×</button><p class="eyebrow">Multi-select edition</p><h2 id="tutorial-title">Pick a collection together.</h2><p class="tutorial-intro">Choose the products you want to discuss, then send one clean link to your team or back to us.</p><ol class="tutorial-steps"><li><span>01</span><div><strong>Select items</strong><small>Tap the round check button on any product card.</small></div></li><li><span>02</span><div><strong>Review your picks</strong><small>Use the selection bar at the bottom to remove or confirm items.</small></div></li><li><span>03</span><div><strong>Create one link</strong><small>Copy the share link and send it back to us.</small></div></li></ol><button class="primary-button tutorial-start" type="button" data-close="tutorial">Start selecting</button></section></div></div>`;
+    }
+
+    function addBrandStory() {
+      const shell = document.querySelector(".catalog-shell");
+      if (!shell) return;
+      const brandSmall = shell.querySelector(".brand-lockup small");
+      if (brandSmall) brandSmall.textContent = "SHANLE Online Product List.";
+      const intro = shell.querySelector(".catalog-intro");
+      if (intro) {
+        const introEyebrow = intro.querySelector(".eyebrow");
+        const introTitle = intro.querySelector("#catalog-title");
+        const introCopy = intro.querySelector(".intro-copy");
+        if (introEyebrow) introEyebrow.textContent = "TREND COLLECTIONS · CREATIVE DESIGN";
+        if (introTitle) introTitle.textContent = "SHANLE - YOUR TRUSTED STICKER PARTNER";
+        if (introCopy) introCopy.textContent = "Choose the products you want to discuss, then send one clean link to your team or customer.";
+      }
+      const collectionEyebrow = shell.querySelector(".product-section .section-heading .eyebrow");
+      if (collectionEyebrow) collectionEyebrow.textContent = "STICKER COLLECTION";
+      shell.insertAdjacentHTML("beforeend", `<footer class="catalog-footer"><div class="catalog-footer-inner"><div class="footer-brand-lines"><p>Guangzhou Jhteam Import and Export Co., Ltd</p><p>Professional Sticker Solutions to Grow Your Business</p><p>WHOLESALE · DISTRIBUTION·CUSTOMIZATION · OEM/ODM</p></div><div class="footer-contact-grid"><div class="footer-contact-column"><p class="footer-contact-title">Contact</p><a href="https://wa.me/8617322212457">WhatsApp: +86 17322212457</a><a href="tel:+8618926276221">Mobile/Wechat: +86-18926276221</a><a href="mailto:shanle@jhteam.cn">Email: shanle@jhteam.cn</a><a href="tel:+862081388198">TEL/FAX: +86-20-81388198</a><a href="http://www.en.shanle.com.cn">http://www.en.shanle.com.cn</a></div><div class="footer-contact-column"><p class="footer-contact-title">Guangzhou Jhteam Import and Export Co., Ltd</p><address>China Headquarter: 19/F, Zhongyong Building,<br>No.99 Changdi Road, Yuexiu District,<br>Guangzhou, Guangdong, China 510120</address></div></div></div></footer>`);
+      const visuals = [
+        `<span class="tutorial-visual tutorial-visual-select" aria-hidden="true"><span class="mini-selection-card"><span class="mini-selection-art">✦</span><span class="mini-check">✓</span></span><span class="mini-selection-card"><span class="mini-selection-art">♡</span><span class="mini-check">✓</span></span></span>`,
+        `<span class="tutorial-visual tutorial-visual-review" aria-hidden="true"><span class="mini-review-tray"><span>2 selected</span><strong>Review</strong><b>✓</b></span></span>`,
+        `<span class="tutorial-visual tutorial-visual-share" aria-hidden="true"><span class="mini-share-card"><span>shanle / select</span><strong>↗</strong><small>link ready</small></span></span>`,
+      ];
+      document.querySelectorAll(".tutorial-steps li").forEach((item, index) => {
+        item.children[0].className = "tutorial-number";
+        item.children[0].insertAdjacentHTML("afterend", visuals[index]);
+      });
+    }
+
+    function renderCatalog() { app.innerHTML = catalogMarkup(); addBrandStory(); bindCatalog(); document.getElementById("open-share-link").addEventListener("click", (event) => { const link = document.getElementById("share-link").value; if (link) event.currentTarget.href = link; }); }
+
+    function sharedProductCard(product, index) {
+      return `<article class="shared-product-card"><div class="shared-product-image"><img src="${escapeHtml(imageUrl(product))}" alt="${escapeHtml(product.name)}" loading="${index < 4 ? "eager" : "lazy"}"></div><div class="shared-product-body"><div class="shared-product-heading"><p class="product-category">${escapeHtml(product.category)}</p><h2>${escapeHtml(product.name)}</h2><p class="source-name">${escapeHtml(product.nameZh || "")}</p></div><p class="shared-product-price"><span data-shared-price="${escapeHtml(product.uid)}">${escapeHtml(formatPrice(product))}</span> <span>Wholesale</span></p><dl class="shared-product-facts"><div><dt>Item No.</dt><dd>${escapeHtml(product.itemNo || "—")}</dd></div><div><dt>Barcode</dt><dd>${escapeHtml(product.barcode)}</dd></div><div><dt>Inner pack</dt><dd>${product.spec ? `${escapeHtml(product.spec)} pcs / inner pack` : "—"}</dd></div><div><dt>Carton</dt><dd>${product.pcsPerCarton ? `${escapeHtml(product.pcsPerCarton)} pcs` : "—"}</dd></div></dl></div></article>`;
+    }
+
+    function renderSharedSelection() {
+      const token = new URLSearchParams(window.location.search).get("selection") || "";
+      const selected = decodeSelectionToken(token).map((id) => productById().get(id)).filter(Boolean);
+      if (!selected.length) { app.innerHTML = `<div class="shared-selection-shell"><header class="shared-header"><a class="brand-lockup" href="./"><span class="brand-mark">SL</span><span><strong>SHANLE</strong><small>PRODUCT CATALOG</small></span></a><a class="back-to-catalog" href="./">Back to catalog ↗</a></header><main class="shared-selection-main"><section class="shared-empty-state"><p class="eyebrow">Selection unavailable</p><h1>This link has no active products.</h1><p>The selection may be empty or some products may have been removed from the catalog.</p><a class="primary-button" href="./">Browse catalog</a></section></main></div>`; return; }
+      app.innerHTML = `<div class="shared-selection-shell"><header class="shared-header"><a class="brand-lockup" href="./"><span class="brand-mark">SL</span><span><strong>SHANLE</strong><small>PRODUCT CATALOG</small></span></a><a class="back-to-catalog" href="./">Back to catalog ↗</a></header><main class="shared-selection-main"><section class="shared-selection-hero"><div><p class="eyebrow">Shared selection</p><h1>A collection worth discussing.</h1><p class="shared-selection-copy">This SHANLE selection was prepared for your review. Save the link so everyone can refer to the same products.</p></div><div class="shared-selection-meta"><strong>${selected.length}</strong><span>${selected.length === 1 ? "selected item" : "selected items"}</span></div></section><p class="quote-note">Displayed prices are from the 10 October 2026 wholesale quotation, exclude freight, and are subject to reconfirmation. Ask us for a quote where no price is shown. CNY is the source currency. Converted prices are for reference.</p><section class="shared-selection-controls"><span>Wholesale · Freight excluded</span><div class="segmented-control" aria-label="Currency"><button data-shared-currency="USD" class="is-active" type="button">USD</button><button data-shared-currency="CNY" type="button">CNY</button><button data-shared-currency="IDR" type="button">IDR</button></div><div class="view-toggle" aria-label="View mode"><button data-shared-view="gallery" class="is-active" type="button" aria-label="Gallery view" aria-pressed="true" title="Gallery view">▦</button><button data-shared-view="list" type="button" aria-label="List view" aria-pressed="false" title="List view">☷</button></div><button id="copy-current-link" class="secondary-button" type="button">Copy link</button></section><section id="shared-product-grid" class="shared-product-grid shared-gallery-view" aria-label="Selected products">${selected.map(sharedProductCard).join("")}</section></main></div>`;
+      document.querySelectorAll("[data-shared-currency]").forEach((button) => button.addEventListener("click", () => { currency = button.dataset.sharedCurrency; document.querySelectorAll("[data-shared-currency]").forEach((item) => item.classList.toggle("is-active", item === button)); selected.forEach((product) => { const price = document.querySelector(`[data-shared-price="${product.uid}"]`); if (price) price.textContent = formatPrice(product); }); }));
+      document.querySelectorAll("[data-shared-view]").forEach((button) => button.addEventListener("click", () => {
+        const listView = button.dataset.sharedView === "list";
+        const grid = document.getElementById("shared-product-grid");
+        grid.classList.toggle("shared-list-view", listView);
+        grid.classList.toggle("shared-gallery-view", !listView);
+        document.querySelectorAll("[data-shared-view]").forEach((item) => {
+          const active = item === button;
+          item.classList.toggle("is-active", active);
+          item.setAttribute("aria-pressed", String(active));
+        });
+      }));
+      document.getElementById("copy-current-link").addEventListener("click", async () => { const copied = await copyLink(window.location.href); document.getElementById("copy-current-link").textContent = copied ? "Link copied" : "Select URL to copy"; });
+    }
+
+    Promise.all(["./products.json", "./legacy-products.json"].map((url) => fetch(url, {cache:"no-store"}).then((response) => { if (!response.ok) throw new Error("catalog unavailable"); return response.json(); }))).then(([data, legacy]) => { products = data; legacyProducts = legacy; if (new URLSearchParams(window.location.search).has("selection")) renderSharedSelection(); else renderCatalog(); }).catch(() => { app.innerHTML = `<main class="shared-selection-main"><div class="shared-empty-state"><p class="eyebrow">Catalog unavailable</p><h1>The collection could not be loaded.</h1><p>Please try refreshing this page.</p></div></main>`; });
+  </script>
+<script>window.ShanlePricing.onChange(() => {
+  if (!products.length) return;
+  if (new URLSearchParams(window.location.search).has("selection")) renderSharedSelection();
+  else {
+    renderResults();
+    const detail=document.getElementById('detail-backdrop');
+    if(detail&&!detail.hidden){const button=document.getElementById('detail-select');if(button?.dataset.selectDetail)openDetail(button.dataset.selectDetail);}
+  }
+});</script></body>
+</html>

@@ -1,0 +1,806 @@
+<!doctype html>
+<html data-pricing-document="true" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About SHANLE · Brand Manual 2026</title>
+  <style>
+    :root {
+      --blue: #58B5D4; --pale-blue: #A8D8E8; --pink: #F0B5B9;
+      --pale-pink: #F6D8D8; --ink: #4A4A4A; --muted: #7A7A7A;
+      --panel: #FAF8F7; --line: #ebc3c4;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #f1eeee; color: var(--ink); font: 16px/1.6 Arial, Helvetica, sans-serif; }
+    a { color: inherit; }
+    .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.94); backdrop-filter: blur(12px); border-bottom: 1px solid #eadada; }
+    .site-header-inner { max-width: 1180px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: .12em; color: var(--blue); white-space: nowrap; }
+    nav { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: thin; }
+    nav a { text-decoration: none; color: var(--muted); font-size: 12px; white-space: nowrap; padding: 4px 7px; border-radius: 999px; }
+    nav a:hover { background: var(--pale-pink); color: var(--ink); }
+    .intro-note { max-width: 1180px; margin: 22px auto 0; padding: 16px 20px; background: #fff; border-left: 5px solid var(--blue); box-shadow: 0 8px 24px rgba(74,74,74,.07); }
+    .intro-note strong { color: var(--blue); }
+    main { max-width: 1180px; margin: 0 auto; padding: 0 20px 50px; }
+    .manual-page { position: relative; min-height: 690px; margin: 24px 0; padding: 34px 42px 42px; background: #fff; overflow: hidden; box-shadow: 0 12px 35px rgba(58,45,45,.09); scroll-margin-top: 82px; }
+    .manual-page::after { content: ""; position: absolute; width: 290px; height: 290px; right: -110px; bottom: -120px; border: 46px solid var(--pale-blue); border-radius: 50%; opacity: .45; pointer-events: none; }
+    .page-topline { display: flex; justify-content: space-between; color: var(--blue); letter-spacing: .16em; font-size: 11px; font-weight: 800; text-transform: uppercase; border-top: 4px solid var(--pink); padding-top: 10px; }
+    .page-heading { display: flex; align-items: end; gap: 22px; border-bottom: 1px solid var(--line); padding: 25px 0 18px; }
+    .page-heading h2 { margin: 0; font-size: clamp(27px, 3.8vw, 46px); line-height: 1.05; color: var(--blue); letter-spacing: -.02em; }
+    .page-heading p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+    .page-content { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(330px, .92fr); gap: 34px; padding-top: 26px; }
+    .translation p { margin: 0 0 15px; }
+    .translation ul { margin: 14px 0 20px; padding-left: 21px; }
+    .translation li { margin: 8px 0; }
+    .visual { margin: 0; padding: 12px; background: var(--panel); border: 1px solid #eadede; align-self: start; }
+    .visual img { display: block; width: 100%; height: auto; }
+    figcaption { color: var(--muted); font-size: 12px; line-height: 1.45; padding-top: 9px; }
+    .metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 22px; }
+    .metric { min-height: 82px; padding: 14px 16px; background: var(--blue); color: #fff; border-radius: 16px; display: flex; flex-direction: column; justify-content: center; }
+    .metric:nth-child(even) { background: var(--pink); }
+    .metric strong { font-size: 26px; line-height: 1; }
+    .metric span { margin-top: 6px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+    .products { display: grid; gap: 14px; }
+    .product-card { border: 1px solid #e8d6d6; border-radius: 16px; padding: 16px; background: #fffafa; }
+    .product-code { color: var(--blue); font-size: 12px; font-weight: 800; letter-spacing: .1em; }
+    .product-card h3 { margin: 4px 0 10px; font-size: 20px; line-height: 1.2; }
+    dl { margin: 0; }
+    .product-card dl > div, .contact-list > div { display: grid; grid-template-columns: 115px 1fr; gap: 10px; border-top: 1px solid #eadede; padding: 7px 0; }
+    dt { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+    dd { margin: 0; }
+    .keywords, .highlight, .tagline { color: var(--blue); font-weight: 800; }
+    .highlight { padding: 13px 15px; background: var(--pale-pink); border-radius: 12px; }
+    .cover, .cover-pink { min-height: 540px; display: flex; align-items: stretch; padding: 0; background: var(--blue); color: white; }
+    .cover-pink { background: #efc2c3; }
+    .cover::before, .cover-pink::before { content: ""; position: absolute; width: 350px; height: 350px; right: -60px; bottom: -110px; border: 70px solid rgba(210,238,246,.55); border-radius: 45% 55% 50% 50%; transform: rotate(-31deg); }
+    .cover-pink::before { border-color: rgba(219,143,149,.35); }
+    .cover-inner { position: relative; z-index: 1; width: 100%; padding: 62px; display: flex; flex-direction: column; }
+    .cover-tagline { margin: 0 0 24px; font-size: 24px; font-weight: 700; }
+    .cover h1 { max-width: 640px; margin: 0; font-size: clamp(60px, 12vw, 135px); line-height: .86; letter-spacing: -.06em; }
+    .cover-label { margin-top: auto; font-size: 15px; text-transform: uppercase; letter-spacing: .18em; }
+    .bunny-mark { align-self: end; margin-top: 30px; font-size: 28px; font-weight: 800; letter-spacing: .18em; }
+    .ip-collage .page-content, .gallery .page-content { grid-template-columns: 1fr; }
+    .ip-collage .visual, .gallery .visual { max-width: 920px; margin: 0 auto; width: 100%; }
+    .ip-collage .translation, .gallery .translation { max-width: 920px; margin: 0 auto; width: 100%; }
+    .contact { background: var(--blue); color: #fff; }
+    .contact::after { border-color: rgba(210,238,246,.55); }
+    .contact .page-topline, .contact .page-heading { color: #fff; border-color: rgba(255,255,255,.55); }
+    .contact .page-heading h2, .contact .page-heading p, .contact dt, .contact .tagline { color: #fff; }
+    .contact-list > div { border-color: rgba(255,255,255,.35); }
+    @media (max-width: 820px) {
+      .site-header-inner { display: block; } .brand { display: block; margin-bottom: 8px; }
+      .manual-page { padding: 26px 22px 30px; min-height: auto; }
+      .page-content { grid-template-columns: 1fr; } .visual { order: -1; }
+      .cover-inner { padding: 34px; min-height: 540px; } .cover h1 { font-size: 72px; }
+      .product-card dl > div, .contact-list > div { grid-template-columns: 105px 1fr; }
+    }
+    @media print {
+      body { background: #fff; } .site-header, .intro-note { display: none; } main { max-width: none; padding: 0; }
+      .manual-page { box-shadow: none; page-break-after: always; margin: 0; min-height: 100vh; }
+    }
+  </style>
+<link rel="stylesheet" href="../regional-pricing.css"><script src="../regional-pricing.js"></script></head>
+<body>
+  <header class="site-header"><div class="site-header-inner"><div class="brand">SHANLE / 2026</div><nav><a href="#page-03">03 About Shanle</a><a href="#page-04">04 Professional Team</a><a href="#page-05">05 Safety and Quality Certification</a><a href="#page-06">06 High-Quality Testing Certification</a><a href="#page-07">07 Internationally Recognized IP</a><a href="#page-08">08 Brand IP</a><a href="#page-09">09 Selected IP Applications</a><a href="#page-10">10 Popular Products</a><a href="#page-11">11 3D Embossed Fun Stickers</a><a href="#page-12">12 Kawaii 3D Embossed Flocking Stickers</a><a href="#page-13">13 3D Embossed Shaker Charm Stickers</a><a href="#page-14">14 Cute Butt Moving Eye Stickers</a><a href="#page-15">15 Hello Kitty Foam Stickers</a><a href="#page-16">16 Crystal and Oil-Filled Stickers</a><a href="#page-17">17 Zootopia 2 Candy Crystal Stickers</a><a href="#page-18">18 Mickey &amp; Friends Water-Reveal Activity Book</a><a href="#page-19">19 Shanle Town Scene Stickers 2.0</a><a href="#page-20">20 Kuromi Dress-Up Stickers</a><a href="#page-21">21 Colorful Marble and Crystal-Sealed Candy Stickers</a><a href="#page-22">22 Sweetheart Beaded-Chain Handbag Stickers</a><a href="#page-23">23 Glass Window Lattice Stickers</a><a href="#page-24">24 Decorative Nail Stickers and Coloring Book</a><a href="#page-25">25 6-in-1 Cute Friends Bubble Dot Stickers</a><a href="#page-26">26 Shanle Puzzle Jelly Stickers</a><a href="#page-27">27 Shanle Bunny Transfer Stickers</a><a href="#page-28">28 Exhibition Events and Offline Consumption Scenarios</a><a href="#page-29">29 Exhibition Events and Offline Consumption Scenarios</a><a href="#page-30">30 Supermarket Displays</a><a href="#page-31">31 Supermarket Displays</a><a href="#page-32">32 Our Sales Channels</a><a href="#page-33">33 Contact</a></nav></div></header>
+  <main>
+        <section class="manual-page cover" id="page-01">
+          <div class="cover-inner">
+            <p class="cover-tagline">Shanle, creating happiness for children.</p>
+            <h1>WISDOM CHILDHOOD</h1>
+            <p class="cover-label">Shanle Brand Manual 2026</p>
+            <div class="bunny-mark" aria-hidden="true">SHANLE</div>
+          </div>
+        </section>
+        
+
+        <section class="manual-page cover-pink" id="page-02">
+          <div class="cover-inner">
+            <p class="cover-tagline">Shanle, creating happiness for children.</p>
+            <h1>WISDOM CHILDHOOD</h1>
+            <p class="cover-label">Shanle Brand Manual 2026</p>
+            <div class="bunny-mark" aria-hidden="true">SHANLE</div>
+          </div>
+        </section>
+        
+
+    <section class="manual-page about" id="page-03">
+      <div class="page-topline"><span>ABOUT SHANLE</span><span>Page 03</span></div>
+      <div class="page-heading">
+        <div><h2>About Shanle</h2><p>A trusted sticker and children&#x27;s creative-product manufacturer.</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="metrics"><div class="metric"><strong>1999</strong><span>Established</span></div><div class="metric"><strong>236</strong><span>Employees</span></div><div class="metric"><strong>200,000</strong><span>Stickers produced daily</span></div><div class="metric"><strong>50M+</strong><span>Users worldwide</span></div><div class="metric"><strong>40,000+</strong><span>Supermarkets and convenience stores</span></div></div><p>Since its establishment in 1999, Guangzhou JHTeam Trading Co., Ltd. has grown through more than twenty years of development into an accomplished sticker manufacturer with advanced production equipment.</p><p>The business has expanded from single-sticker printing and processing into the research and development, professional design, and production of children&#x27;s toys and stationery products. Its portfolio includes educational stickers, children&#x27;s DIY educational sticker sets, girls&#x27; lifestyle stickers, sticker books, and related products. The company also operates its own brand, SHANLE.</p><p>The factory employs 236 people and has a daily production capacity of 200,000 stickers. Key overseas sales regions include Brazil, Vietnam, Thailand, and Indonesia. Shanle has cooperated with the Brazilian company KALUNGA for many years.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-03.jpg" alt="English translation visual reference for page 3" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page standard" id="page-04">
+      <div class="page-topline"><span>01</span><span>Page 04</span></div>
+      <div class="page-heading">
+        <div><h2>Professional Team</h2><p>Independently Designed and Developed</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>The company combines strong production and R&amp;D capabilities with rigorous quality control. Through continuous practice and accumulation, it has cultivated a passionate, capable, experienced, and innovative design service team.</p><p>Shanle independently designs its products and has applied for more than 120 work copyright certificates.</p><ul><li>Independent product design and development</li><li>Experienced design service team</li><li>More than 120 work copyright applications</li></ul></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-04.jpg" alt="English translation visual reference for page 4" loading="lazy">
+          <figcaption>Copyright registration certificates and original design records are retained as visual references.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page standard" id="page-05">
+      <div class="page-topline"><span>02</span><span>Page 05</span></div>
+      <div class="page-heading">
+        <div><h2>Safety and Quality Certification</h2><p>Responsible manufacturing and ethical trade review</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>Shanle maintains a safety- and quality-focused production system and participates in third-party ethical trade audits.</p><p>The source page presents a SMETA Members Ethical Trade Audit Report, Version 6.1, covering site details, labor standards, health and safety, environmental assessment, and business ethics.</p><ul><li>SMETA Members Ethical Trade Audit Report</li><li>Version 6.1</li><li>Third-party review materials shown in the original manual</li></ul></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-05.jpg" alt="English translation visual reference for page 5" loading="lazy">
+          <figcaption>SMETA audit report pages retained as visual references.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page standard" id="page-06">
+      <div class="page-topline"><span>03</span><span>Page 06</span></div>
+      <div class="page-heading">
+        <div><h2>High-Quality Testing Certification</h2><p>3C certification and product testing</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>With 3C certification, we make products with the care of parents.</p><p>The source page presents China Compulsory Certification documents, product testing reports, and a certificate of registration as evidence of product compliance and quality control.</p><ul><li>China Compulsory Certification (3C)</li><li>Product testing reports</li><li>Quality and registration documentation</li></ul></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-06.jpg" alt="English translation visual reference for page 6" loading="lazy">
+          <figcaption>Certification and testing documents retained as visual references.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page standard" id="page-07">
+      <div class="page-topline"><span>04</span><span>Page 07</span></div>
+      <div class="page-heading">
+        <div><h2>Internationally Recognized IP</h2><p>Official authorization</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>Shanle develops licensed products for internationally recognized character and entertainment properties. The source page displays a broad portfolio of authorized IP marks.</p><p>Selected properties shown include Peppa Pig, PAW Patrol, My Little Pony, Ultraman, Super Wings, Disney Princess, Frozen, Sofia the First, Toy Story, Cars, The Good Dinosaur, Planes, Spider-Man, Transformers, Hello Carbot, Mickey &amp; Friends, Lucky Cat, Disney, Marvel, Stitch, Sanrio, Kuromi, My Melody, Cinnamoroll, Hello Kitty, Pompompurin, Pochacco, Little Twin Stars, Marumofubiyori, Chiikawa, and other character properties.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-07.jpg" alt="English translation visual reference for page 7" loading="lazy">
+          <figcaption>Licensed IP marks shown in the original manual.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page ip" id="page-08">
+      <div class="page-topline"><span>BRAND IP</span><span>Page 08</span></div>
+      <div class="page-heading">
+        <div><h2>Brand IP</h2><p>Major popular IP</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>Shanle&#x27;s popular IP portfolio brings together recognizable character worlds and playful visual stories for children and families.</p><ul><li>Sanrio</li><li>My Little Pony</li><li>Egg Party</li><li>Disney</li></ul></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-08.jpg" alt="English translation visual reference for page 8" loading="lazy">
+          <figcaption>Selected brand IP artwork: Hello Kitty, My Little Pony, Egg Party, and Disney.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page ip-collage" id="page-09">
+      <div class="page-topline"><span>BRAND IP</span><span>Page 09</span></div>
+      <div class="page-heading">
+        <div><h2>Selected IP Applications</h2><p>A broad, colorful character portfolio</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>The collage presents licensed character applications across sticker themes, activity products, and visual merchandising. The English translation preserves the original character artwork and trademarks as visual references.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-09.jpg" alt="English translation visual reference for page 9" loading="lazy">
+          <figcaption>Selected licensed IP applications retained from the source manual.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product-intro" id="page-10">
+      <div class="page-topline"><span>05</span><span>Page 10</span></div>
+      <div class="page-heading">
+        <div><h2>Popular Products</h2><p>Product introductions</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">MP-X</div>
+              <h3>My Little Pony Sticker-Making Machine</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PET, epoxy resin, ABS</dd></div>
+                <div><dt>Size</dt><dd>15 x 27 cm</dd></div>
+                <div><dt>Specification</dt><dd>One set</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-10.jpg" alt="English translation visual reference for page 10" loading="lazy">
+          <figcaption>My Little Pony sticker-making machine and packaging visuals.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-11">
+      <div class="page-topline"><span>05</span><span>Page 11</span></div>
+      <div class="page-heading">
+        <div><h2>3D Embossed Fun Stickers</h2><p>SL-BBW 42 / 43 / 44 / 45</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BBW 42 / 43 / 44 / 45</div>
+              <h3>3D Embossed Fun Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-11.jpg" alt="English translation visual reference for page 11" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-12">
+      <div class="page-topline"><span>05</span><span>Page 12</span></div>
+      <div class="page-heading">
+        <div><h2>Kawaii 3D Embossed Flocking Stickers</h2><p>SL-BTE 01 / 02 / 03 / 04 / 05 / 06</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BTE 01-06</div>
+              <h3>Kawaii 3D Embossed Flocking Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-12.jpg" alt="English translation visual reference for page 12" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-13">
+      <div class="page-topline"><span>05</span><span>Page 13</span></div>
+      <div class="page-heading">
+        <div><h2>3D Embossed Shaker Charm Stickers</h2><p>SL-BSL 07 / 08 / 09 / 10 / 11 / 12</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BSL 07-12</div>
+              <h3>3D Embossed Shaker Charm Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, epoxy resin</dd></div>
+                <div><dt>Size</dt><dd>9 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-13.jpg" alt="English translation visual reference for page 13" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-14">
+      <div class="page-topline"><span>05</span><span>Page 14</span></div>
+      <div class="page-heading">
+        <div><h2>Cute Butt Moving Eye Stickers</h2><p>SL-BTH 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BTH 01-04</div>
+              <h3>Cute Butt Moving Eye Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, foam</dd></div>
+                <div><dt>Size</dt><dd>10 x 24 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Stress relief, relaxation, creativity</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-14.jpg" alt="English translation visual reference for page 14" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-15">
+      <div class="page-topline"><span>05</span><span>Page 15</span></div>
+      <div class="page-heading">
+        <div><h2>Hello Kitty Foam Stickers</h2><p>SL-BRE 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BRE 01-04</div>
+              <h3>Hello Kitty Foam Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, foam</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 22 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-15.jpg" alt="English translation visual reference for page 15" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-16">
+      <div class="page-topline"><span>05</span><span>Page 16</span></div>
+      <div class="page-heading">
+        <div><h2>Crystal and Oil-Filled Stickers</h2><p>My Melody and Lotso collections</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BAH 01-04</div>
+              <h3>My Melody Crystal Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, epoxy resin</dd></div>
+                <div><dt>Size</dt><dd>9 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            
+
+            <div class="product-card">
+              <div class="product-code">DIS-EX 01-04</div>
+              <h3>Lotso Oil-Filled Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, distilled water, glycerol</dd></div>
+                <div><dt>Size</dt><dd>9 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-16.jpg" alt="English translation visual reference for page 16" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-17">
+      <div class="page-topline"><span>05</span><span>Page 17</span></div>
+      <div class="page-heading">
+        <div><h2>Zootopia 2 Candy Crystal Stickers</h2><p>SL-BSF 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BSF 01-04</div>
+              <h3>Zootopia 2 Candy Crystal Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-17.jpg" alt="English translation visual reference for page 17" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-18">
+      <div class="page-topline"><span>05</span><span>Page 18</span></div>
+      <div class="page-heading">
+        <div><h2>Mickey &amp; Friends Water-Reveal Activity Book</h2><p>SL-BKK 01 / 02</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BKK 01-02</div>
+              <h3>Mickey &amp; Friends Water-Reveal Activity Book</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, coil binding</dd></div>
+                <div><dt>Size</dt><dd>19 x 21.5 cm</dd></div>
+                <div><dt>Specification</dt><dd>Activity book + water pen</dd></div>
+              </dl>
+              <p class="keywords">Learning, creative development</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-18.jpg" alt="English translation visual reference for page 18" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-19">
+      <div class="page-topline"><span>05</span><span>Page 19</span></div>
+      <div class="page-heading">
+        <div><h2>Shanle Town Scene Stickers 2.0</h2><p>SLL-XZ2 001 / 002 / 003 / 004</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SLL-XZ2 001-004</div>
+              <h3>Shanle Town Scene Stickers 2.0</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, flexible magnetic sheet</dd></div>
+                <div><dt>Size</dt><dd>18 x 21.5 cm</dd></div>
+                <div><dt>Specification</dt><dd>3 PVC sticker sheets + 1 scene cardstock sheet + 1 magnetic sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, 3D, DIY</p>
+            </div>
+            </div><p class="highlight">Four brand-new themes, rich in detail, with a high degree of creative freedom.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-19.jpg" alt="English translation visual reference for page 19" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-20">
+      <div class="page-topline"><span>05</span><span>Page 20</span></div>
+      <div class="page-heading">
+        <div><h2>Kuromi Dress-Up Stickers</h2><p>SL-AWE 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-AWE 01-04</div>
+              <h3>Kuromi Dress-Up Foam Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, foam</dd></div>
+                <div><dt>Size</dt><dd>10 x 26 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Learning, creative development</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-20.jpg" alt="English translation visual reference for page 20" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-21">
+      <div class="page-topline"><span>05</span><span>Page 21</span></div>
+      <div class="page-heading">
+        <div><h2>Colorful Marble and Crystal-Sealed Candy Stickers</h2><p>SL-BSX and SL-AQM collections</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BSX 01-04</div>
+              <h3>Colorful Marble Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            
+
+            <div class="product-card">
+              <div class="product-code">SL-AQM 01-06</div>
+              <h3>Crystal-Sealed Candy Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-21.jpg" alt="English translation visual reference for page 21" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-22">
+      <div class="page-topline"><span>05</span><span>Page 22</span></div>
+      <div class="page-heading">
+        <div><h2>Sweetheart Beaded-Chain Handbag Stickers</h2><p>SL-BHS 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BHS 01-04</div>
+              <h3>Sweetheart Beaded-Chain Handbag Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, foam</dd></div>
+                <div><dt>Size</dt><dd>10 x 14 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-22.jpg" alt="English translation visual reference for page 22" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-23">
+      <div class="page-topline"><span>05</span><span>Page 23</span></div>
+      <div class="page-heading">
+        <div><h2>Glass Window Lattice Stickers</h2><p>SL-BUE 01 / 02 / 03 / 04 / 05 / 06</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BUE 01-06</div>
+              <h3>Glass Window Lattice Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9.5 x 23 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-23.jpg" alt="English translation visual reference for page 23" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-24">
+      <div class="page-topline"><span>05</span><span>Page 24</span></div>
+      <div class="page-heading">
+        <div><h2>Decorative Nail Stickers and Coloring Book</h2><p>Qimengke collection</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BRQ 01-02</div>
+              <h3>Qimengke Decorative Nail Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, inorganic material</dd></div>
+                <div><dt>Size</dt><dd>12 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            
+
+            <div class="product-card">
+              <div class="product-code">SL-BSJ 01-02</div>
+              <h3>Qimengke Coloring Book</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, water-based color powder</dd></div>
+                <div><dt>Size</dt><dd>19 x 28 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single book</dd></div>
+              </dl>
+              <p class="keywords">Fun, creativity, colorfulness</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-24.jpg" alt="English translation visual reference for page 24" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-25">
+      <div class="page-topline"><span>05</span><span>Page 25</span></div>
+      <div class="page-heading">
+        <div><h2>6-in-1 Cute Friends Bubble Dot Stickers</h2><p>SL-BVH 01 / 02</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BVH 01-02</div>
+              <h3>6-in-1 Cute Friends Bubble Dot Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC, foam</dd></div>
+                <div><dt>Size</dt><dd>10 x 25 cm</dd></div>
+                <div><dt>Specification</dt><dd>2 sticker sheets</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-25.jpg" alt="English translation visual reference for page 25" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-26">
+      <div class="page-topline"><span>05</span><span>Page 26</span></div>
+      <div class="page-heading">
+        <div><h2>Shanle Puzzle Jelly Stickers</h2><p>SL-BRF 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BRF 01-04</div>
+              <h3>Shanle Puzzle Jelly Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>23.5 x 30.5 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Learning, creative development</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-26.jpg" alt="English translation visual reference for page 26" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page product" id="page-27">
+      <div class="page-topline"><span>05</span><span>Page 27</span></div>
+      <div class="page-heading">
+        <div><h2>Shanle Bunny Transfer Stickers</h2><p>SL-BST 01 / 02 / 03 / 04</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><div class="products">
+            <div class="product-card">
+              <div class="product-code">SL-BST 01-04</div>
+              <h3>Shanle Bunny Transfer Stickers</h3>
+              <dl>
+                <div><dt>Materials</dt><dd>Paper, self-adhesive PVC</dd></div>
+                <div><dt>Size</dt><dd>9 x 20 cm</dd></div>
+                <div><dt>Specification</dt><dd>A single sheet</dd></div>
+              </dl>
+              <p class="keywords">Decorate, accent, beautify</p>
+            </div>
+            </div></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-27.jpg" alt="English translation visual reference for page 27" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page gallery" id="page-28">
+      <div class="page-topline"><span>06</span><span>Page 28</span></div>
+      <div class="page-heading">
+        <div><h2>Exhibition Events and Offline Consumption Scenarios</h2><p>Shanghai exhibition</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>Brand booth, product wall, interactive display, and Shanle Lab concept-store visuals from the Shanghai exhibition.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-28.jpg" alt="English translation visual reference for page 28" loading="lazy">
+          <figcaption>Shanghai exhibition booth and Shanle Lab display.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page gallery" id="page-29">
+      <div class="page-topline"><span>06</span><span>Page 29</span></div>
+      <div class="page-heading">
+        <div><h2>Exhibition Events and Offline Consumption Scenarios</h2><p>Shanghai exhibition - booth and product presentation</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>The exhibition environment combines colorful product walls, display screens, sampling tables, and a branded Shanle Lab area.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-29.jpg" alt="English translation visual reference for page 29" loading="lazy">
+          <figcaption>Shanghai exhibition booth and product presentation.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page gallery" id="page-30">
+      <div class="page-topline"><span>06</span><span>Page 30</span></div>
+      <div class="page-heading">
+        <div><h2>Supermarket Displays</h2><p>Offline consumption scenarios</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>Shanle products are presented through branded end caps, floor displays, and in-store feature tables in supermarket environments.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-30.jpg" alt="English translation visual reference for page 30" loading="lazy">
+          <figcaption>Supermarket display examples.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page gallery" id="page-31">
+      <div class="page-topline"><span>06</span><span>Page 31</span></div>
+      <div class="page-heading">
+        <div><h2>Supermarket Displays</h2><p>Offline consumption scenarios</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>The displays show coordinated product assortments, character-led merchandising, and high-visibility shelf presentation.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-31.jpg" alt="English translation visual reference for page 31" loading="lazy">
+          <figcaption>Supermarket display examples.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page channels" id="page-32">
+      <div class="page-topline"><span>07</span><span>Page 32</span></div>
+      <div class="page-heading">
+        <div><h2>Our Sales Channels</h2><p>National supermarket and convenience-store coverage</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><p>The source map presents sales coverage across major cities and regions in mainland China, with additional channel presence in Hong Kong, Macau, and Taiwan.</p><p>Selected cities marked on the map include Urumqi, Harbin, Changchun, Shenyang, Hohhot, Beijing, Tianjin, Shijiazhuang, Taiyuan, Yinchuan, Xining, Lanzhou, Zhengzhou, Jinan, Xi&#x27;an, Hefei, Shanghai, Nanjing, Hangzhou, Wuhan, Chengdu, Chongqing, Kunming, Guiyang, Nanchang, Changsha, Fuzhou, Guangzhou, Xiamen, Hong Kong, Macau, Haikou, and Taipei.</p><ul><li>Selected channel partners shown: Vanguard, Yonghui Superstores, J J Supermarket, Jiarong Shopping Plaza, Lianhua Supermarket, New Huadu, Wumart, RT-Mart, Ren Ren Le, Dennis, 7-Eleven, Lawson, Meiyijia, FamilyMart, Suguo, Tianfu, Andeli, Xiangjiang General Store, Rainbow, Jia Hui General Merchandise, Heli Supermarket, Hubei Yashi Group, and Hema.</li></ul></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-32.jpg" alt="English translation visual reference for page 32" loading="lazy">
+          <figcaption>Sales coverage map and channel partner logos retained as visual references.</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+
+    <section class="manual-page contact" id="page-33">
+      <div class="page-topline"><span></span><span>Page 33</span></div>
+      <div class="page-heading">
+        <div><h2>Contact</h2><p>Guangzhou JHTeam Trading Co., Ltd.</p></div>
+      </div>
+      <div class="page-content">
+        <div class="translation"><dl class="contact-list"><div><dt>Address</dt><dd>19/F, Zhongyong Building, No. 99 Changi Road, Yuexiu District, Guangzhou, Guangdong, China 510120</dd></div><div><dt>Service hotline</dt><dd>020-81388198</dd></div><div><dt>Fax</dt><dd>020-81061933</dd></div><div><dt>Website</dt><dd>www.shanle.com.cn</dd></div><div><dt>Email</dt><dd>shanle@jhteam.cn</dd></div></dl><p class="tagline">Shanle, creating happiness for children.</p></div>
+        <figure class="visual">
+          <img src="assets/optimized/page-33.jpg" alt="English translation visual reference for page 33" loading="lazy">
+          <figcaption>Visual reference from the source page.</figcaption>
+        </figure>
+      </div>
+    </section>
+    </main>
+</body>
+</html>

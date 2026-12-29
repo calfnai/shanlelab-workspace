@@ -1131,6 +1131,16 @@
     ],
     "resources": [
       {
+        "title": "SHANLE 产品目录 · GitHub Pages",
+        "detail": "12 月 25 日货盘，539 条，含选款、分享和无价格 PDF。",
+        "href": "shanle-catalog/index.html"
+      },
+      {
+        "title": "SHANLE 产品目录 · Cloudflare Pages",
+        "detail": "12 月 25 日货盘的 Cloudflare 入口。",
+        "href": "https://shanle-product-catalog.pages.dev/"
+      },
+      {
         "title": "SHANLE 新品货盘 · 无价格 PDF 首页预览",
         "detail": "本地 45 页目录的首页，展示首批新品。",
         "href": "documents/overseas-progress/screens/shanle-dec25-local-pdf.webp"
