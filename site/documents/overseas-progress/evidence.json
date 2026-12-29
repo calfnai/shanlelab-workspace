@@ -179,6 +179,18 @@
       "sha256": "8d822cdd5a28d6eaacf3dd71080d05470de8c56a19dc463e254ba0bbed0c5c79",
       "kind": "desktop",
       "scope": "正式 GitHub Pages 的 SHANLE 539 条目录页面。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/shanle-47-page-catalog-preview.webp",
+      "url": "https://calfnai.github.io/shanlelab-workspace/shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf",
+      "capturedAt": "2026-12-29T14:12+08:00",
+      "dimensions": [
+        1221,
+        864
+      ],
+      "sha256": "d8058fb957e43a356b97dd766124ddfedc3aa5e35461ec2c0dc7ae335ac6a008",
+      "kind": "local-pdf",
+      "scope": "47 页无价格目录首页，发布文件的本地渲染。"
     }
   ],
   "pdfs": [

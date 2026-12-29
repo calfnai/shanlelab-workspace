@@ -1134,9 +1134,26 @@
         "body": "GitHub Pages 推荐，三地等权 0.80 秒，Cloudflare 2.05 秒。Vercel 已发布到原站，美国 0.34 秒，本次上海和北京探针 18 次连接超时。三个站的目录、图片及无价格 PDF 内容一致。北京探针访问 GitHub 和 Cloudflare 各有 2 次请求失败。",
         "source": "documents/overseas-progress/shanle-catalog-speed-20261229.json",
         "status": "三站已核验 · GitHub Pages 推荐"
+      },
+      {
+        "date": "2026-12-29",
+        "title": "SHANLE 无价格目录放大 24 条新品图",
+        "body": "新品区改为每页六条，共四页。图片显示高度约为上版的 1.95 倍，嵌入原图册图片避免额外下采样。目录共 539 条，47 页。线上 PDF 为 21.43 MiB。",
+        "source": "shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf",
+        "status": "大图版 PDF 已核对"
       }
     ],
     "resources": [
+      {
+        "title": "SHANLE 无价格目录 · 新品大图版（47 页）",
+        "detail": "前四页每页六条，展示 24 条新品。",
+        "href": "shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf"
+      },
+      {
+        "title": "SHANLE 新品大图版 · 首页预览",
+        "detail": "47 页无价格目录首页。",
+        "href": "documents/overseas-progress/screens/shanle-47-page-catalog-preview.webp"
+      },
       {
         "title": "SHANLE 产品目录 · GitHub Pages 推荐入口",
         "detail": "539 条。六城三轮测速，三地等权平均 0.80 秒。",
