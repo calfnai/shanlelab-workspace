@@ -7,7 +7,7 @@
   "conversation": "2ec10d3f",
   "conversationName": "SHANLE及SHANLE LAB产品列表与使用说明",
   "note": "这是持续维护项目，不以一次发布或一张图解标记完成。下方区分本轮线上可见、历史交付与尚待复核事项，所有截图和资源核对均注明日期。",
-  "currentFocus": "Lifestyle 按最新周边产品资料补充定价口径、EAN、规格与在售状态；Cloudflare 与 Vercel 均已上线验证。4款价格冲突、5个缺失EAN及新款图片／定制MOQ仍待补齐。",
+  "currentFocus": "定制流程页和英文单页 PDF 已完成预览。待确认对外信息后，再更新 Go 正式页。",
   "items": [
     {
       "file": "documents/onsite-selection-guide/preview.png",
@@ -477,12 +477,31 @@
       "label": "Lifestyle 最新产品资料 · Vercel 桌面",
       "status": "线上实拍 · 2026-11-21 · 待用户复核",
       "note": "原Vercel正式别名已更新；与Cloudflare发布数据逐字节一致，搜索、旧链接、导出和桌面／手机显示已回归。4款冲突批发价及缺失资料继续待确认。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
+      "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
+      "label": "定制流程 · 电脑完整预览",
+      "status": "预览已核验 · 待确认",
+      "note": "2026-12-30 电脑视口 1440 像素，展示四步流程、起订量和常见问题。 正式站仍为原版。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
+      "thumb": "documents/overseas-progress/screens/custom-guide-mobile.webp",
+      "label": "定制流程 · 手机首屏预览",
+      "status": "预览已核验 · 待确认",
+      "note": "2026-12-30 手机视口 390 像素，询价与单页 PDF 置于首屏。 正式站仍为原版。"
     }
   ],
   "links": [
     {
       "label": "go.shanle-lab.com · 海外品牌选择页",
       "href": "https://go.shanle-lab.com/",
+      "kind": "website"
+    },
+    {
+      "label": "定制流程 · 待确认预览",
+      "href": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
       "kind": "website"
     },
     {
@@ -513,9 +532,18 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-11-21T18:13+08:00",
-    "summary": "2026-11-21 本轮核对 Lifestyle：12条记录、11款在售、1款停产，补入7个EAN及产品规格；Cloudflare与Vercel均已上线并回归检查。4款冲突批发价保留待确认，缺失条码、图片与定制MOQ继续补齐。其他站点保留各自历史核对状态。",
+    "checkedAt": "2026-12-30T17:34+08:00",
+    "summary": "2026-12-30 核对定制流程预览及 PDF 下载。客户可填写需求并生成 WhatsApp 或邮件草稿。预览未替换正式页，未发送消息。其他目录保留各自核对日期。",
     "sites": [
+      {
+        "key": "go-customization-preview",
+        "title": "定制流程 · 预览版",
+        "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+        "status": "已检查 · 未替换正式页",
+        "summary": "先看定制流程和提交资料，再看两种贴纸的起订量与材质。现货选款另设入口。",
+        "image": 67,
+        "detail": "2026-12-30 检查 320 至 1440 像素的 14 种浏览器宽度、询价草稿、旧链接和 PDF 下载。二维码解码指向 Go 正式地址。"
+      },
       {
         "key": "cloudflare-hub",
         "title": "Cloudflare 海外 Hub",
@@ -635,6 +663,11 @@
       }
     ],
     "mobiles": [
+      {
+        "title": "定制流程 · 手机预览",
+        "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+        "image": 68
+      },
       {
         "title": "海外 Hub · 手机",
         "image": 9,
@@ -811,6 +844,13 @@
       }
     ],
     "tasks": [
+      {
+        "priority": "待确认",
+        "title": "确认定制页的对外信息",
+        "body": "核对起订量、报价展示方式、交期和联系渠道，再替换 Go 定制页。",
+        "status": "待业务确认",
+        "source": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/"
+      },
       {
         "priority": "先做",
         "title": "补齐 Lifestyle 待确认数据",
@@ -1162,9 +1202,21 @@
         "body": "老闪乐使用童趣商品图，SHANLE LAB 使用年轻向品牌图。内部链接集合启用访问验证，并从公开工作区下架。",
         "source": "documents/overseas-progress/go-route-map.md",
         "status": "线上已核验"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "定制流程页和英文单页 PDF 完成预览",
+        "body": "将客户询价、签约与文件确认、打样修改、生产发货整理为四步。预览与正式页分开核验，尚未对客户发送。",
+        "source": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+        "status": "预览已检查 · 待确认"
       }
     ],
     "resources": [
+      {
+        "title": "定制流程 · 英文 A4 单页预览",
+        "href": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/SHANLE-LAB-Customization.pdf",
+        "detail": "在线下载与本地文件一致。二维码指向正式站，预览尚未替换原页。"
+      },
       {
         "title": "海外站新旧路由对照",
         "detail": "2026-12-30 上线，包含 Go 正式地址、旧站地址及既有选款链接格式。",

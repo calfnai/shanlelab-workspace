@@ -191,6 +191,28 @@
       "sha256": "d8058fb957e43a356b97dd766124ddfedc3aa5e35461ec2c0dc7ae335ac6a008",
       "kind": "local-pdf",
       "scope": "47 页无价格目录首页，发布文件的本地渲染。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
+      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+      "capturedAt": "2026-12-30T17:33:09+08:00",
+      "dimensions": [
+        1440,
+        1934
+      ],
+      "sha256": "3c098dcbe8b372e9ed283d32c34c6ddcf9ea88ac24b19b79f0a32b0cd1dcf646",
+      "kind": "desktop"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
+      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+      "capturedAt": "2026-12-30T17:33:09+08:00",
+      "dimensions": [
+        390,
+        844
+      ],
+      "sha256": "b7d8c8d56fe4f47a7fe9b2108532a8317c124fc71689ad8ad4c33980b38016e7",
+      "kind": "mobile"
     }
   ],
   "pdfs": [
@@ -222,5 +244,34 @@
   "limits": [
     "截图和页面可见状态不等同全部交互验收。",
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
-  ]
+  ],
+  "customizationPreview": {
+    "checkedAt": "2026-12-30T17:34+08:00",
+    "status": "预览已核验，正式页未替换",
+    "productionUrl": "https://go.shanle-lab.com/lab/customization/",
+    "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
+    "files": {
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide.css": "cf8689ab015ef4d4d20853be0a86bb8cd758ec5e2ddeaf3bbd6cefda0bcdd8db",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/": "e09bab383f52890f843d698926225724279647390a7707260fa3746abbec90a7",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide-qr.svg": "839b57b4e7f9288f0ce82e87c93308a9cc0b0474686c84c4571ee46bd7e86fc1",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide.js": "29a130d6268939b2913bddf058291dae924bbae9355368735eda01deeedc7b4c",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/SHANLE-LAB-Customization.pdf": "e08c4e4adbab4df6f696b7b48bb789214f6b12a2eae7a7b814afe645edfaf145",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/artsticker/": "c04f907b087c689dd5a4f07111bd8a3bb9277213bef3ff47899f18b1150f6885",
+      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/popsticker/": "37d534b5937244ec7cf437b55d65f43b0a059f75808aa43e42c53933cd3168ed",
+      "https://go.shanle-lab.com/lab/customization/": "ebbae8dfcb6b2a11ea719094f495b352ebce94f2eb47f9695a460c04997df6e3"
+    },
+    "guide": {
+      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/SHANLE-LAB-Customization.pdf",
+      "pages": 1,
+      "bytes": 776075,
+      "qr": "https://go.shanle-lab.com/lab/customization/"
+    },
+    "checks": [
+      "浏览器 14 种宽度",
+      "邮件与 WhatsApp 草稿内容、复制逻辑和文件下载",
+      "原产品与材料锚点",
+      "正式页原文件一致"
+    ],
+    "scope": "未发送询价，未验证实机扫码或实物打印。"
+  }
 }
