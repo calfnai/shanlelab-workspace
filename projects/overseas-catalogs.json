@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。1440 像素宽，展开两款贴纸说明，查看包装分层和三种材质。"
+      "note": "2026-12-31 正式站截图。1440 像素宽，默认展开 PopSticker 包装说明与 ArtSticker 三种材质的定制报价。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -491,6 +491,13 @@
       "label": "定制流程 · 手机首屏",
       "status": "已发布并核验",
       "note": "2026-12-31 正式站截图。390 像素宽，首屏可直接发起 WhatsApp 对话或下载英文单页。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-art-materials.png",
+      "thumb": "documents/overseas-progress/screens/custom-art-materials.webp",
+      "label": "ArtSticker · 手机材质对比",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。每款产品图旁都有材质、定制参考单价和起订量。"
     }
   ],
   "links": [
@@ -532,17 +539,17 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T02:50+08:00",
-    "summary": "2026-12-31 已检查定制正式页、英文单页和旧网址。PopSticker 的包装与制作要求、ArtSticker 的三种材质都能在本页查看。其他目录保留各自核对日期。",
+    "checkedAt": "2026-12-31T03:11+08:00",
+    "summary": "2026-12-31 更新定制流程页和英文单页。ArtSticker 三款分别展示材质、单价和起订量。客户点照片可看产品大图，点 WhatsApp 可直接联系团队。其他目录保留各自核对日期。",
     "sites": [
       {
         "key": "go-customization",
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "从签约到出厂约 8 周。客户可先了解联名和全定制的区别，再直接联系团队。",
+        "summary": "PopSticker 包装和定制要求、ArtSticker 三种材质的起订量与单价均在同页展开。预计签约后约 8 周出厂。",
         "image": 67,
-        "detail": "2026-12-31 核对 320 至 1440 像素的 14 种浏览器宽度、展开与收起、旧网址、三个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。"
+        "detail": "2026-12-31 核对 320 至 1440 像素的 14 种浏览器宽度、展开与收起、旧网址、三个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。"
       },
       {
         "key": "cloudflare-hub",
@@ -667,6 +674,11 @@
         "title": "定制流程 · 手机首屏",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "image": 68
+      },
+      {
+        "title": "ArtSticker · 三种材质和定制报价",
+        "url": "https://go.shanle-lab.com/lab/customization/#artsticker",
+        "image": 69
       },
       {
         "title": "海外 Hub · 手机",
@@ -1209,13 +1221,20 @@
         "body": "六步流程列出出厂和运输时间。包装分层、双标联名和整版定制均有说明。客户点号码即可联系团队。同步更新了 PopSticker 选款目录的定制起订量，保留现货批发规则。",
         "source": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "ArtSticker 三款定制信息分开展示",
+        "body": "PIPI、CHEWY、YOUNG 各自列出材质、每款起订量和单价。移除旧背胶品牌说明，旧 PIPI 资料链接改为打开产品图。同步更新英文单页。",
+        "source": "https://go.shanle-lab.com/lab/customization/#artsticker",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
       {
         "title": "定制流程 · 英文 A4 单页",
         "href": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
-        "detail": "一页列出流程、交期、包装分层和联系入口。正式站下载文件已核对。"
+        "detail": "英文单页包含流程、交期、PopSticker 包装分层、ArtSticker 三种材质的起订量和参考单价。"
       },
       {
         "title": "海外站新旧路由对照",
