@@ -3,12 +3,40 @@
   "title": "成都麓镇 Crossland · 啵啵贴中岛与痘痘贴专区",
   "en": "13 / CHENGDU LUZHEN",
   "lifecycle": "active",
-  "description": "Crossland 右端 80 cm 痘痘贴专区按新成稿更新。左双卡、右主画面和台垫，另保留独立啵啵贴中岛。",
+  "description": "Crossland 粉色阶梯柜试摆。上层展示贴好的包，下层六盒啵啵贴各配一张等宽海报。另保留 80 cm 痘痘贴专区与原中岛。",
   "conversation": "ad533977",
   "conversationName": "POP STICKER 中岛 · 成都麓镇柜体",
-  "note": "按 12 月 24 日成稿定位。横眉左上字牌向外伸出约 31 mm，安装前核对邻位净空。场景为 AI 合成示意。原啵啵贴中岛的选款记录如下。I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
-  "currentFocus": "粉色阶梯柜右端 800 mm。上下两级立面沿用原柜分段，横眉 800 × 200，左侧两张 152 × 226 卡片，右侧一组主画面和台垫。左下台面留空。",
+  "note": "12 月 30 日阶梯柜按提供的两张效果图独立试摆。柜宽暂按 1,500 mm，海报高度暂按 210 mm，商品、海报画面和价签均为示意。生产前核对亚克力盒内净宽。\n\n80 cm 痘痘贴专区与原中岛记录如下。按 12 月 24 日成稿定位。横眉左上字牌向外伸出约 31 mm，安装前核对邻位净空。场景为 AI 合成示意。原啵啵贴中岛的选款记录如下。I LOVE ME已从模型及候选撤出，旧视觉主推推荐和旧v01/v02表撤回。当前9个常规POP候选按已有销售资料复核：8主推候选＋1补充，尚未最终选定；节庆/联名范围待回复。6个周边色款中4款按条码核对，2款手机包为用户现售实拍，本份交易资料未覆盖，不标为热销。销售明细及新货盘仅本地保存，数量与条件待定；不含ART。",
+  "currentFocus": "紫包在左、白包居中、黄包在右。可对比白包两侧各一张与各两张海报。下层三只素包只贴价签，六张小海报各与对应的亚克力盒等宽，均为 148 mm。",
   "items": [
+    {
+      "file": "documents/luzhen-bags/assets/display.webp",
+      "thumb": "documents/luzhen-bags/assets/thumb.webp",
+      "label": "啵啵贴阶梯柜 · 两侧各两张",
+      "status": "三维试摆",
+      "note": "上层贴饰样包，下层六盒货与三只素包。"
+    },
+    {
+      "file": "documents/luzhen-bags/assets/one.webp",
+      "thumb": "documents/luzhen-bags/assets/one.webp",
+      "label": "白包两侧各一张",
+      "status": "间距对比",
+      "note": "保持包与下层陈列位置不变。"
+    },
+    {
+      "file": "documents/luzhen-bags/assets/stock.webp",
+      "thumb": "documents/luzhen-bags/assets/stock.webp",
+      "label": "六盒货与六张背板海报",
+      "status": "每张宽 148 mm",
+      "note": "背板左右边缘对齐各自的货盒，素包只贴价签。"
+    },
+    {
+      "file": "documents/luzhen-bags/assets/iso.webp",
+      "thumb": "documents/luzhen-bags/assets/iso.webp",
+      "label": "粉色阶梯柜 · 全柜视角",
+      "status": "比例示意",
+      "note": "全宽暂按 1,500 mm 试摆，独立保留原 80 cm 痘痘贴专区方案。"
+    },
     {
       "file": "documents/luzhen-pimple-zone/assets/iso-800.webp",
       "thumb": "documents/luzhen-pimple-zone/assets/thumb-800.webp",
@@ -60,6 +88,14 @@
     }
   ],
   "links": [
+    {
+      "label": "阶梯柜 · 旋转与海报数量对比",
+      "href": "documents/luzhen-bags/?v=20261230"
+    },
+    {
+      "label": "六张海报 · 查看盒后对位",
+      "href": "documents/luzhen-bags/?view=cards&v=20261230"
+    },
     {
       "label": "80 cm 专区 · 可旋转预览",
       "href": "documents/luzhen-pimple-zone/?v=800-20261224"
@@ -160,6 +196,11 @@
       "date": "2026-12-24",
       "source": "专区改为 80 cm，提供设计成稿及尺寸图。",
       "summary": "按 800 mm 横眉和新成稿替换原 1500 mm 试摆，原双层、前四后二及横眉上移方案转历史。左下台面保持空白。"
+    },
+    {
+      "date": "2026-12-30",
+      "source": "上层展示贴饰包，下层素包只标价格。每盒货背后各一张 A5 宽的海报。",
+      "summary": "保留六盒陈列，每盒与一张 148 mm 宽海报共用中线。上层由左到右为紫包、海报、白包、海报、黄包。两侧各一张与各两张可切换。下层先按每两盒配一只素包试摆，价签金额留空。"
     }
   ]
 }
