@@ -1,12 +1,12 @@
 # SHANLE 海外站新旧路由对照
 
-统一入口 [https://go.shanle-lab.com/](https://go.shanle-lab.com/) 已于 2026-12-30 上线。老闪乐使用 `/shanlestickers/`，SHANLE LAB 使用 `/lab/`。阿里云通过 `go.shanle-lab.com` 的 CNAME 接入 Cloudflare Pages。
+统一入口 [https://go.shanle-lab.com/](https://go.shanle-lab.com/) 已于 2026-12-30 上线。首页提供两个独立的图文品牌入口。老闪乐使用 `/shanlestickers/`，SHANLE LAB 使用 `/lab/`。阿里云通过 `go.shanle-lab.com` 的 CNAME 接入 Cloudflare Pages。
 
 ## 总入口和老闪乐
 
 | 内容 | 现有公开地址 | 新地址 |
 |---|---|---|
-| 海外资料总入口 | [手机货盘链接集合](https://calfnai.github.io/shanlelab-workspace/catalog-links/) | [`/`](https://go.shanle-lab.com/) |
+| 海外品牌选择页 | — | [`/`](https://go.shanle-lab.com/) |
 | 老闪乐选款目录 | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/) | [`/shanlestickers/`](https://go.shanle-lab.com/shanlestickers/) |
 | 老闪乐公司与品牌手册 | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/about/) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/about/) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/about/) | [`/shanlestickers/about/`](https://go.shanle-lab.com/shanlestickers/about/) |
 | 老闪乐无价格目录 PDF | [GitHub Pages](https://calfnai.github.io/shanlelab-workspace/shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf) · [Cloudflare Pages](https://shanle-product-catalog.pages.dev/downloads/SHANLE-Product-Catalog-No-Price.pdf) · [Vercel](https://shanle-product-catalog-vercel.vercel.app/downloads/SHANLE-Product-Catalog-No-Price.pdf) | [`/shanlestickers/downloads/SHANLE-Product-Catalog-No-Price.pdf`](https://go.shanle-lab.com/shanlestickers/downloads/SHANLE-Product-Catalog-No-Price.pdf) |
