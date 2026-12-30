@@ -194,24 +194,24 @@
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
-      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
-      "capturedAt": "2026-12-30T17:33:09+08:00",
+      "url": "https://go.shanle-lab.com/lab/customization/",
+      "capturedAt": "2026-12-31T02:49:29+08:00",
       "dimensions": [
         1440,
-        1934
+        2847
       ],
-      "sha256": "3c098dcbe8b372e9ed283d32c34c6ddcf9ea88ac24b19b79f0a32b0cd1dcf646",
+      "sha256": "0ba47908f97d397cb5c685771162c43e21a593068dc3e510ce3db8aedce2cd62",
       "kind": "desktop"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
-      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
-      "capturedAt": "2026-12-30T17:33:09+08:00",
+      "url": "https://go.shanle-lab.com/lab/customization/",
+      "capturedAt": "2026-12-31T02:49:29+08:00",
       "dimensions": [
         390,
         844
       ],
-      "sha256": "b7d8c8d56fe4f47a7fe9b2108532a8317c124fc71689ad8ad4c33980b38016e7",
+      "sha256": "6bbc9d598d51a6c0335086d036fbf64892c82aa90f135de2e3f52af87ca21b7a",
       "kind": "mobile"
     }
   ],
@@ -245,33 +245,33 @@
     "截图和页面可见状态不等同全部交互验收。",
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
-  "customizationPreview": {
-    "checkedAt": "2026-12-30T17:34+08:00",
-    "status": "预览已核验，正式页未替换",
+  "customizationGuide": {
+    "checkedAt": "2026-12-31T02:50+08:00",
+    "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide.css": "cf8689ab015ef4d4d20853be0a86bb8cd758ec5e2ddeaf3bbd6cefda0bcdd8db",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/": "e09bab383f52890f843d698926225724279647390a7707260fa3746abbec90a7",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide-qr.svg": "839b57b4e7f9288f0ce82e87c93308a9cc0b0474686c84c4571ee46bd7e86fc1",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/guide.js": "29a130d6268939b2913bddf058291dae924bbae9355368735eda01deeedc7b4c",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/SHANLE-LAB-Customization.pdf": "e08c4e4adbab4df6f696b7b48bb789214f6b12a2eae7a7b814afe645edfaf145",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/artsticker/": "c04f907b087c689dd5a4f07111bd8a3bb9277213bef3ff47899f18b1150f6885",
-      "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/popsticker/": "37d534b5937244ec7cf437b55d65f43b0a059f75808aa43e42c53933cd3168ed",
-      "https://go.shanle-lab.com/lab/customization/": "ebbae8dfcb6b2a11ea719094f495b352ebce94f2eb47f9695a460c04997df6e3"
+      "https://go.shanle-lab.com/lab/customization/guide.css": "b198f7f7d70545fd8fc2bf716ab1b5df0e4dd104217805ac8dd2ae316557057b",
+      "https://go.shanle-lab.com/lab/customization/": "00733c5c111663c393966109d8a47c647ced9503f44b1b7c8c66b2c54ddfa18c",
+      "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
+      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "deb4216f72d65cd1f60c71b08e76b62274277c5d6c3f144ee4d70dbc984d4f01",
+      "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
+      "https://go.shanle-lab.com/lab/customization/popsticker/": "cb1771ad2eaef176eaf5a57e57aa1d72c412f31463e99bb1796acea3867fe9ed",
+      "https://go.shanle-lab.com/lab/popsticker/": "9a6322adf20557a5c14ce4c5755f0950475b10d89236b7e563cd7c577ba08cb6",
+      "https://go.shanle-lab.com/lab/popsticker/products.json": "783b9a492426c551d361ec209b257e18d776e199c916fa7045b41abd888ef3cf"
     },
     "guide": {
-      "url": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/SHANLE-LAB-Customization.pdf",
+      "url": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
       "pages": 1,
-      "bytes": 776075,
-      "qr": "https://go.shanle-lab.com/lab/customization/"
+      "bytes": 1004588
     },
     "checks": [
       "浏览器 14 种宽度",
-      "邮件与 WhatsApp 草稿内容、复制逻辑和文件下载",
-      "原产品与材料锚点",
-      "正式页原文件一致"
+      "三个 WhatsApp 直达链接与电子邮箱",
+      "同页展开与旧入口定位",
+      "PDF 下载内容一致",
+      "11 个目录页面的联系入口"
     ],
-    "scope": "未发送询价，未验证实机扫码或实物打印。"
+    "scope": "未发送询价，未测试实机应用唤起或实物打印。"
   }
 }
