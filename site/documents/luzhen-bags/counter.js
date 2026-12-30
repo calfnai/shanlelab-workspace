@@ -28,8 +28,8 @@ function mesh(p,geo,m,x,y,z,shade=true){
 function block(p,m,w,h,d,x,y,z,r=0){return mesh(p,r?new RoundedBoxGeometry(w,h,d,3,r):new T.BoxGeometry(w,h,d),m,x,y,z)}
 function face(p,m,w,h,x,y,z){return mesh(p,new T.PlaneGeometry(w,h),m,x,y,z,false)}
 const loader=new T.TextureLoader(),tex={};
-const codes=['009','050','019','018','066','068'],pos=[-520,-352,-184,184,352,520],names=['purple','denim','retro','yellow'];
-const paths=['SHANLE-LAB-white.png','POP-STICKER-white.png','purple.jpg','yellow.jpg',...names.map(s=>'life-'+s+'.jpg'),...codes.flatMap(k=>['SLL-POP-'+k+'.jpg','use-'+k+'.webp'])];
+const codes=['009','050','019','018','066','068'],pos=[-655,-495,-335,335,495,655],names=['purple','denim','retro','yellow'];
+const paths=['brand-intro.png','SHANLE-LAB-white.png','POP-STICKER-white.png','purple.jpg','yellow.jpg',...names.map(s=>'life-'+s+'.jpg'),...codes.flatMap(k=>['SLL-POP-'+k+'.jpg','use-'+k+'.webp'])];
 function good(t){t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;t.needsUpdate=true;return t}
 const art=map=>flat('#fff',{map});
 const graphic=(w,h,fn)=>{const c=document.createElement('canvas');c.width=w;c.height=h;fn(c.getContext('2d'),w,h);return good(new T.CanvasTexture(c))};
@@ -77,7 +77,7 @@ function decal(p,code,pts,width,x,y,z,rot){
  const edge=mesh(p,g,flat('#b7a79b'),x+.75,y-1.3,z-.18,false);edge.rotation.z=rot;
  const cut=mesh(p,g,art(t),x,y,z,false);cut.rotation.z=rot;
 }
-function oval(p,demo){
+function oval(p){
  const leather=mat(bagColor.white),trim=mat('#c6bfb8');
  surround(p,186,128,62,51,leather,0,64,-25.5);
  surround(p,183,125,61,3,trim,0,64,25);
@@ -86,7 +86,7 @@ function oval(p,demo){
  for(const s of [-1,1]){block(p,leather,12,27,16,83*s,88,0,3);mesh(p,new T.TorusGeometry(7,1.9,8,24),steel,s*82,104,1)}
  rope(p,[[-82,104,1],[-68,145,-4],[-40,198,-6],[0,213,-6],[40,198,-6],[68,145,-4],[82,104,1]],3.6,trim);
  rope(p,[[-82,104,3],[-68,145,-2],[-40,198,-4],[0,213,-4],[40,198,-4],[68,145,-2],[82,104,3]],2.8,leather);
- if(!demo){ticket(p,44,85,30.6);return}
+
  decal(p,'068',[[543,228],[565,217],[583,237],[600,222],[594,180],[612,165],[636,169],[652,192],[694,193],[721,188],[740,210],[740,239],[751,243],[739,261],[727,272],[738,323],[727,339],[725,356],[756,388],[752,410],[730,420],[708,445],[682,440],[669,423],[616,414],[589,412],[566,383],[546,374],[552,334],[578,331],[562,300],[575,272],[547,262]],31,-34,88,30.5,.16);
  decal(p,'066',[[130,350],[145,310],[172,289],[196,290],[218,302],[236,270],[204,236],[172,211],[176,182],[210,175],[236,204],[251,192],[262,161],[279,156],[293,177],[318,180],[343,163],[360,182],[363,205],[380,215],[408,193],[427,211],[417,239],[356,287],[348,325],[366,341],[355,370],[310,365],[251,370],[210,395],[179,385],[204,333],[171,322],[149,359]],44,30,87,30.5,-.22);
  decal(p,'068',[[139,343],[158,330],[186,335],[187,301],[203,282],[188,265],[191,226],[213,199],[240,220],[263,166],[285,158],[309,181],[321,212],[344,207],[358,228],[414,191],[452,190],[481,235],[478,287],[454,317],[374,309],[348,368],[318,400],[283,396],[223,389],[184,399],[149,375]],43,26,39,30.5,-.1);
@@ -107,10 +107,21 @@ function phone(p,col,demo){
 function bag(col,x,demo){
  const p=group(demo?upper:lower,(demo?'贴饰 ':'价签 ')+col,x,demo?stepY:baseY,demo?101:326);
  shadow(p,col==='white'?245:169,87,0,0,1,.37);
- if(col==='white')oval(p,demo);else phone(p,col,demo);
+ if(col==='white')oval(p);else phone(p,col,demo);
 }
 const frosted=mat('#fefcfe',{transparent:true,opacity:.53,depthWrite:false,roughness:.24}),rim=mat('#fffefe',{transparent:true,opacity:.82}),clear=mat('#fafcfe',{transparent:true,opacity:.24,depthWrite:false,roughness:.14});
 const goods=[],pairs=[];
+const intro=group(scene,'品牌介绍',0,baseY,338);
+function brandCard(){
+ const h=paperH,w=A5;
+ shadow(intro,224,98,0,0,0,.23);
+ block(intro,clear,w,4,63,0,2,0,1.2);
+ block(intro,rim,w,1,60,0,.5,0,.4);
+ block(intro,clear,w+2,h+2,5,0,h/2+4,0,1);
+ block(intro,paper,w,h,1,0,h/2+4,2,.3);
+ face(intro,art(tex['brand-intro.png']),w,h,0,h/2+4,2.6);
+ block(intro,clear,w,6,4,0,6,4.8,1).castShadow=false;
+}
 function tray(code,x){
  const bay=group(trays,'SLL-POP-'+code,x,baseY,166),box=group(bay,'盒'),print=group(bay,'海报');
  const photo=tex['use-'+code+'.webp'],pack=tex['SLL-POP-'+code+'.jpg'],w=A5,d=225;
@@ -179,13 +190,15 @@ function fit(next=view){
 }
 function audit(){
  scene.updateMatrixWorld();
- return {topBags:upper.children.length,lowerBags:lower.children.length,upperPrints:upperArt.children.filter(g=>g.visible).length,
+ const line=[...trays.children,...lower.children,intro].sort((a,b)=>a.position.x-b.position.x).map(p=>[p.name,p.position.x]);
+ return {line,topBags:upper.children.length,lowerBags:lower.children.length,upperPrints:upperArt.children.filter(g=>g.visible).length,
  pairs:pairs.map(p=>{const b=new T.Box3().setFromObject(p.plate),s=new T.Box3().setFromObject(p.sheet);return [p.code,s.max.x-s.min.x,b.max.x-b.min.x,s.min.x-b.min.x,s.max.z<b.min.z]})}
 }
 async function main(){
  await Promise.all(paths.map(async s=>tex[s]=good(await loader.loadAsync('./assets/'+s))));
  cabinet();upperPosters();
- ['purple','white','yellow'].forEach((col,i)=>{bag(col,[-644,0,644][i],true);bag(col,[-672,0,672][i],false)});
+ ['purple','white','yellow'].forEach((col,i)=>bag(col,[-644,0,644][i],true));
+ bag('purple',-168,false);brandCard();bag('yellow',168,false);
  codes.forEach((s,i)=>tray(s,pos[i]));
  const q=new URLSearchParams(location.search);
  countChange(q.get('posters')==='1'?1:2);fit(Object.hasOwn(views,q.get('view'))?q.get('view'):'display');

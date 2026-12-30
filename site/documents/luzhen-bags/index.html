@@ -11,13 +11,13 @@
 <main>
 <header><div><span class="brand">CROSSLAND &nbsp; / &nbsp; 成都麓镇</span><h1>啵啵贴阶梯柜</h1></div><div class="choice"><span>白包两侧</span><div class="tabs" id="count"><button data-count="1">各一张</button><button data-count="2" aria-pressed="true">各两张</button></div></div></header>
 <section class="stage" aria-label="阶梯柜三维预览">
-<div id="scene"></div><img id="cover" src="assets/display.webp" alt="两层陈列效果"><div class="loading" id="loading">正在载入陈列…</div>
+<div id="scene"></div><img id="cover" src="assets/display.webp?v=brand02" alt="两层陈列效果"><div class="loading" id="loading">正在载入陈列…</div>
 <div class="hint" id="hint">拖动旋转　滚轮或双指缩放</div>
 <button class="reset" id="reset" aria-label="恢复视角"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-6v6h6"/></svg></button>
 <div class="toolbar"><div class="tabs" id="views"><button data-view="display" aria-pressed="true">陈列</button><button data-view="iso">全柜</button><button data-view="front">正面</button><button data-view="stock">下层</button><button data-view="cards">看背板</button></div></div>
 </section>
-<footer><div><strong>上层</strong>　紫、白、黄三只贴好贴纸的样包，白包居中。</div><div><strong>下层</strong>　六盒货各配一张 148 mm 宽的海报，素包只贴价签。</div></footer>
-<nav id="links" aria-label="效果图"><a href="assets/display.webp">各两张效果图</a><a href="assets/one.webp">各一张效果图</a><a href="assets/stock.webp">下层细节</a><a href="assets/front.webp">正面图</a><a href="assets/iso.webp">全柜图</a></nav><details><summary>查看尺寸与试摆说明</summary><p>海报与对应亚克力盒同宽、居中对齐。海报高暂按 210 mm，柜宽暂按 1,500 mm。下层每两盒配一只素包，价签金额留空。点击“看背板”可暂时隐藏下层的包和盒内商品。</p><p>柜体、包型与支撑结构按参考图示意。紫包、黄包正面取自贴饰实拍，白包用现有贴纸图案示范。商品、海报画面和备货量仅供试摆，安装前需核对亚克力盒净宽。</p></details>
+<footer><div><strong>上层</strong>　紫、白、黄三只贴好贴纸的样包，白包居中。</div><div><strong>下层</strong>　品牌介绍居中，左紫包、右黄包，最外侧各放三款货。</div></footer>
+<nav id="links" aria-label="效果图"><a href="assets/display.webp?v=brand02">各两张效果图</a><a href="assets/one.webp?v=brand02">各一张效果图</a><a href="assets/stock.webp?v=brand02">下层细节</a><a href="assets/front.webp?v=brand02">正面图</a><a href="assets/iso.webp?v=brand02">全柜图</a><a href="assets/brand-intro.png">品牌介绍牌</a></nav><details><summary>查看尺寸与试摆说明</summary><p>海报与对应亚克力盒同宽、居中对齐。海报高暂按 210 mm，柜宽暂按 1,500 mm。中间的品牌介绍牌暂按 A5 竖版试摆。下层紫、黄两只素包只贴价签，金额留空。点击“看背板”可暂时隐藏下层的包和盒内商品。</p><p>柜体、包型与支撑结构按参考图示意。紫包、黄包正面取自贴饰实拍，白包用现有贴纸图案示范。品牌介绍采用闪乐品牌手册的图片和文字摘录。商品、海报、介绍牌版式及备货量仅供试摆，安装前需核对亚克力盒净宽。</p></details>
 </main>
 <script>
 function staticDisplay(){
@@ -26,7 +26,7 @@ function staticDisplay(){
  $('cover').hidden=false;$('loading').hidden=true;$('scene').hidden=true;
  $('hint').textContent='静态效果图';$('reset').hidden=true;$('reset').style.display='none';
  const show=(key,n=2)=>{
-  $('cover').src='assets/'+(n===1?'one':key)+'.webp';
+  $('cover').src='assets/'+(n===1?'one':key)+'.webp?v=brand02';
   document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===key));
   document.querySelectorAll('[data-count]').forEach(b=>b.setAttribute('aria-pressed',n===Number(b.dataset.count)));
  };
@@ -35,5 +35,5 @@ function staticDisplay(){
  const q=new URLSearchParams(location.search);show(['display','iso','stock','front','cards'].includes(q.get('view'))?q.get('view'):'display',q.get('posters')==='1'?1:2);
 }
 </script>
-<script type="module">import('./counter.js').catch(staticDisplay)</script>
+<script type="module">import('./counter.js?v=brand02').catch(staticDisplay)</script>
 </body></html>
