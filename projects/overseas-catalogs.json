@@ -481,6 +481,11 @@
   ],
   "links": [
     {
+      "label": "go.shanle-lab.com · 海外货盘总入口",
+      "href": "https://go.shanle-lab.com/",
+      "kind": "website"
+    },
+    {
       "label": "手机货盘链接集合 · 含老闪乐三站及 Retail Cases",
       "href": "catalog-links/",
       "kind": "website"
@@ -1148,12 +1153,19 @@
         "body": "老闪乐使用 /shanlestickers/，SHANLE LAB 使用 /lab/。汇总公开目录、品牌资料、门店案例、下载和既有选款链接的对应路径。",
         "source": "documents/overseas-progress/go-route-map.md",
         "status": "路由表已整理 · 域名接入待确认"
+      },
+      {
+        "date": "2026-12-30",
+        "title": "go.shanle-lab.com 海外目录统一入口上线",
+        "body": "阿里云 DNS 接入 Cloudflare Pages。老闪乐使用 /shanlestickers/，SHANLE LAB 使用 /lab/。手机视口核对页面、商品图和选款分享，保留现有目录和已发链接。",
+        "source": "documents/overseas-progress/go-route-map.md",
+        "status": "HTTPS 已核验"
       }
     ],
     "resources": [
       {
         "title": "海外站新旧路由对照",
-        "detail": "老闪乐使用 /shanlestickers/，SHANLE LAB 使用 /lab/。",
+        "detail": "2026-12-30 上线，包含 Go 正式地址、旧站地址及既有选款链接格式。",
         "href": "documents/overseas-progress/go-route-map.md"
       },
       {
