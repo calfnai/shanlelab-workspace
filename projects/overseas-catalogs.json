@@ -1228,6 +1228,13 @@
         "body": "PIPI、CHEWY、YOUNG 各自列出材质、每款起订量和单价。移除旧背胶品牌说明，旧 PIPI 资料链接改为打开产品图。同步更新英文单页。",
         "source": "https://go.shanle-lab.com/lab/customization/#artsticker",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "补回 SHANLE 新品报价并核对亚洲版入口",
+        "body": "24 款老闪乐新品采用 12 月 25 日图册的未税批发价。痘痘贴亚洲版的 Cloudflare 与 Vercel 地址指定 edition=cn，原公开入口转到 Go 品牌选择页。",
+        "source": "documents/overseas-progress/go-route-map.md",
+        "status": "本轮目录与路由更新"
       }
     ],
     "resources": [
