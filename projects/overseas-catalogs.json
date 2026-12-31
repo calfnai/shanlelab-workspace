@@ -483,14 +483,14 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。定制页全页，含花朵款包装拆解、开封漫画及两组联名案例。"
+      "note": "2026-12-31 正式站截图。英文定制指南与页首语言切换入口，保留原有产品示意图及英文 PDF。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
       "thumb": "documents/overseas-progress/screens/custom-guide-mobile.webp",
       "label": "定制流程 · 手机首屏",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。390 像素宽，核对 WhatsApp 与英文单页下载入口。"
+      "note": "2026-12-31 正式站截图。390 像素宽，右上方可选择语言和分享当前段落。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-art-materials.png",
@@ -582,6 +582,27 @@
       "label": "ArtSticker · 大尺寸行李箱专用 · 电脑端",
       "note": "2026-12-31 正式站截图。8 款大尺寸皮皮贴标注 Oversized · For suitcases。搜索 suitcase 或行李箱即可查看。",
       "status": "已发布并核验"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-language-zh.png",
+      "thumb": "documents/overseas-progress/screens/custom-language-zh.webp",
+      "label": "联名案例 · 简体中文",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。简体中文直达凡几市集和上海 K11 案例。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-language-traditional.png",
+      "thumb": "documents/overseas-progress/screens/custom-language-traditional.webp",
+      "label": "聯名案例 · 繁體中文",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。繁體中文的活動海報與成品對照。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-language-th.png",
+      "thumb": "documents/overseas-progress/screens/custom-language-th.webp",
+      "label": "联名案例 · 泰语",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。泰语版同一联名案例，顶部可随时切换语言。"
     }
   ],
   "links": [
@@ -623,7 +644,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T16:54:47+08:00",
+    "checkedAt": "2026-12-31T19:03:16+08:00",
     "summary": "ArtSticker 可切换新品排序，同系列集中展示。2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。 定制页补充两种包装结构、开封漫画和两组联名案例。",
     "sites": [
       {
@@ -633,7 +654,7 @@
         "status": "已发布并核验",
         "summary": "PopSticker 凸起的 PET 吸塑罩与 ArtSticker 花朵款的硬纸壳和平面 PET 窗分别图解。凡几市集和上海 K11 展示从海报到成品的过程。",
         "image": 67,
-        "detail": "核对 15 种浏览器宽度、旧链接、材料与价格、两个 WhatsApp 号码和英文单页。PopSticker 每款 3,000 PCS 起，一件最多含 4 枚贴纸。ArtSticker 每款 1,000 PCS 起。约 8 周出厂，另计运输。"
+        "detail": "可在页首切换语言并分享指定段落。核对 12 个语言选项、16 种浏览器宽度、旧链接、材料与价格、两个 WhatsApp 号码和英文单页。PopSticker 每款 3,000 PCS 起，一件最多含 4 枚贴纸。ArtSticker 每款 1,000 PCS 起。约 8 周出厂，另计运输。"
       },
       {
         "key": "cloudflare-hub",
@@ -805,6 +826,11 @@
         "title": "ArtSticker · 联名案例",
         "url": "https://go.shanle-lab.com/lab/customization/#artwork",
         "image": 74
+      },
+      {
+        "title": "语言切换 · 简体中文",
+        "url": "https://go.shanle-lab.com/lab/customization/?lang=zh#artwork",
+        "image": 82
       },
       {
         "title": "海外 Hub · 手机",
@@ -1500,6 +1526,13 @@
         "body": "171 款沿用中文页面的排序和零售价，行李箱款集中在第 9、10 页。已核对全部图片、售价和勾选框，并从发件箱确认附件。",
         "status": "已发送",
         "source": "https://go.shanle-lab.com/lab/artsticker-cn/"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "定制页增加 12 个语言选项",
+        "body": "支持英文、简体中文、繁體中文、泰语、印尼语、日语、越南语、韩语、德语、法语、西班牙语和意大利语。首次默认英文，切换后记住选择。分享链接保留语言和段落，单页 PDF 保留英文。",
+        "source": "https://go.shanle-lab.com/lab/customization/?lang=zh#artwork",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
@@ -1747,6 +1780,16 @@
         "title": "PopSticker 固定轮廓标准",
         "detail": "用户提供标准原图；所有设计及AI生成均须遵循。",
         "href": "documents/popsticker-handbook/fixed-outline-standard.md"
+      },
+      {
+        "title": "定制联名案例 · 简体中文",
+        "href": "https://go.shanle-lab.com/lab/customization/?lang=zh#artwork",
+        "detail": "直达联名案例，可从页首切换语言并分享。"
+      },
+      {
+        "title": "定制联名案例 · 繁體中文",
+        "href": "https://go.shanle-lab.com/lab/customization/?lang=zh-Hant#artwork",
+        "detail": "直达联名案例，可从页首切换语言并分享。"
       }
     ],
     "conversations": [
