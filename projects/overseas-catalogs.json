@@ -1268,6 +1268,13 @@
         "body": "定制指南和 11 个目录页面保留两个 WhatsApp 号码和邮箱。英文定制指南、PopSticker P2 和 ArtSticker A2 的网页下载件已同步更新，原始印刷文件保留。",
         "source": "https://go.shanle-lab.com/lab/customization/#contact",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "SHANLE 无价格目录放大商品图",
+        "body": "保留 539 款。新品每页六款，其余由每页十二款改为最多八款，共 69 页。现有下载地址继续可用。",
+        "source": "shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf",
+        "status": "大图版"
       }
     ],
     "resources": [
@@ -1282,12 +1289,12 @@
         "href": "documents/overseas-progress/go-route-map.md"
       },
       {
-        "title": "SHANLE 无价格目录 · 新品大图版（47 页）",
-        "detail": "前四页每页六条，展示 24 条新品。",
+        "title": "SHANLE 无价格目录 · 大图版（69 页）",
+        "detail": "539 款。前四页每页六款，其余每页最多八款。",
         "href": "shanle-catalog/downloads/SHANLE-Product-Catalog-No-Price.pdf"
       },
       {
-        "title": "SHANLE 新品大图版 · 首页预览",
+        "title": "SHANLE 无价格目录 · 旧版首页预览",
         "detail": "47 页无价格目录首页。",
         "href": "documents/overseas-progress/screens/shanle-47-page-catalog-preview.webp"
       },
