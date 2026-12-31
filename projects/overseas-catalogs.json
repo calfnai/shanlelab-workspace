@@ -561,6 +561,20 @@
       "label": "ArtSticker · Newest first · 电脑端",
       "note": "2026-12-31 正式站截图。保留原目录顺序。可切换到 Newest first，同系列的交错号段合并展示。",
       "status": "已发布并核验"
+    },
+    {
+      "file": "documents/overseas-progress/screens/artsticker-cn-desktop.png",
+      "thumb": "documents/overseas-progress/screens/artsticker-cn-desktop.webp",
+      "label": "ArtSticker 中文选款 · 临时零售版 · 电脑端",
+      "status": "已上线核验",
+      "note": "2026-12-31 浏览器截图。独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/artsticker-cn-mobile.png",
+      "thumb": "documents/overseas-progress/screens/artsticker-cn-mobile.webp",
+      "label": "ArtSticker 中文选款 · 临时零售版 · 手机宽度预览",
+      "status": "已上线核验",
+      "note": "2026-12-31 浏览器截图。独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。"
     }
   ],
   "links": [
@@ -602,7 +616,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T16:34:40+08:00",
+    "checkedAt": "2026-12-31T16:45:51+08:00",
     "summary": "ArtSticker 可切换新品排序，同系列集中展示。2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。 定制页补充两种包装结构、开封漫画和两组联名案例。",
     "sites": [
       {
@@ -658,6 +672,15 @@
         "summary": "保留原目录顺序。可切换到 Newest first，同系列的交错号段合并展示。",
         "image": 78,
         "detail": "用每个系列最大的型号尾号排先后，系列内按尾号从大到小。普通款 152 款在前，Disney 15 款和 Hasbro 4 款保留独立授权分区。若指定材质优先，则在优先组和其余组内分别排序。型号仅作参考。"
+      },
+      {
+        "key": "artsticker-cn",
+        "title": "ArtSticker 中文选款 · 临时零售版",
+        "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
+        "summary": "独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。",
+        "detail": "逐款比对原目录的建议零售价、图片和排序，核对搜索、品类优先、列表、选款分享与 CSV 导出。已检查 320 至 1440 像素的 9 种浏览器宽度，未在实体手机上测试。",
+        "image": 79,
+        "status": "临时版已上线核验"
       },
       {
         "key": "artsticker-sheet",
@@ -800,6 +823,11 @@
         "title": "Lifestyle 选款抽屉 · 手机",
         "image": 64,
         "url": "https://shanle-lab-lifestyle-online-list.pages.dev/"
+      },
+      {
+        "title": "ArtSticker 中文版 · 390 像素预览",
+        "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
+        "image": 80
       }
     ],
     "guideImage": 12,
@@ -1444,6 +1472,13 @@
         "body": "以 atomo fafa 的花朵款为例，透过正面窗口可以看到黄花和流星。撕开背面纸条，取出的两枚贴纸与花纹纸卡和分层图一致。",
         "source": "https://go.shanle-lab.com/lab/customization/#art-packaging",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "ArtSticker 中文选款 · 临时零售版",
+        "body": "独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。英文原页不变。",
+        "source": "https://go.shanle-lab.com/lab/artsticker-cn/",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
@@ -1456,6 +1491,11 @@
         "title": "ArtSticker 在线选款 · 新品排序",
         "detail": "直接打开按系列排序的目录。型号仅作上新先后参考。",
         "href": "https://go.shanle-lab.com/lab/artsticker/?sort=newest"
+      },
+      {
+        "title": "ArtSticker 中文选款 · 临时零售版",
+        "detail": "独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。",
+        "href": "https://go.shanle-lab.com/lab/artsticker-cn/"
       },
       {
         "title": "从活动海报到 ArtSticker",
