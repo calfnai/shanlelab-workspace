@@ -7,7 +7,7 @@
   "conversation": "2ec10d3f",
   "conversationName": "SHANLE及SHANLE LAB产品列表与使用说明",
   "note": "这是持续维护项目，不以一次发布或一张图解标记完成。下方区分本轮线上可见、历史交付与尚待复核事项，所有截图和资源核对均注明日期。",
-  "currentFocus": "定制流程已在 Go 正式站发布。对外可发一条网页链接或英文 A4 单页，客户可直接通过 WhatsApp 联系团队。",
+  "currentFocus": "定制页已分步说明客户和团队要做的事，运期与签约后总交期分列。各步单独的预计天数尚待确认。",
   "items": [
     {
       "file": "documents/onsite-selection-guide/preview.png",
@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。1440 像素宽，默认展开 PopSticker 包装说明与 ArtSticker 三种材质的定制报价。"
+      "note": "2026-12-31 正式站截图。1440 像素宽，六步横排，下方分列运输用时和预计到货时间。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -498,6 +498,13 @@
       "label": "ArtSticker · 手机材质对比",
       "status": "已发布并核验",
       "note": "2026-12-31 正式站截图。每款产品图旁都有材质、定制参考单价和起订量。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-timeline.png",
+      "thumb": "documents/overseas-progress/screens/custom-guide-timeline.webp",
+      "label": "定制六步和到货时间 · 手机",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。390 像素宽，竖排六步，附出厂及东南亚、欧洲的运输和预计到货时间。"
     }
   ],
   "links": [
@@ -539,17 +546,17 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T03:11+08:00",
-    "summary": "2026-12-31 更新定制流程页和英文单页。ArtSticker 三款分别展示材质、单价和起订量。客户点照片可看产品大图，点 WhatsApp 可直接联系团队。其他目录保留各自核对日期。",
+    "checkedAt": "2026-12-31T12:55+08:00",
+    "summary": "2026-12-31 更新定制流程和英文单页。签约后约 8 周出厂，另加运输，预计东南亚约 12 周、欧洲约 14 周到货。其他目录保留各自核对日期。",
     "sites": [
       {
         "key": "go-customization",
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "PopSticker 包装和定制要求、ArtSticker 三种材质的起订量与单价均在同页展开。预计签约后约 8 周出厂。",
+        "summary": "签约、文件确认、设计、打样、修改和大货均有小字说明。下方分列运期和签约后预计到货时间。",
         "image": 67,
-        "detail": "2026-12-31 核对 320 至 1440 像素的 14 种浏览器宽度、展开与收起、旧网址、三个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。"
+        "detail": "2026-12-31 核对 320 至 1440 像素的 14 种浏览器宽度、展开与收起、旧网址、三个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
       },
       {
         "key": "cloudflare-hub",
@@ -674,6 +681,11 @@
         "title": "定制流程 · 手机首屏",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "image": 68
+      },
+      {
+        "title": "定制进度与交期 · 手机",
+        "url": "https://go.shanle-lab.com/lab/customization/#process",
+        "image": 70
       },
       {
         "title": "ArtSticker · 三种材质和定制报价",
@@ -856,6 +868,13 @@
       }
     ],
     "tasks": [
+      {
+        "priority": "待确认",
+        "title": "核对定制各步预计用时",
+        "body": "确认签约是否仅作为起点，以及文件确认、设计、打样、修改、大货的预计天数。正式页先保留已核对的总周期。",
+        "status": "待业务确认",
+        "source": "https://go.shanle-lab.com/lab/customization/#process"
+      },
       {
         "priority": "先做",
         "title": "补齐 Lifestyle 待确认数据",
@@ -1235,13 +1254,20 @@
         "body": "24 款老闪乐新品采用 12 月 25 日图册的未税批发价。痘痘贴亚洲版的 Cloudflare 与 Vercel 地址指定 edition=cn，原公开入口转到 Go 品牌选择页。",
         "source": "documents/overseas-progress/go-route-map.md",
         "status": "本轮目录与路由更新"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "定制页分步说明，分列出厂与到货时间",
+        "body": "手机竖向查看六步，电脑横排。东南亚约 4 周运输，欧洲约 6 周运输。各步骤的独立时长尚未对外公布。",
+        "source": "https://go.shanle-lab.com/lab/customization/#process",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
       {
         "title": "定制流程 · 英文 A4 单页",
         "href": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
-        "detail": "英文单页包含流程、交期、PopSticker 包装分层、ArtSticker 三种材质的起订量和参考单价。"
+        "detail": "英文 A4 单页包含六步说明、出厂和预计到货时间、包装分层、三种材质及定制报价。"
       },
       {
         "title": "海外站新旧路由对照",

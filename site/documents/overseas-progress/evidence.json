@@ -195,23 +195,23 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T03:10:58+08:00",
+      "capturedAt": "2026-12-31T12:55:23+08:00",
       "dimensions": [
         1440,
-        2892
+        3062
       ],
-      "sha256": "1d935260d9b8fbf2ae5c4d9dfafd4229b1a748de0291043beed8cc364412d935",
+      "sha256": "e40366302a6b29da892c7411226f3b4220965f61fe6583855c30d8060f6bb658",
       "kind": "desktop"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T02:49:29+08:00",
+      "capturedAt": "2026-12-31T12:55:23+08:00",
       "dimensions": [
         390,
         844
       ],
-      "sha256": "6bbc9d598d51a6c0335086d036fbf64892c82aa90f135de2e3f52af87ca21b7a",
+      "sha256": "2736751a08d133c3b191fd2703a40101162848b30160073b3e83b696d2a59914",
       "kind": "mobile"
     },
     {
@@ -223,6 +223,17 @@
         776
       ],
       "sha256": "e0fbc7ccb16143b3aa2511a93f1da912135d42873fe0708649a523ffa7cd65a6",
+      "kind": "mobile"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-guide-timeline.png",
+      "url": "https://go.shanle-lab.com/lab/customization/#process",
+      "capturedAt": "2026-12-31T12:55:23+08:00",
+      "dimensions": [
+        352,
+        813
+      ],
+      "sha256": "aae1ceb7e9e443dc0675270fb441be1d515ecadd58e9b2a5253de82cfd72a0a0",
       "kind": "mobile"
     }
   ],
@@ -257,15 +268,15 @@
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
   "customizationGuide": {
-    "checkedAt": "2026-12-31T03:11+08:00",
+    "checkedAt": "2026-12-31T12:55+08:00",
     "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
-      "https://go.shanle-lab.com/lab/customization/guide.css": "5c3a3f326b29a5ae1912a17816857a6078fccaf7c1242fe3b489fe534718bba4",
-      "https://go.shanle-lab.com/lab/customization/": "a007d84b27be7fed3c4067823dff0ce1bd9c5dd24f84a4d272912f67a7a84050",
+      "https://go.shanle-lab.com/lab/customization/guide.css": "96c01f85c1708ea0285f2ea89f3cf5a482a99dfdb669cf53ea38e8b91b5bca63",
+      "https://go.shanle-lab.com/lab/customization/": "a89532fdbf711b8b2bb14c2e13f93321d3131fdf3d6e36ac4a210d51b456c7e7",
       "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
-      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "59a5bbc952b135bc4d27b35f0c5886a0b7f764a0211da85420808f64a59351d9",
+      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "5c3d07528ce5e5517bb1272ceee595e6c9f2ae584f9f62f1589144ff96886ec6",
       "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
       "https://go.shanle-lab.com/lab/customization/popsticker/": "cb1771ad2eaef176eaf5a57e57aa1d72c412f31463e99bb1796acea3867fe9ed",
       "https://go.shanle-lab.com/lab/popsticker/": "9a6322adf20557a5c14ce4c5755f0950475b10d89236b7e563cd7c577ba08cb6",
@@ -274,7 +285,7 @@
     "guide": {
       "url": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
       "pages": 1,
-      "bytes": 1033874
+      "bytes": 999554
     },
     "checks": [
       "浏览器 14 种宽度",
@@ -282,7 +293,8 @@
       "同页展开与旧入口定位",
       "PDF 下载内容一致",
       "11 个目录页面的联系入口",
-      "三款材质各自的单价和起订量、默认展开、旧 PIPI 图片链接、单页 PDF 内三组报价"
+      "三款材质各自的单价和起订量、默认展开、旧 PIPI 图片链接、单页 PDF 内三组报价",
+      "六步逐项说明、手机竖排时间线、出厂时间与运输时间、两地合计交期"
     ],
     "scope": "未发送询价，未测试实机应用唤起或实物打印。"
   }
