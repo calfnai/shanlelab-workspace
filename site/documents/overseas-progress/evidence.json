@@ -195,18 +195,18 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T13:18:41+08:00",
+      "capturedAt": "2026-12-31T14:06:35+08:00",
       "dimensions": [
         1440,
-        2995
+        2978
       ],
-      "sha256": "f30504c7b333f91655905c26089a06d36d6013909af973f4c50db55b204e2acb",
+      "sha256": "a6e54948d5cc7005008f8f8b6ddda1715905570ed53b577034b4a7e050828526",
       "kind": "desktop"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T13:18:42+08:00",
+      "capturedAt": "2026-12-31T14:06:36+08:00",
       "dimensions": [
         390,
         844
@@ -228,7 +228,7 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-timeline.png",
       "url": "https://go.shanle-lab.com/lab/customization/#process",
-      "capturedAt": "2026-12-31T13:18:42+08:00",
+      "capturedAt": "2026-12-31T14:06:36+08:00",
       "dimensions": [
         352,
         813
@@ -268,28 +268,28 @@
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
   "customizationGuide": {
-    "checkedAt": "2026-12-31T13:18+08:00",
+    "checkedAt": "2026-12-31T14:08+08:00",
     "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
       "https://go.shanle-lab.com/lab/customization/guide.css": "3e2f521cf0e7928c1ef49bcc557090eaa968053bb09a38c169b09a18851c1b34",
-      "https://go.shanle-lab.com/lab/customization/": "c42264b3209a7af52243f28418c72fd57a96e795237ddb917f70d3d51300e2c0",
+      "https://go.shanle-lab.com/lab/customization/": "4445f321e7670765b93f46b968d190ef0267d0e1c538a39761f5f90e2938d76d",
       "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
-      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "cd4dece6d540bac9add07cd8ad5034d58a17ada2fbc20febace9b64d8463fe97",
+      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "37115533813ad7c9a271922b2c8859ab3e53036d6c369f258025090e7f6e9061",
       "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
       "https://go.shanle-lab.com/lab/customization/popsticker/": "cb1771ad2eaef176eaf5a57e57aa1d72c412f31463e99bb1796acea3867fe9ed",
-      "https://go.shanle-lab.com/lab/popsticker/": "9a6322adf20557a5c14ce4c5755f0950475b10d89236b7e563cd7c577ba08cb6",
+      "https://go.shanle-lab.com/lab/popsticker/": "2f042aa156ba6e7fa459f35ef3e880aa60feca5f5bffa2f79bd294ea0b72f93e",
       "https://go.shanle-lab.com/lab/popsticker/products.json": "783b9a492426c551d361ec209b257e18d776e199c916fa7045b41abd888ef3cf"
     },
     "guide": {
       "url": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
       "pages": 1,
-      "bytes": 1023895
+      "bytes": 1022676
     },
     "checks": [
       "浏览器 14 种宽度",
-      "三个 WhatsApp 直达链接与电子邮箱",
+      "两个 WhatsApp 直达链接与电子邮箱",
       "同页展开与旧入口定位",
       "PDF 下载内容一致",
       "11 个目录页面的联系入口",
@@ -298,5 +298,31 @@
       "电脑端在 1024、1280、1366、1440、1920 像素宽度核对 WhatsApp 和邮件入口，PDF 链接已核对。"
     ],
     "scope": "未发送询价，未测试实机应用唤起或实物打印。"
+  },
+  "catalogContactUpdate": {
+    "checkedAt": "2026-12-31T14:08+08:00",
+    "files": {
+      "https://go.shanle-lab.com/lab/": "399858cac378e7d2bcfd9b0e47856262d42a422fa23ffee7d0099584bc23a246",
+      "https://go.shanle-lab.com/lab/artsticker/": "34460c3e13421426a0c29f6624db2f50763146282ff481e55b1ff15f1bb2a505",
+      "https://go.shanle-lab.com/lab/lifestyle/": "12cf4d618a9f45072b084df465dfc540810a97559652438383d7216b074cb887",
+      "https://go.shanle-lab.com/lab/about/": "43d2460ef4c8529e5f8b6a71dc1f82256fb3e97e230e2d3b6ef738d7a4b41e79",
+      "https://go.shanle-lab.com/lab/retail-cases/": "797fed651e9b02806ce4fc9ac2999d7ec0d9cd258cfdabd1517898aed22bfc8f",
+      "https://go.shanle-lab.com/lab/stress-relief/": "283167c53673141879d36f32d65bf0bd63aa934ab98fe71b7d8103fd961540b9",
+      "https://go.shanle-lab.com/lab/popsticker/": "2f042aa156ba6e7fa459f35ef3e880aa60feca5f5bffa2f79bd294ea0b72f93e",
+      "https://go.shanle-lab.com/lab/catalog-2026/": "f7cb8755b1b328b8f1c4c80b25d1c2c5698002e585c813b45dbc587856d3a085",
+      "https://go.shanle-lab.com/lab/downloads/": "a104361ca97a031d4becf045ecb8c21982bb1a184ff4e56fd543ec8c1a1cdc38",
+      "https://go.shanle-lab.com/lab/pimple-patches/us-eu/": "a493ccc07e01531498d2953c554ec84d5614cfb351ac1f4fd69b7ffb9d0b9dc5",
+      "https://go.shanle-lab.com/lab/pimple-patches/asia/": "ade421446ca3a6c0a24970f796a724f221050e71f505d36eb1e17f0a0b6ba96b",
+      "https://go.shanle-lab.com/lab/pimple-patches/box-asia/": "90d87808c08ed2dc7c2c73b7fdf331c2cb60157218ca9783809c7b785e8c467f",
+      "https://go.shanle-lab.com/lab/retail-cases/reports/niko-christmas-20261121/": "efa819e4870eb8fc739bd4c6b77884baa2c3ae4fa031b623b4b834a7390b6628"
+    },
+    "selectionPDFs": {
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Selection-Sheet-A2.pdf": "e83a457d2624e3cfccdbd281b7ddedf3b3d5a8f9f5ca5b8899f7e08583017e95",
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Selection-Sheet-P2.pdf": "6dc36d61cb21cbaa74d697d11bc83e12ca0b786893f5ea363da557b153cc6a3c"
+    },
+    "checks": [
+      "官网 11 个目录及定制指南的两个 WhatsApp 直达号码和链接一致。",
+      "英文定制指南、PopSticker P2 与 ArtSticker A2 下载件已核对。"
+    ]
   }
 }

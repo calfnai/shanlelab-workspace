@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。1440 像素宽，六步横排，左下可通过 WhatsApp 或邮件询问排期。"
+      "note": "2026-12-31 正式站截图。1440 像素宽，六步横排，页尾提供两个 WhatsApp 直达号码和邮箱。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -546,7 +546,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T13:18+08:00",
+    "checkedAt": "2026-12-31T14:08+08:00",
     "summary": "2026-12-31 更新定制流程和英文单页。签约后约 8 周出厂，另加运输，预计东南亚约 12 周、欧洲约 14 周到货。其他目录保留各自核对日期。",
     "sites": [
       {
@@ -556,7 +556,7 @@
         "status": "已发布并核验",
         "summary": "电脑端横排显示六步流程。客户可在交期旁点击 WhatsApp 或邮件询问项目排期。",
         "image": 67,
-        "detail": "2026-12-31 核对 320 至 1920 像素的 14 种浏览器宽度、展开与收起、旧网址、三个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
+        "detail": "2026-12-31 核对 320 至 1920 像素的 14 种浏览器宽度、展开与收起、旧网址、两个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，324 包门槛只适用于现货批发。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
       },
       {
         "key": "cloudflare-hub",
@@ -1260,6 +1260,13 @@
         "title": "定制页分步说明，分列出厂与到货时间",
         "body": "电脑横排显示六步，手机竖排。东南亚约 4 周运输，欧洲约 6 周运输。各步骤的独立时长尚未对外公布。 网页和英文单页支持通过 WhatsApp 或邮件询问排期。",
         "source": "https://go.shanle-lab.com/lab/customization/#process",
+        "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "更新海外站 WhatsApp 联系方式",
+        "body": "定制指南和 11 个目录页面保留两个 WhatsApp 号码和邮箱。英文定制指南、PopSticker P2 和 ArtSticker A2 的网页下载件已同步更新，原始印刷文件保留。",
+        "source": "https://go.shanle-lab.com/lab/customization/#contact",
         "status": "已发布并核验"
       }
     ],
