@@ -483,28 +483,28 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。ArtSticker 材质报价下方展示背部撕拉条、主贴、卫星贴、品牌贴和双面收藏卡。"
+      "note": "2026-12-31 正式站截图。定制页全页，含硬纸壳正背面、开封漫画及两组联名案例。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
       "thumb": "documents/overseas-progress/screens/custom-guide-mobile.webp",
       "label": "定制流程 · 手机首屏",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。390 像素宽，首屏可直接发起 WhatsApp 对话或下载英文单页。"
+      "note": "2026-12-31 正式站截图。390 像素宽，核对 WhatsApp 与英文单页下载入口。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-art-materials.png",
       "thumb": "documents/overseas-progress/screens/custom-art-materials.webp",
       "label": "ArtSticker · 手机材质对比",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。每款产品图旁都有材质、定制参考单价和起订量。"
+      "note": "2026-12-31 正式站截图。三种材质分别展示定制单价、零售价和每款起订量。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-timeline.png",
       "thumb": "documents/overseas-progress/screens/custom-guide-timeline.webp",
       "label": "定制六步和到货时间 · 手机",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。390 像素宽。打样时核对颜色、手感和包装，交期表分列出厂和运输时间。"
+      "note": "2026-12-31 正式站截图。交期说明旁列出两个可点击的 WhatsApp 号码，并保留邮件入口。"
     },
     {
       "file": "documents/overseas-progress/screens/artsticker-sheet-desktop.png",
@@ -519,6 +519,41 @@
       "label": "PopSticker 选款纸 · 独立预览 · 桌面实拍",
       "note": "2026-12-31 正式站电脑端。仅展示 PopSticker 正面海报和背面全部 73 款，可直接下载该系列的双面 A4 文件。",
       "status": "已发布并核验"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-art-opening.png",
+      "thumb": "documents/overseas-progress/screens/custom-art-opening.webp",
+      "label": "ArtSticker · 包装与开封",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。硬纸壳正背面、平面透明 PET、主贴和卫星贴、双面彩印纸卡与三格开封漫画。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-art-examples.png",
+      "thumb": "documents/overseas-progress/screens/custom-art-examples.webp",
+      "label": "ArtSticker · 联名案例",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。对照凡几市集与上海 K11 的活动海报和成品，说明贴纸、纸卡与标志的处理。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-art-structure.png",
+      "thumb": "documents/overseas-progress/screens/custom-art-structure.webp",
+      "label": "ArtSticker · 结构与开封图解",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。电脑浏览器展示硬纸壳正背面和撕条开封过程。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-pop-blister.png",
+      "thumb": "documents/overseas-progress/screens/custom-pop-blister.webp",
+      "label": "PopSticker · 凸起的透明吸塑罩",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。电脑浏览器展示带弧形侧孔的凸起 PET 吸塑、皮贴和印刷纸卡。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/custom-cases.png",
+      "thumb": "documents/overseas-progress/screens/custom-cases.webp",
+      "label": "ArtSticker · 两组联名案例",
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。活动海报与成品对照，说明客户可以提供哪些设计素材。"
     }
   ],
   "links": [
@@ -560,17 +595,17 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T16:18:12+08:00",
-    "summary": "2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。",
+    "checkedAt": "2026-12-31T16:21:21+08:00",
+    "summary": "2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。 定制页补充两种包装结构、开封漫画和两组联名案例。",
     "sites": [
       {
         "key": "go-customization",
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "PopSticker 联名与全定制对照图、包装与压纹工艺，ArtSticker 三种材质、撕拉开口和双面收藏卡。四款均对照定制与零售价格。",
+        "summary": "PopSticker 凸起的 PET 吸塑罩与 ArtSticker 的硬纸壳和平面 PET 窗分别图解。凡几市集和上海 K11 展示从海报到成品的过程。",
         "image": 67,
-        "detail": "2026-12-31 核对 320 至 1920 像素的 15 种浏览器宽度、展开与收起、旧网址、两个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，整包 14.7 × 10 cm，每包最多 4 枚。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
+        "detail": "核对 15 种浏览器宽度、旧链接、材料与价格、两个 WhatsApp 号码和英文单页。PopSticker 每款 3,000 PCS 起，一件最多含 4 枚贴纸。ArtSticker 每款 1,000 PCS 起。约 8 周出厂，另计运输。"
       },
       {
         "key": "cloudflare-hub",
@@ -721,8 +756,18 @@
       },
       {
         "title": "ArtSticker · 三种材质和定制报价",
-        "url": "https://go.shanle-lab.com/lab/customization/#artsticker",
+        "url": "https://go.shanle-lab.com/lab/customization/#materials",
         "image": 69
+      },
+      {
+        "title": "ArtSticker · 包装与开封",
+        "url": "https://go.shanle-lab.com/lab/customization/#art-packaging",
+        "image": 73
+      },
+      {
+        "title": "ArtSticker · 联名案例",
+        "url": "https://go.shanle-lab.com/lab/customization/#artwork",
+        "image": 74
       },
       {
         "title": "海外 Hub · 手机",
@@ -1335,14 +1380,14 @@
         "title": "对照定制价格与零售价格",
         "body": "2026 年下半年主推款 PopSticker 列出美国市场参考零售价。PIPI 和 CHEWY 标注官网 12 月促销价，YOUNG 标注目录建议零售价。网页和英文 A4 单页均有两个系列的款式链接。",
         "source": "https://go.shanle-lab.com/lab/customization/#popsticker",
-        "status": "已发布并核验"
+        "status": "历史版本，已由同日修订稿替代"
       },
       {
         "date": "2026-12-31",
         "title": "ArtSticker 包装与收藏卡",
         "body": "根据品牌书第 33 页展示背部拉条、卫星贴与双面卡。英文定制单页同步更新。",
         "source": "https://go.shanle-lab.com/lab/customization/#art-packaging",
-        "status": "已发布并核验"
+        "status": "历史版本，已由同日修订稿替代"
       },
       {
         "date": "2026-12-31",
@@ -1357,13 +1402,44 @@
         "body": "目录的下载按钮只保存当前系列的文件。每个预览链接只展示该系列的两面，历史锚点已兼容。",
         "source": "https://go.shanle-lab.com/lab/downloads/",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "定制页计价与咨询入口",
+        "body": "统一按件计价和起订。交期旁显示两个 WhatsApp 号码。移除季节推荐及促销措辞，英文单页同步更新。",
+        "source": "https://go.shanle-lab.com/lab/customization/#process",
+        "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "两种透明包装的区别与开封方式",
+        "body": "PopSticker 采用凸起的 PET 吸塑罩。ArtSticker 用带前窗和背面撕条的硬纸壳，窗内是透明平片。内含主贴与卫星贴示例、双面彩印纸卡。",
+        "source": "https://go.shanle-lab.com/lab/customization/#art-packaging",
+        "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "活动海报与成品对照",
+        "body": "用凡几市集的吉祥物和上海 K11 的植物图案说明如何选贴纸元素、纸卡内容和标志位置。",
+        "source": "https://go.shanle-lab.com/lab/customization/#artwork",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
       {
         "title": "定制流程 · 英文 A4 单页",
         "href": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
-        "detail": "英文 A4 单页包含定制六步、交期、合作方式、包装压纹、撕拉条和收藏卡、定制与零售价格。"
+        "detail": "英文 A4 单页含交期、报价单位与包装说明，点击链接查看两组联名和开封图解。"
+      },
+      {
+        "title": "从活动海报到 ArtSticker",
+        "href": "https://go.shanle-lab.com/lab/customization/#artwork",
+        "detail": "凡几市集与上海 K11 联名案例。"
+      },
+      {
+        "title": "ArtSticker 结构与开封方式",
+        "href": "https://go.shanle-lab.com/lab/customization/#art-packaging",
+        "detail": "四项包装图解与三格撕条漫画。"
       },
       {
         "title": "海外站新旧路由对照",
