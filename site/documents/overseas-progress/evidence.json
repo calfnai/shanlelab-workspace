@@ -345,6 +345,17 @@
       ],
       "sha256": "05f3d564057c87dcde2513f20ed38def580ff0bee277b69b366bcae9b0a396c5",
       "kind": "mobile"
+    },
+    {
+      "file": "documents/overseas-progress/screens/artsticker-luggage-desktop.png",
+      "url": "https://go.shanle-lab.com/lab/artsticker/?sort=newest",
+      "capturedAt": "2026-12-31T16:54:29+08:00",
+      "dimensions": [
+        1440,
+        1040
+      ],
+      "sha256": "c06ce79fe7f8b2430a3f29d640d45421cf05dfcbcbf5adc777717f6499c90940",
+      "kind": "desktop"
     }
   ],
   "pdfs": [
@@ -506,5 +517,21 @@
     "sha256": "8bda82d9e94731e6609b32806d7bdbe8c0aa4b7f2613591fdbdcfb0126c5fbc6",
     "summary": "中文零售版将 171 款合并展示。么么黑的寿司猫、西瓜猫在最前面，迪士尼和小马宝莉随系列排列。8 款加大款皮皮贴标注“大尺寸行李箱专用”。",
     "checks": "140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。已核对选款、分享、价格与 9 种浏览器宽度。可按么么黑、迪士尼、小马宝莉、行李箱搜索。销售地区说明保留在详情中。"
+  },
+  "artStickerSuitcases": {
+    "checkedAt": "2026-12-31T16:54:47+08:00",
+    "files": {
+      "https://go.shanle-lab.com/lab/artsticker-cn/": "8bda82d9e94731e6609b32806d7bdbe8c0aa4b7f2613591fdbdcfb0126c5fbc6",
+      "https://go.shanle-lab.com/lab/artsticker/": "1f25ac45299fe6e6cfe01ff71302fe3584d94f038c19a130b62d2c3ec0e303b4",
+      "https://go.shanle-lab.com/lab/artsticker/?sort=newest": "1f25ac45299fe6e6cfe01ff71302fe3584d94f038c19a130b62d2c3ec0e303b4",
+      "https://go.shanle-lab.com/lab/artsticker/products.json": "43c2903268ba76ca2b595ffea72bc95b5c0a8559539c9b4deb2d4df871bbfd1e",
+      "https://go.shanle-lab.com/lab/artsticker/priority-sections.js": "4000c6898e70da2bf5f41970389c6503fb105018e6e0a1bd5a2954f85e6fc847",
+      "https://go.shanle-lab.com/lab/artsticker/regional-pricing.js": "180b488e91f4b069a8698de265da44cc2485cb1087528b95806ffc35652b8ec0",
+      "https://go.shanle-lab.com/lab/artsticker/priority-controls.css": "f043f117ab70caf9ab7ceba2e7dcd912833d3867dfea01c927f8ae48ff79d5be"
+    },
+    "checks": [
+      "中英文目录逐项核对 171 款。仅 SLL-SE-048 至 SLL-SE-055 共 8 款显示行李箱用途。",
+      "英文目录核对网格、列表、详情、已选清单、CSV、分享链接、搜索与 13 种浏览器宽度，商品数据和价格未改。"
+    ]
   }
 }

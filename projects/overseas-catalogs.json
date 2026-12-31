@@ -575,6 +575,13 @@
       "label": "ArtSticker 中文选款 · 临时零售版 · 手机宽度预览",
       "status": "已上线核验",
       "note": "2026-12-31 浏览器截图。中文零售版将 171 款合并展示。么么黑的寿司猫、西瓜猫在最前面，迪士尼和小马宝莉随系列排列。8 款加大款皮皮贴标注“大尺寸行李箱专用”。"
+    },
+    {
+      "file": "documents/overseas-progress/screens/artsticker-luggage-desktop.png",
+      "thumb": "documents/overseas-progress/screens/artsticker-luggage-desktop.webp",
+      "label": "ArtSticker · 大尺寸行李箱专用 · 电脑端",
+      "note": "2026-12-31 正式站截图。8 款大尺寸皮皮贴标注 Oversized · For suitcases。搜索 suitcase 或行李箱即可查看。",
+      "status": "已发布并核验"
     }
   ],
   "links": [
@@ -616,7 +623,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T16:51:33+08:00",
+    "checkedAt": "2026-12-31T16:54:47+08:00",
     "summary": "ArtSticker 可切换新品排序，同系列集中展示。2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。 定制页补充两种包装结构、开封漫画和两组联名案例。",
     "sites": [
       {
@@ -669,9 +676,9 @@
         "title": "ArtSticker 在线选款",
         "url": "https://go.shanle-lab.com/lab/artsticker/",
         "status": "已发布并核验",
-        "summary": "保留原目录顺序。可切换到 Newest first，同系列的交错号段合并展示。",
-        "image": 78,
-        "detail": "用每个系列最大的型号尾号排先后，系列内按尾号从大到小。普通款 152 款在前，Disney 15 款和 Hasbro 4 款保留独立授权分区。若指定材质优先，则在优先组和其余组内分别排序。型号仅作参考。"
+        "summary": "保留原目录顺序。可切换到 Newest first，同系列的交错号段合并展示。8 款大尺寸皮皮贴标注 Oversized · For suitcases。搜索 suitcase 或行李箱即可查看。",
+        "image": 81,
+        "detail": "用每个系列最大的型号尾号排先后，系列内按尾号从大到小。普通款 152 款在前，Disney 15 款和 Hasbro 4 款保留独立授权分区。若指定材质优先，则在优先组和其余组内分别排序。型号仅作参考。 行李箱款为 SLL-SE-048 至 SLL-SE-055，标注随款号保留。"
       },
       {
         "key": "artsticker-cn",
@@ -1478,6 +1485,13 @@
         "title": "ArtSticker 中文选款 · 临时零售版",
         "body": "中文零售版将 171 款合并展示。么么黑的寿司猫、西瓜猫在最前面，迪士尼和小马宝莉随系列排列。8 款加大款皮皮贴标注“大尺寸行李箱专用”。英文原页不变。",
         "source": "https://go.shanle-lab.com/lab/artsticker-cn/",
+        "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "ArtSticker 英文目录标出 8 款行李箱贴",
+        "body": "8 款大尺寸皮皮贴标注 Oversized · For suitcases。搜索 suitcase 或行李箱即可查看。 已核对中英文目录对应款号。",
+        "source": "https://go.shanle-lab.com/lab/artsticker/",
         "status": "已发布并核验"
       }
     ],
