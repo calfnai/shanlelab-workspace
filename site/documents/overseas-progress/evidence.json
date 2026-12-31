@@ -195,12 +195,12 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T16:20:46+08:00",
+      "capturedAt": "2026-12-31T16:34:13+08:00",
       "dimensions": [
         1440,
         4824
       ],
-      "sha256": "ad32e2ea202ee54303bd3a9efd96c150a64294f919b3ff1e37a8a354355fe43d",
+      "sha256": "48bc973b6dee959747a9baae0c3ea9f938b52d1d5ed19f3f0d8d2da788b40f4a",
       "kind": "desktop"
     },
     {
@@ -261,12 +261,12 @@
     {
       "file": "documents/overseas-progress/screens/custom-art-opening.png",
       "url": "https://go.shanle-lab.com/lab/customization/#art-packaging",
-      "capturedAt": "2026-12-31T16:21:08+08:00",
+      "capturedAt": "2026-12-31T16:34:31+08:00",
       "dimensions": [
         316,
         942
       ],
-      "sha256": "8390711391fb0e82a44c665a42b24b3c4ad1582de0572635fa0db0478a82b169",
+      "sha256": "5e4ed2544eea1ee0e78921f2fb82679d2d6397a7a96c51530fce25cc6700e27b",
       "kind": "mobile"
     },
     {
@@ -283,12 +283,12 @@
     {
       "file": "documents/overseas-progress/screens/custom-art-structure.png",
       "url": "https://go.shanle-lab.com/lab/customization/#art-packaging",
-      "capturedAt": "2026-12-31T16:21:08+08:00",
+      "capturedAt": "2026-12-31T16:34:30+08:00",
       "dimensions": [
         1132,
         573
       ],
-      "sha256": "bf19aef11fe26761674b4a96bdb01b4c6ffb0bd7f8b8c33146a79e760a5ec71d",
+      "sha256": "ec386313681a0a55bf05468fb3df223553508fb757fbce744d715133e1e12755",
       "kind": "desktop"
     },
     {
@@ -364,13 +364,13 @@
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
   "customizationGuide": {
-    "checkedAt": "2026-12-31T16:21:21+08:00",
+    "checkedAt": "2026-12-31T16:34:40+08:00",
     "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
       "https://go.shanle-lab.com/lab/customization/guide.css": "00b91acf4aca0e59c53090c70d5a8cc8dc8f8a7e4473ab6bd35a597f73bf8180",
-      "https://go.shanle-lab.com/lab/customization/": "2d747586e06161ec6d871b6945b572810f5e261e711d3513cf40b7f00f58e806",
+      "https://go.shanle-lab.com/lab/customization/": "69bd2a96875d85af17280d9c2bd1d24694de790bb846c4ed3c15b9966e444406",
       "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
       "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "93801502add7d51aad95b2752fa0d3126b18d932d94e7d342630501c3349dc8b",
       "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
@@ -390,18 +390,19 @@
       "定制报价与起订单位统一。ArtSticker 三种材质显示 Retail，已去除季节推荐和促销说明。",
       "PopSticker 的凸起透明吸塑保留标准轮廓与两侧开口。ArtSticker 显示同一硬纸壳正背面、平面 PET 窗、主贴和卫星贴、双面彩印纸卡。",
       "三格开封漫画展示撕条提起、横向拉开、取出内件。两组品牌书联名案例按原海报和成品对照。",
-      "英文单页仍为一张 A4，核验定制与零售单价及两个网页图解入口。"
+      "英文单页仍为一张 A4，核验定制与零售单价及两个网页图解入口。",
+      "花朵款 SLL-ART-019 采用产品原图与品牌书第 33 页旧版同款背面。开封三格共用这一背面，取出的花朵、流星和纸卡与分层图一致。"
     ],
     "scope": "浏览器模拟移动宽度。未实测手机、开封实物、印刷或联系客户。",
     "packagingAssets": {
       "https://go.shanle-lab.com/lab/partner-assets/art-pack/paper.png": "42fddee7f53747c2864f7e96a3f1f397bb0fe1c5a55ce2d149b1528715c92eb5",
-      "https://go.shanle-lab.com/lab/partner-assets/art-pack/front.jpeg": "4d14827b0d1910fa56b48a15800f30e13fac8584701a80874aa2fdb454bd2c29",
       "https://go.shanle-lab.com/lab/partner-assets/art-pack/pair.png": "b5fb5b836d9f62374b2596f44d2ad891c7fbe3a00e1aeb74419419af652d119b",
       "https://go.shanle-lab.com/lab/partner-assets/art-pack/k11-pipi.png": "069a847c61fc600d2b1d41fc66cd28edb7c8267ea77ee9681ba38341faa67396",
       "https://go.shanle-lab.com/lab/partner-assets/art-pack/gathering-poster.jpg": "645d0a6772357cdc0637b0e8b1a8aef4dd84eddc32cba1e8d0ca1ea2784da06d",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/flower-front.webp": "172984bb414ef3973b8df638d2c0856e2853e2c2bcf2db1ac1700c8a0a6af405",
       "https://go.shanle-lab.com/lab/partner-assets/art-pack/gathering-chewy.png": "cbcfa6866ac1de4d15c0bad018acb559cace8473ca40366c2a19b5cadd1eacce",
-      "https://go.shanle-lab.com/lab/partner-assets/art-pack/k11-poster.jpg": "c979d9c5cbf197df77d649451af774023f73b1a008836d32566fe35555cac34f",
-      "https://go.shanle-lab.com/lab/partner-assets/art-pack/back.png": "852f4e7f4951ffd33cee721722c58d8fe02986d116cfc68b408552a7237ef3bf"
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/flower-back.png": "cebdbe2084842a9facb338cd086e84c35027c0fa0f3f30b635ab63457878a05c",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/k11-poster.jpg": "c979d9c5cbf197df77d649451af774023f73b1a008836d32566fe35555cac34f"
     }
   },
   "catalogContactUpdate": {

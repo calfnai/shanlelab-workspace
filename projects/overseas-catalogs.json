@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。定制页全页，含硬纸壳正背面、开封漫画及两组联名案例。"
+      "note": "2026-12-31 正式站截图。定制页全页，含花朵款包装拆解、开封漫画及两组联名案例。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -525,7 +525,7 @@
       "thumb": "documents/overseas-progress/screens/custom-art-opening.webp",
       "label": "ArtSticker · 包装与开封",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。硬纸壳正背面、平面透明 PET、主贴和卫星贴、双面彩印纸卡与三格开封漫画。"
+      "note": "2026-12-31 正式站截图。同一款 atomo fafa 黄花和流星贴纸，从包装正背面到取出纸卡。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-art-examples.png",
@@ -539,7 +539,7 @@
       "thumb": "documents/overseas-progress/screens/custom-art-structure.webp",
       "label": "ArtSticker · 结构与开封图解",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。电脑浏览器展示硬纸壳正背面和撕条开封过程。"
+      "note": "2026-12-31 正式站截图。以品牌书收录的旧版花朵款为例，展示纸壳正背、平面 PET 窗、两枚贴纸、纸卡及撕条开封。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-pop-blister.png",
@@ -602,7 +602,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T16:30:51+08:00",
+    "checkedAt": "2026-12-31T16:34:40+08:00",
     "summary": "ArtSticker 可切换新品排序，同系列集中展示。2026-12-31 目录内直接下载对应系列的 PDF。ArtSticker 和 PopSticker 各有一个可单独发送的正反面预览地址。每份 A4 正面为海报，背面一页列全该系列款式。 定制页补充两种包装结构、开封漫画和两组联名案例。",
     "sites": [
       {
@@ -610,7 +610,7 @@
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "PopSticker 凸起的 PET 吸塑罩与 ArtSticker 的硬纸壳和平面 PET 窗分别图解。凡几市集和上海 K11 展示从海报到成品的过程。",
+        "summary": "PopSticker 凸起的 PET 吸塑罩与 ArtSticker 花朵款的硬纸壳和平面 PET 窗分别图解。凡几市集和上海 K11 展示从海报到成品的过程。",
         "image": 67,
         "detail": "核对 15 种浏览器宽度、旧链接、材料与价格、两个 WhatsApp 号码和英文单页。PopSticker 每款 3,000 PCS 起，一件最多含 4 枚贴纸。ArtSticker 每款 1,000 PCS 起。约 8 周出厂，另计运输。"
       },
@@ -1437,6 +1437,13 @@
         "body": "同系列的款号集中显示。已核对松三岁、Stitch、Starfy 和 A Dirty Monkey 等系列。默认排序、搜索、授权分区和已选商品保留。",
         "source": "https://go.shanle-lab.com/lab/artsticker/?sort=newest",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "花朵款包装与内件逐一对照",
+        "body": "以 atomo fafa 的花朵款为例，透过正面窗口可以看到黄花和流星。撕开背面纸条，取出的两枚贴纸与花纹纸卡和分层图一致。",
+        "source": "https://go.shanle-lab.com/lab/customization/#art-packaging",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
@@ -1458,7 +1465,7 @@
       {
         "title": "ArtSticker 结构与开封方式",
         "href": "https://go.shanle-lab.com/lab/customization/#art-packaging",
-        "detail": "四项包装图解与三格撕条漫画。"
+        "detail": "同一款花朵包装的正背面、分层图和撕条开封漫画。"
       },
       {
         "title": "海外站新旧路由对照",
