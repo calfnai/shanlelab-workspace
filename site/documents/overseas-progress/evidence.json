@@ -327,23 +327,23 @@
     {
       "file": "documents/overseas-progress/screens/artsticker-cn-desktop.png",
       "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
-      "capturedAt": "2026-12-31T16:45:49+08:00",
+      "capturedAt": "2026-12-31T16:51:31+08:00",
       "dimensions": [
         1440,
         1020
       ],
-      "sha256": "2b3489a1e6863854a1f4a740f34416435dd68f38f6c5d15e5027eefc0dbb12d3",
+      "sha256": "175682bcb5b5724c1c220ea83e8c41bafaf7f6276b5c9a2a72d49935ee28efad",
       "kind": "desktop"
     },
     {
       "file": "documents/overseas-progress/screens/artsticker-cn-mobile.png",
       "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
-      "capturedAt": "2026-12-31T16:45:49+08:00",
+      "capturedAt": "2026-12-31T16:51:31+08:00",
       "dimensions": [
         390,
         900
       ],
-      "sha256": "314c338b349610059a7261cbb326fe6f6df83375e899b77e8e5cb728e8c6485d",
+      "sha256": "05f3d564057c87dcde2513f20ed38def580ff0bee277b69b366bcae9b0a396c5",
       "kind": "mobile"
     }
   ],
@@ -501,10 +501,10 @@
     "scope": "参考型号排序，未核验实际发布日期。"
   },
   "artStickerCN": {
-    "checkedAt": "2026-12-31T16:45:51+08:00",
+    "checkedAt": "2026-12-31T16:51:33+08:00",
     "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
-    "sha256": "6a9cab361384a20df5ec872dccedd6affd5d34d19a9def9ea96d013a697961dc",
-    "summary": "独立中文链接保留 171 款与新品排序。140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。",
-    "checks": "逐款比对原目录的建议零售价、图片和排序，核对搜索、品类优先、列表、选款分享与 CSV 导出。已检查 320 至 1440 像素的 9 种浏览器宽度，未在实体手机上测试。"
+    "sha256": "8bda82d9e94731e6609b32806d7bdbe8c0aa4b7f2613591fdbdcfb0126c5fbc6",
+    "summary": "中文零售版将 171 款合并展示。么么黑的寿司猫、西瓜猫在最前面，迪士尼和小马宝莉随系列排列。8 款加大款皮皮贴标注“大尺寸行李箱专用”。",
+    "checks": "140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。已核对选款、分享、价格与 9 种浏览器宽度。可按么么黑、迪士尼、小马宝莉、行李箱搜索。销售地区说明保留在详情中。"
   }
 }
