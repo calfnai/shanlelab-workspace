@@ -195,18 +195,18 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T14:19:39+08:00",
+      "capturedAt": "2026-12-31T14:40:35+08:00",
       "dimensions": [
         1440,
-        3044
+        3529
       ],
-      "sha256": "656af4d1f7516728f5e522c7ac64515792f32883a69b7c504e35c9a562aa6464",
+      "sha256": "31b8b0118e528f56d9c2210678c6d7a3903509a473aa889c1f5f289adb46d057",
       "kind": "desktop"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T14:19:40+08:00",
+      "capturedAt": "2026-12-31T14:40:36+08:00",
       "dimensions": [
         390,
         844
@@ -228,7 +228,7 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-timeline.png",
       "url": "https://go.shanle-lab.com/lab/customization/#process",
-      "capturedAt": "2026-12-31T14:19:40+08:00",
+      "capturedAt": "2026-12-31T14:40:36+08:00",
       "dimensions": [
         352,
         829
@@ -268,15 +268,15 @@
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
   "customizationGuide": {
-    "checkedAt": "2026-12-31T14:20+08:00",
+    "checkedAt": "2026-12-31T14:40+08:00",
     "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
-      "https://go.shanle-lab.com/lab/customization/guide.css": "2a72a0c86a84a8611a2e3ce282dc40b149ff29425e41c068e49a8afbe64d84e5",
-      "https://go.shanle-lab.com/lab/customization/": "6aaacc1cb49ea958b3d7a0f0b87566375f13014657a4c8957840eda665d4079a",
+      "https://go.shanle-lab.com/lab/customization/guide.css": "709c1a9fcd7736ad167d4f5728fbfc401e8d3d48e6519282addcb06bb821a64f",
+      "https://go.shanle-lab.com/lab/customization/": "94bc1ce9249d0bbed2a047e153cb47ab94366247bbe0d0361619ed93705b3fc4",
       "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
-      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "8258bb46aea7b6f6d499c21fe74bc6cd655bf39b2bca3ad72232bfab707a18aa",
+      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "9b1cd4a10c7b658f06c14174682d368d513e18b16072d4e3c7443abfec66675e",
       "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
       "https://go.shanle-lab.com/lab/customization/popsticker/": "cb1771ad2eaef176eaf5a57e57aa1d72c412f31463e99bb1796acea3867fe9ed",
       "https://go.shanle-lab.com/lab/popsticker/": "2f042aa156ba6e7fa459f35ef3e880aa60feca5f5bffa2f79bd294ea0b72f93e",
@@ -286,7 +286,7 @@
     "guide": {
       "url": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
       "pages": 1,
-      "bytes": 2797493
+      "bytes": 2842805
     },
     "checks": [
       "浏览器 14 种宽度",
@@ -297,7 +297,8 @@
       "三款材质各自的单价和起订量、默认展开、旧 PIPI 图片链接、单页 PDF 内三组报价",
       "六步逐项说明、手机竖排时间线、出厂时间与运输时间、两地合计交期",
       "电脑端在 1024、1280、1366、1440、1920 像素宽度核对 WhatsApp 和邮件入口，PDF 链接已核对。",
-      "PopSticker 整包 14.7 × 10 cm、PET 吸塑、PU 皮及不干胶、纸质背卡、专用模具压纹说明与同款实拍。英文单页仍为一页 A4。"
+      "PopSticker 整包 14.7 × 10 cm、PET 吸塑、PU 皮及不干胶、纸质背卡、专用模具压纹说明与同款实拍。英文单页仍为一页 A4。",
+      "PopSticker 联名图放大兔标和客户标志，全定制图展示正反面设计示例。网页和英文 A4 单页均已核验。"
     ],
     "scope": "未发送询价，未测试实机应用唤起或实物打印。"
   },

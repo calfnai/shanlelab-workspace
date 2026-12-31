@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。PopSticker 分层图标注整包尺寸和三层材质，同款实拍展示开模压纹。"
+      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。两种合作方式并排展示，联名图圈出双标位置，全定制图标注包装正反面的设计示例。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -546,7 +546,7 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T14:20+08:00",
+    "checkedAt": "2026-12-31T14:40+08:00",
     "summary": "2026-12-31 更新定制流程和英文单页。签约后约 8 周出厂，另加运输，预计东南亚约 12 周、欧洲约 14 周到货。其他目录保留各自核对日期。",
     "sites": [
       {
@@ -554,7 +554,7 @@
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "电脑端横排展示定制六步。PopSticker 分层图标明包装尺寸与材质，同款实拍展示皮面压纹，客户可通过 WhatsApp 或邮件咨询。",
+        "summary": "PopSticker 联名与全定制并排展示，标明双标位置和整张背卡可定制的内容。下方展示包装结构和开模压纹实拍。",
         "image": 67,
         "detail": "2026-12-31 核对 320 至 1920 像素的 14 种浏览器宽度、展开与收起、旧网址、两个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，整包 14.7 × 10 cm，每包最多 4 枚。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
       },
@@ -1282,13 +1282,20 @@
         "body": "分层图标注 14.7 × 10 cm 整包尺寸、透明 PET 吸塑、带背胶的 PU 皮贴纸和双面印刷纸卡。用黄色行李箱实拍说明定制模具压出的凸棱和凹线，提醒客户在打样时核对颜色、触感与包装。英文 A4 单页已同步。",
         "source": "https://go.shanle-lab.com/lab/customization/#popsticker",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "用包装图对照联名和全定制",
+        "body": "联名图圈出正面兔标旁的合作方标志位置，放大展示双标，背面可整面定制。全定制图展示正面的品牌、款名、图案与标语，以及背面的品牌故事、产品和联系信息。英文 A4 单页已同步。",
+        "source": "https://go.shanle-lab.com/lab/customization/#two-ways",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
       {
         "title": "定制流程 · 英文 A4 单页",
         "href": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
-        "detail": "英文 A4 单页包含定制六步、交期、包装规格、开模压纹特写和报价，可通过 WhatsApp 或邮件询问排期。"
+        "detail": "英文 A4 单页包含定制六步、交期、联名和全定制对照图、包装规格、压纹特写与报价。"
       },
       {
         "title": "海外站新旧路由对照",
