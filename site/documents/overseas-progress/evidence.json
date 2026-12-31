@@ -312,6 +312,17 @@
       ],
       "sha256": "6e80207d0dc508f25abfeefef3d4381caaa4e91a5a34729a490d3831407104b3",
       "kind": "desktop"
+    },
+    {
+      "file": "documents/overseas-progress/screens/artsticker-newest-desktop.png",
+      "url": "https://go.shanle-lab.com/lab/artsticker/?sort=newest",
+      "capturedAt": "2026-12-31T16:30:37+08:00",
+      "dimensions": [
+        1440,
+        1060
+      ],
+      "sha256": "de89d75c090285992ee27844af5b922c9a525d3587710e4f1d5ec1c425dcc843",
+      "kind": "desktop"
     }
   ],
   "pdfs": [
@@ -449,5 +460,21 @@
       "下载文件未改动。逐一核对背面 73 和 171 个款号。"
     ],
     "scope": "未实物试印。"
+  },
+  "artStickerSorting": {
+    "checkedAt": "2026-12-31T16:30:51+08:00",
+    "files": {
+      "https://go.shanle-lab.com/lab/artsticker/": "6a709a5b5ceee2c54165ce370bc35205bc3ae0874297785d81b958cd59a99388",
+      "https://go.shanle-lab.com/lab/artsticker/?sort=newest": "6a709a5b5ceee2c54165ce370bc35205bc3ae0874297785d81b958cd59a99388",
+      "https://go.shanle-lab.com/lab/artsticker/products.json": "43c2903268ba76ca2b595ffea72bc95b5c0a8559539c9b4deb2d4df871bbfd1e",
+      "https://go.shanle-lab.com/lab/artsticker/priority-sections.js": "4000c6898e70da2bf5f41970389c6503fb105018e6e0a1bd5a2954f85e6fc847",
+      "https://go.shanle-lab.com/lab/artsticker/regional-pricing.js": "180b488e91f4b069a8698de265da44cc2485cb1087528b95806ffc35652b8ec0",
+      "https://go.shanle-lab.com/lab/artsticker/priority-controls.css": "f043f117ab70caf9ab7ceba2e7dcd912833d3867dfea01c927f8ae48ff79d5be"
+    },
+    "checks": [
+      "保留默认顺序，支持直接打开新品排序。各分区内按系列最大型号尾号降序，系列内按尾号降序。",
+      "已核对 171 款、授权分区及地区说明、跨号段系列、搜索、材质优先、视图切换、勾选保留、共享选款顺序和 15 种浏览器宽度。"
+    ],
+    "scope": "参考型号排序，未核验实际发布日期。"
   }
 }
