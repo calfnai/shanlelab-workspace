@@ -48,12 +48,12 @@
     {
       "file": "documents/overseas-progress/screens/downloads-desktop.png",
       "url": "https://go.shanle-lab.com/lab/downloads/",
-      "capturedAt": "2026-12-31T15:41:41+08:00",
+      "capturedAt": "2026-12-31T15:51:47+08:00",
       "dimensions": [
         1440,
         951
       ],
-      "sha256": "2d9aa1fdd38ba47a308473c1056b8d26a0d2a0ebb1f4ee8a733ae2eba259a886",
+      "sha256": "826f571545d24a60a88590af85c3350111a97a79d2f09e3e54b18164865d3611",
       "kind": "desktop"
     },
     {
@@ -242,19 +242,23 @@
       "key": "popsticker",
       "url": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf",
       "pages": 2,
-      "bytes": 2962731,
-      "sha256": "6e6aaf8e9514e7352956597ef8fadb50cbe40571e333feaf96eaeb647bb775bb",
+      "bytes": 7324414,
+      "sha256": "ee66d5e2004d399bc45eda80ca38c254c941226780ebfa05315c45dd7cb10250",
       "matchesLocal": true,
-      "checkedAt": "2026-12-31T15:42+08:00"
+      "checkedAt": "2026-12-31T15:52:06+08:00",
+      "front": "poster",
+      "backDesigns": 73
     },
     {
       "key": "artsticker",
       "url": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf",
       "pages": 2,
-      "bytes": 3642610,
-      "sha256": "e84087167c0e986c7116799fcb5de1ff0611bd24a9be55a7a2b8d8a22b416738",
+      "bytes": 3837344,
+      "sha256": "b25b6477addc8dd8661b436aa740103eb623cc320d248348687abc0c0574755c",
       "matchesLocal": true,
-      "checkedAt": "2026-12-31T15:42+08:00"
+      "checkedAt": "2026-12-31T15:52:06+08:00",
+      "front": "poster",
+      "backDesigns": 171
     },
     {
       "key": "shanle",
@@ -340,28 +344,28 @@
     ]
   },
   "selectionSheets": {
-    "checkedAt": "2026-12-31T15:42+08:00",
+    "checkedAt": "2026-12-31T15:52:06+08:00",
     "url": "https://go.shanle-lab.com/lab/downloads/",
     "files": {
-      "https://go.shanle-lab.com/lab/downloads/popsticker-back.webp": "433e9c53a16c4da4f30f91f3a13df23cde5636738496937e6ecd8735facefe46",
-      "https://go.shanle-lab.com/lab/downloads/sheets.css": "898f1e574de9d08e7bf7dbbf6fc3b7b46cd245268611ced8b9b3c25cf7872efe",
-      "https://go.shanle-lab.com/lab/downloads/popsticker-front.webp": "a95e716ac4a170f1cee502b60e63fa87f73869dad391701f0a8793c28a3068b0",
-      "https://go.shanle-lab.com/lab/downloads/popsticker-back-large.webp": "eec0fc54af00a37b9016942bd3bdd1082cb2306c1eff6926e46058d117ee431c",
-      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf": "6e6aaf8e9514e7352956597ef8fadb50cbe40571e333feaf96eaeb647bb775bb",
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf": "ee66d5e2004d399bc45eda80ca38c254c941226780ebfa05315c45dd7cb10250",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-front.webp": "802319868dd827bd725431c367d37cb51211cbf3eb4fc53e7559ea99f4743996",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-front-large.webp": "3b6eb0f93a52a8c75684bacffdbc93498cd619e8eb7df871b6df1acfd67523c0",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-back.webp": "90baa6e52cd6dd2b7daf5b0d32d57e7d4fda4c1222cccc45bee8f28dd774d2c0",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-back-large.webp": "bd5ebf461c6f32d03b496340d732ff685d2bca6aabe24ec2e060cbe971f04a2c",
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf": "b25b6477addc8dd8661b436aa740103eb623cc320d248348687abc0c0574755c",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-back.webp": "a16d90c4c82549e1a51690cf953d19fe2125079fe92cd2484aa8002f66fc7aa2",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-front-large.webp": "fb56980694d7714a0217e5169590f6a97365105379ba543d6447635ccdd002c9",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-back-large.webp": "eb60a6cf600648784843c8fd1bd586083f0ed203814995c4cffe59e2602bff9d",
+      "https://go.shanle-lab.com/lab/downloads/": "2d47245fc54b954ed5d53d8edafed49f5525b6ad630532369c3bafd7e7c9426c",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-front.webp": "a27123769091a72b1637b3955c5faaf08987325f9f68d4bf1cb11cb5ea872d5a",
+      "https://go.shanle-lab.com/lab/downloads/sheets.css": "b0bd200e5a74022d548179c44a25434cfa8ff57d43fe9ff5224f1bc2a3a925e7",
       "https://go.shanle-lab.com/lab/downloads/sheets.js": "7847a7dc616cc76968455e7574189d6db7b13fee5c98be3cc4290a725903130e",
-      "https://go.shanle-lab.com/lab/downloads/artsticker-front-large.webp": "68438dbce865b8914cde6800a65c1885ed8500affdf71226fe80c719c053e5bf",
-      "https://go.shanle-lab.com/lab/downloads/artsticker-front.webp": "e64dca62f5fe1024110dc31e331cd7da4125d93ad45d8c96fd35ed1efa75b47b",
-      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf": "e84087167c0e986c7116799fcb5de1ff0611bd24a9be55a7a2b8d8a22b416738",
-      "https://go.shanle-lab.com/lab/downloads/popsticker-front-large.webp": "61e0a5560bc1a451cb02f27a8cca49f91dc064839226ce69f86ad4f0cdcf6d91",
-      "https://go.shanle-lab.com/lab/downloads/index.html": "0da1c22278e1fdf93b4df463151460cf525fbff7533cba80f21c5be999686347",
       "https://go.shanle-lab.com/lab/popsticker/products.json": "783b9a492426c551d361ec209b257e18d776e199c916fa7045b41abd888ef3cf",
-      "https://go.shanle-lab.com/lab/downloads/artsticker-back-large.webp": "1a12958928cdfb1957562f90d782f98fdc3df4028ae7c986d76a8256ee6eafab",
-      "https://go.shanle-lab.com/lab/artsticker/products.json": "43c2903268ba76ca2b595ffea72bc95b5c0a8559539c9b4deb2d4df871bbfd1e",
-      "https://go.shanle-lab.com/lab/downloads/artsticker-back.webp": "480da153b592fb75defacfd5a3098fdb1475ddd5339fca4088ba3eb084659fd2"
+      "https://go.shanle-lab.com/lab/artsticker/products.json": "43c2903268ba76ca2b595ffea72bc95b5c0a8559539c9b4deb2d4df871bbfd1e"
     },
     "checks": [
-      "逐款比对两个在线目录的 244 个款号。",
-      "核对两份 A4 双页 PDF、正反面预览与放大、无脚本链接和电脑端下载文件。"
+      "正面为宣传海报，背面分别收录 PopSticker 全部 73 款和 ArtSticker 全部 171 款。逐一核对第二页全部款号。",
+      "核对正式站两份 A4 双页下载、四张预览、四张放大图、无脚本链接和 10 种浏览器尺寸。"
     ],
     "scope": "未实物试印。"
   }
