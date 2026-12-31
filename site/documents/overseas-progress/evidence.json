@@ -47,13 +47,13 @@
     },
     {
       "file": "documents/overseas-progress/screens/downloads-desktop.png",
-      "url": "https://shanle-lab-overseas.vercel.app/downloads/",
-      "capturedAt": "2026-11-06T20:38+08:00",
+      "url": "https://go.shanle-lab.com/lab/downloads/",
+      "capturedAt": "2026-12-31T15:41:41+08:00",
       "dimensions": [
         1440,
-        1000
+        951
       ],
-      "sha256": "b19c5fa4e5428c70dbe42467401deef5a93c815d53d7cb0d21c0a75f6cdb0f67",
+      "sha256": "2d9aa1fdd38ba47a308473c1056b8d26a0d2a0ebb1f4ee8a733ae2eba259a886",
       "kind": "desktop"
     },
     {
@@ -195,12 +195,12 @@
     {
       "file": "documents/overseas-progress/screens/custom-guide-desktop.png",
       "url": "https://go.shanle-lab.com/lab/customization/",
-      "capturedAt": "2026-12-31T15:14:35+08:00",
+      "capturedAt": "2026-12-31T15:41:26+08:00",
       "dimensions": [
         1440,
-        3601
+        3987
       ],
-      "sha256": "398737589efb1bcfb6b407618754ee889d9acd526d323389d8f60607eb4c244d",
+      "sha256": "6b4cc93a5a16a5df8320f2f1c2cefa14f6a160232322b430a882eea15a7971d6",
       "kind": "desktop"
     },
     {
@@ -240,19 +240,21 @@
   "pdfs": [
     {
       "key": "popsticker",
-      "url": "https://shanle-lab-overseas.vercel.app/downloads/SHANLE-LAB-PopSticker-Selection-Sheet-2026-10-26.pdf",
+      "url": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf",
       "pages": 2,
-      "bytes": 1929854,
-      "sha256": "7c60be94268fb87866eadef2954f1f5e34ef63585e88b52c6f134d9a1e638a9d",
-      "matchesLocal": true
+      "bytes": 2962731,
+      "sha256": "6e6aaf8e9514e7352956597ef8fadb50cbe40571e333feaf96eaeb647bb775bb",
+      "matchesLocal": true,
+      "checkedAt": "2026-12-31T15:42+08:00"
     },
     {
       "key": "artsticker",
-      "url": "https://shanle-lab-overseas.vercel.app/downloads/SHANLE-LAB-ArtSticker-Selection-Sheet-2026-10-26.pdf",
-      "pages": 4,
-      "bytes": 4631320,
-      "sha256": "1e57d1645177cf0a42db63da00d713a78b8e00cb5d10ab0138f23ece1abaf4b3",
-      "matchesLocal": true
+      "url": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf",
+      "pages": 2,
+      "bytes": 3642610,
+      "sha256": "e84087167c0e986c7116799fcb5de1ff0611bd24a9be55a7a2b8d8a22b416738",
+      "matchesLocal": true,
+      "checkedAt": "2026-12-31T15:42+08:00"
     },
     {
       "key": "shanle",
@@ -268,15 +270,15 @@
     "历史发送、客户接收、旧链接逐项兼容均未在本轮验证。"
   ],
   "customizationGuide": {
-    "checkedAt": "2026-12-31T15:14+08:00",
+    "checkedAt": "2026-12-31T15:42+08:00",
     "status": "正式页已发布并核验",
     "productionUrl": "https://go.shanle-lab.com/lab/customization/",
     "previewUrl": "https://custom-guide.shanle-overseas-go.pages.dev/lab/customization/",
     "files": {
-      "https://go.shanle-lab.com/lab/customization/guide.css": "56ee1e6b4a78548f92bf24a4d80f2cd27dcda2fa155d028c68246fd5952b4e14",
-      "https://go.shanle-lab.com/lab/customization/": "d93772591a2356a08ddfbee8a2817561b47a306e7bdcfbf012cba3f028fbcecc",
+      "https://go.shanle-lab.com/lab/customization/guide.css": "7bc66e89087708cd5e84a29d5eba869cf9fa4403c7ae4bbccb32ac3f26965ae5",
+      "https://go.shanle-lab.com/lab/customization/": "4834fda1fbdcba75f91a5f0328d9fedfaadb2c0589af3c663e55ade30b049939",
       "https://go.shanle-lab.com/lab/customization/guide.js": "3f3fb037d8f6c3d283aa9fe757325375362e7c55a2e9d32a706727ba8c736472",
-      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "42b830bc9cdd83e5b48ac3ca68d4dde594eb6e119afc3c33f0d6ba3414f5660b",
+      "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf": "a01b9772b1fa2008978427647e25f7cfa6838b804091c4e882131dd63f09aa62",
       "https://go.shanle-lab.com/lab/customization/artsticker/": "9af18b090fb683a832f7100ad51daa03e06fce348e282ecb6ff5be0f93eb6f43",
       "https://go.shanle-lab.com/lab/customization/popsticker/": "cb1771ad2eaef176eaf5a57e57aa1d72c412f31463e99bb1796acea3867fe9ed",
       "https://go.shanle-lab.com/lab/popsticker/": "2f042aa156ba6e7fa459f35ef3e880aa60feca5f5bffa2f79bd294ea0b72f93e",
@@ -286,7 +288,7 @@
     "guide": {
       "url": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
       "pages": 1,
-      "bytes": 2859915
+      "bytes": 2860673
     },
     "checks": [
       "浏览器 14 种宽度",
@@ -299,9 +301,17 @@
       "电脑端在 1024、1280、1366、1440、1920 像素宽度核对 WhatsApp 和邮件入口，PDF 链接已核对。",
       "PopSticker 整包 14.7 × 10 cm、PET 吸塑、PU 皮及不干胶、纸质背卡、专用模具压纹说明与同款实拍。英文单页仍为一页 A4。",
       "PopSticker 联名图放大兔标和客户标志，全定制图展示正反面设计示例。网页和英文 A4 单页均已核验。",
-      "网页和 A4 单页核对 2026 年下半年主推 PopSticker 的美国零售参考价、PIPI 和 CHEWY 的官网促销价、YOUNG 的目录建议零售价以及两个官网系列链接。"
+      "网页和 A4 单页核对 2026 年下半年主推 PopSticker 的美国零售参考价、PIPI 和 CHEWY 的官网促销价、YOUNG 的目录建议零售价以及两个官网系列链接。",
+      "网页展示背面撕拉条、主贴与卫星贴、品牌贴和双面背景卡，英文 A4 单页同步说明开封方式和内容物。"
     ],
-    "scope": "未发送询价，未测试实机应用唤起或实物打印。"
+    "scope": "未发送询价，未测试实机应用唤起或实物打印。",
+    "packagingAssets": {
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/brand.webp": "d03af961ef4466a74383e9e5ce27bcdfaa711cbd481b20827af98ca2079c0e1d",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/tear-strip.webp": "5adea7358cdf4ae9dba001a8eec518abd1df0409d5c6db78d11e282bdabd62ab",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/stickers.webp": "56c9767d0d2230e3fb9768364a9e6619738fcfef60b049fe64dde9d563742b62",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/cards.webp": "e0425fc27518660b36b43617e2cd5dcc1bb4259ac12132a6cd1f4c0af0de1f0b",
+      "https://go.shanle-lab.com/lab/partner-assets/art-pack/front.jpeg": "4d14827b0d1910fa56b48a15800f30e13fac8584701a80874aa2fdb454bd2c29"
+    }
   },
   "catalogContactUpdate": {
     "checkedAt": "2026-12-31T14:08+08:00",
@@ -328,5 +338,31 @@
       "官网 11 个目录及定制指南的两个 WhatsApp 直达号码和链接一致。",
       "英文定制指南、PopSticker P2 与 ArtSticker A2 下载件已核对。"
     ]
+  },
+  "selectionSheets": {
+    "checkedAt": "2026-12-31T15:42+08:00",
+    "url": "https://go.shanle-lab.com/lab/downloads/",
+    "files": {
+      "https://go.shanle-lab.com/lab/downloads/popsticker-back.webp": "433e9c53a16c4da4f30f91f3a13df23cde5636738496937e6ecd8735facefe46",
+      "https://go.shanle-lab.com/lab/downloads/sheets.css": "898f1e574de9d08e7bf7dbbf6fc3b7b46cd245268611ced8b9b3c25cf7872efe",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-front.webp": "a95e716ac4a170f1cee502b60e63fa87f73869dad391701f0a8793c28a3068b0",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-back-large.webp": "eec0fc54af00a37b9016942bd3bdd1082cb2306c1eff6926e46058d117ee431c",
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf": "6e6aaf8e9514e7352956597ef8fadb50cbe40571e333feaf96eaeb647bb775bb",
+      "https://go.shanle-lab.com/lab/downloads/sheets.js": "7847a7dc616cc76968455e7574189d6db7b13fee5c98be3cc4290a725903130e",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-front-large.webp": "68438dbce865b8914cde6800a65c1885ed8500affdf71226fe80c719c053e5bf",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-front.webp": "e64dca62f5fe1024110dc31e331cd7da4125d93ad45d8c96fd35ed1efa75b47b",
+      "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf": "e84087167c0e986c7116799fcb5de1ff0611bd24a9be55a7a2b8d8a22b416738",
+      "https://go.shanle-lab.com/lab/downloads/popsticker-front-large.webp": "61e0a5560bc1a451cb02f27a8cca49f91dc064839226ce69f86ad4f0cdcf6d91",
+      "https://go.shanle-lab.com/lab/downloads/index.html": "0da1c22278e1fdf93b4df463151460cf525fbff7533cba80f21c5be999686347",
+      "https://go.shanle-lab.com/lab/popsticker/products.json": "783b9a492426c551d361ec209b257e18d776e199c916fa7045b41abd888ef3cf",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-back-large.webp": "1a12958928cdfb1957562f90d782f98fdc3df4028ae7c986d76a8256ee6eafab",
+      "https://go.shanle-lab.com/lab/artsticker/products.json": "43c2903268ba76ca2b595ffea72bc95b5c0a8559539c9b4deb2d4df871bbfd1e",
+      "https://go.shanle-lab.com/lab/downloads/artsticker-back.webp": "480da153b592fb75defacfd5a3098fdb1475ddd5339fca4088ba3eb084659fd2"
+    },
+    "checks": [
+      "逐款比对两个在线目录的 244 个款号。",
+      "核对两份 A4 双页 PDF、正反面预览与放大、无脚本链接和电脑端下载文件。"
+    ],
+    "scope": "未实物试印。"
   }
 }

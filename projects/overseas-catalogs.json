@@ -7,7 +7,7 @@
   "conversation": "2ec10d3f",
   "conversationName": "SHANLE及SHANLE LAB产品列表与使用说明",
   "note": "这是持续维护项目，不以一次发布或一张图解标记完成。下方区分本轮线上可见、历史交付与尚待复核事项，所有截图和资源核对均注明日期。",
-  "currentFocus": "定制页已分步说明客户和团队要做的事，运期与签约后总交期分列。各步单独的预计天数尚待确认。",
+  "currentFocus": "选款页可放大查看正反面，定制页可看包装和制作流程。各步骤单独的预计天数尚待确认。",
   "items": [
     {
       "file": "documents/onsite-selection-guide/preview.png",
@@ -62,8 +62,8 @@
       "file": "documents/overseas-progress/screens/downloads-desktop.png",
       "thumb": "documents/overseas-progress/screens/downloads-desktop.webp",
       "label": "选款纸下载中心 · 桌面实拍",
-      "status": "线上实拍 · 2026-11-06",
-      "note": "实际部署页面截图；记录本次抓取视口，不代替所有交互已验收。"
+      "status": "已发布并核验",
+      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。PopSticker 73 款，ArtSticker 171 款。每个系列可看正反面、放大或下载双页 PDF。"
     },
     {
       "file": "documents/overseas-progress/screens/customization-desktop.png",
@@ -483,7 +483,7 @@
       "thumb": "documents/overseas-progress/screens/custom-guide-desktop.webp",
       "label": "定制流程 · 电脑全页",
       "status": "已发布并核验",
-      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。PopSticker 标明 2026 年下半年主推，并列展示定制价和对应的美国市场参考价、官网促销价或建议零售价。"
+      "note": "2026-12-31 正式站截图。电脑端 1440 像素宽。ArtSticker 材质报价下方展示背部撕拉条、主贴、卫星贴、品牌贴和双面收藏卡。"
     },
     {
       "file": "documents/overseas-progress/screens/custom-guide-mobile.png",
@@ -546,17 +546,17 @@
     }
   ],
   "workbench": {
-    "checkedAt": "2026-12-31T15:14+08:00",
-    "summary": "2026-12-31 更新定制流程和英文单页。签约后约 8 周出厂，另加运输，预计东南亚约 12 周、欧洲约 14 周到货。其他目录保留各自核对日期。",
+    "checkedAt": "2026-12-31T15:42+08:00",
+    "summary": "2026-12-31 两个系列各用一张双面 A4 选款纸。定制页新增 ArtSticker 包装拆解和双面收藏卡示例。其他目录保留各自核对日期。",
     "sites": [
       {
         "key": "go-customization",
         "title": "定制流程 · 正式页",
         "url": "https://go.shanle-lab.com/lab/customization/",
         "status": "已发布并核验",
-        "summary": "PopSticker 标注 2026 年下半年主推，展示联名与全定制对照图。四款分别对照定制 FOB 参考价和零售价格，并标明零售价格来源。",
+        "summary": "PopSticker 联名与全定制对照图、包装与压纹工艺，ArtSticker 三种材质、撕拉开口和双面收藏卡。四款均对照定制与零售价格。",
         "image": 67,
-        "detail": "2026-12-31 核对 320 至 1920 像素的 14 种浏览器宽度、展开与收起、旧网址、两个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，整包 14.7 × 10 cm，每包最多 4 枚。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
+        "detail": "2026-12-31 核对 320 至 1920 像素的 15 种浏览器宽度、展开与收起、旧网址、两个 WhatsApp 链接和英文 PDF 下载。PopSticker 每款 3,000 包起，整包 14.7 × 10 cm，每包最多 4 枚。 ArtSticker 每款 1,000 件起，已移除旧背胶品牌说明。 交期按约 8 周出厂加地区运期合计，各步天数待确认。"
       },
       {
         "key": "cloudflare-hub",
@@ -606,11 +606,11 @@
       {
         "key": "downloads",
         "title": "选款纸下载中心",
-        "url": "https://shanle-lab-overseas.vercel.app/downloads/",
-        "status": "2026-11-07 ArtSticker A6 已替换",
-        "summary": "ArtSticker 改用用户指定 A6：A4四页，包含定制说明与独立授权款式页。PopSticker P2保持两页。",
-        "image": 4,
-        "detail": "A6 网页下载版经 PDF Squeezer 压缩为1.46MB，四页文字一致；原16.84MB文件另存本地与GitHub备份。Vercel与Cloudflare下载文件逐字节一致。"
+        "url": "https://go.shanle-lab.com/lab/downloads/",
+        "status": "已发布并核验",
+        "summary": "每个系列一张 A4 纸，正反面看完全部款式。两面均可放大，PDF 可直接下载。",
+        "image": 7,
+        "detail": "PopSticker 正面 36 款、背面 37 款，含 5 款供货和报价待确认。ArtSticker 正面 89 款、背面 82 款，含 19 款标明销售地区的授权款。逐款核对线上款号和两份下载文件。"
       },
       {
         "key": "customization",
@@ -865,6 +865,14 @@
         "body": "用户提供固定轮廓原图。所有KV、手册、包装、网站与AI图必须保持整体比例、边界曲率和两侧弧形细节。两张新AI KV需按标准复核纠正，不作为最终成稿。",
         "source": "documents/popsticker-handbook/fixed-outline-standard.md",
         "status": "用户明确要求 · 持续适用"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "选款纸预览同时展示正反面",
+        "quote": "把正背面都修出来，让别人知道能下载到的是一页纸就能看完所有款式",
+        "status": "已实施，待用户审阅",
+        "evidence": "网站直接展示两份双页 PDF 对应的四个版面，按长边翻页双面打印。",
+        "source": "https://go.shanle-lab.com/lab/downloads/"
       }
     ],
     "tasks": [
@@ -885,9 +893,9 @@
       {
         "priority": "先做",
         "title": "用户逐版审阅选款纸",
-        "body": "英文已确认 A6（ArtSticker，4页）和 P2（PopSticker）；其余资料继续按编号和页码记录用户意见。联系信息登记为 sheris@jhteam.cn、WhatsApp +86 18520631763；原始 PDF 未改写。",
-        "status": "英文已选定；其余继续审阅",
-        "source": "http://100.114.160.99:50297/"
+        "body": "当前英文下载采用每系列一张双面 A4 的版本。原 A6 和 P2 继续保留。新稿已核对款号与网页下载，尚未实物试印。",
+        "status": "英文双面版已上线，待用户审阅",
+        "source": "https://go.shanle-lab.com/lab/downloads/"
       },
       {
         "priority": "先做",
@@ -1296,13 +1304,27 @@
         "body": "2026 年下半年主推款 PopSticker 列出美国市场参考零售价。PIPI 和 CHEWY 标注官网 12 月促销价，YOUNG 标注目录建议零售价。网页和英文 A4 单页均有两个系列的款式链接。",
         "source": "https://go.shanle-lab.com/lab/customization/#popsticker",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "ArtSticker 包装与收藏卡",
+        "body": "根据品牌书第 33 页展示背部拉条、卫星贴与双面卡。英文定制单页同步更新。",
+        "source": "https://go.shanle-lab.com/lab/customization/#art-packaging",
+        "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "每个系列一张双面 A4 选款纸",
+        "body": "PopSticker 73 款和 ArtSticker 171 款。下载页同时展示正反面，支持放大检查款号。",
+        "source": "https://go.shanle-lab.com/lab/downloads/",
+        "status": "已发布并核验"
       }
     ],
     "resources": [
       {
         "title": "定制流程 · 英文 A4 单页",
         "href": "https://go.shanle-lab.com/lab/customization/SHANLE-LAB-Customization.pdf",
-        "detail": "英文 A4 单页包含定制六步、交期、两种合作方式、包装与压纹示例、定制价和零售价格对照。"
+        "detail": "英文 A4 单页包含定制六步、交期、合作方式、包装压纹、撕拉条和收藏卡、定制与零售价格。"
       },
       {
         "title": "海外站新旧路由对照",
@@ -1466,13 +1488,13 @@
       },
       {
         "title": "PopSticker 选款纸",
-        "detail": "2 页 · 在线文件与本地发布版一致",
-        "href": "https://shanle-lab-overseas.vercel.app/downloads/SHANLE-LAB-PopSticker-Selection-Sheet-2026-10-26.pdf"
+        "detail": "A4 双面一张，36 + 37 款，其中 5 款报价及供货待确认。",
+        "href": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-PopSticker-Double-Sided.pdf"
       },
       {
         "title": "ArtSticker 选款纸",
-        "detail": "4 页 · 在线文件与本地发布版一致",
-        "href": "https://shanle-lab-overseas.vercel.app/downloads/SHANLE-LAB-ArtSticker-Selection-Sheet-2026-10-26.pdf"
+        "detail": "A4 双面一张，89 + 82 款，其中 19 款有授权地区限制。",
+        "href": "https://go.shanle-lab.com/lab/downloads/SHANLE-LAB-ArtSticker-Double-Sided.pdf"
       },
       {
         "title": "SHANLE 无价格目录",
