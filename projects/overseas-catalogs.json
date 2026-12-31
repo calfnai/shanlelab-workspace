@@ -1204,7 +1204,7 @@
       {
         "date": "2026-12-30",
         "title": "Go 首页改为两个品牌入口",
-        "body": "老闪乐使用童趣商品图，SHANLE LAB 使用年轻向品牌图。内部链接集合启用访问验证，并从公开工作区下架。",
+        "body": "老闪乐使用童趣商品图，SHANLE LAB 使用年轻向品牌图。货盘链接集合通过单独地址打开，公开导航和项目入口只列出对客目录。",
         "source": "documents/overseas-progress/go-route-map.md",
         "status": "线上已核验"
       },
