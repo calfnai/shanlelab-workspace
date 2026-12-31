@@ -685,7 +685,7 @@
         "title": "ArtSticker 中文选款 · 临时零售版",
         "url": "https://go.shanle-lab.com/lab/artsticker-cn/",
         "summary": "中文零售版将 171 款合并展示。么么黑的寿司猫、西瓜猫在最前面，迪士尼和小马宝莉随系列排列。8 款加大款皮皮贴标注“大尺寸行李箱专用”。",
-        "detail": "140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。已核对选款、分享、价格与 9 种浏览器宽度。可按么么黑、迪士尼、小马宝莉、行李箱搜索。销售地区说明保留在详情中。",
+        "detail": "140 款显示人民币单片售价，31 款 GL 系列标记为售价待定。已核对选款、分享、价格与 9 种浏览器宽度。可按么么黑、迪士尼、小马宝莉、行李箱搜索。销售地区说明保留在详情中。 中文选款册另有 19 页 A4 可勾选 PDF，每页 9 款。",
         "image": 79,
         "status": "临时版已上线核验"
       },
@@ -1493,6 +1493,13 @@
         "body": "8 款大尺寸皮皮贴标注 Oversized · For suitcases。搜索 suitcase 或行李箱即可查看。 已核对中英文目录对应款号。",
         "source": "https://go.shanle-lab.com/lab/artsticker/",
         "status": "已发布并核验"
+      },
+      {
+        "date": "2026-12-31",
+        "title": "ArtSticker 中文选款册 PDF",
+        "body": "171 款沿用中文页面的排序和零售价，行李箱款集中在第 9、10 页。已核对全部图片、售价和勾选框，并从发件箱确认附件。",
+        "status": "已发送",
+        "source": "https://go.shanle-lab.com/lab/artsticker-cn/"
       }
     ],
     "resources": [
